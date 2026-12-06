@@ -1,0 +1,24 @@
+{
+  "name": "kutubhane",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Index, readers and API hub for free English and Albanian Qur'an, hadith and fiqh books.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test test/*.test.mjs && node scripts/build.mjs && node scripts/verify-dist.mjs",
+    "verify": "node scripts/verify-dist.mjs",
+    "check-links": "node scripts/check-links.mjs",
+    "fetch-data": "node scripts/fetch-data.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

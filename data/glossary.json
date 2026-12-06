@@ -1,0 +1,23 @@
+[
+  { "en": "Prayer (salah)", "sq": "namaz", "ar": "صلاة" },
+  { "en": "Ablution (wudu')", "sq": "abdes", "ar": "وضوء" },
+  { "en": "Full bath (ghusl)", "sq": "gusl", "ar": "غسل" },
+  { "en": "Dry ablution", "sq": "tejemum", "ar": "تيمم" },
+  { "en": "Fasting (sawm)", "sq": "agjërim", "ar": "صوم" },
+  { "en": "Obligatory charity", "sq": "zekat", "ar": "زكاة" },
+  { "en": "Pilgrimage", "sq": "haxh", "ar": "حج" },
+  { "en": "Lesser pilgrimage", "sq": "umre", "ar": "عمرة" },
+  { "en": "Sacrifice (udhiyah)", "sq": "kurban", "ar": "أضحية" },
+  { "en": "Funeral prayer", "sq": "namazi i xhenazes", "ar": "صلاة الجنازة" },
+  { "en": "Jurisprudence", "sq": "fikh", "ar": "فقه" },
+  { "en": "School of law", "sq": "medhheb", "ar": "مذهب" },
+  { "en": "Legal theory", "sq": "usulul-fikh", "ar": "أصول الفقه" },
+  { "en": "Commentary on the Qur'an", "sq": "tefsir", "ar": "تفسير" },
+  { "en": "Verse / chapter", "sq": "ajet / sure", "ar": "آية / سورة" },
+  { "en": "Chain of narrators", "sq": "sened", "ar": "إسناد" },
+  { "en": "Authentic / good / weak", "sq": "sahih / hasen / daif", "ar": "صحيح / حسن / ضعيف" },
+  { "en": "Obligatory", "sq": "farz, vaxhib", "ar": "فرض، واجب" },
+  { "en": "Recommended", "sq": "sunet, mustehab", "ar": "سنة، مستحب" },
+  { "en": "Disliked / forbidden", "sq": "mekruh / haram", "ar": "مكروه / حرام" },
+  { "en": "Permissible", "sq": "mubah, hallall", "ar": "مباح، حلال" }
+]

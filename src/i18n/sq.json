@@ -1,0 +1,392 @@
+{
+  "lang": "sq",
+  "locale": "sq-AL",
+  "ogLocale": "sq_AL",
+  "name": "Shqip",
+  "site": {
+    "title": "Kutubhane · Libra falas të Kuranit, hadithit dhe fikhut",
+    "description": "Libra të Kuranit, hadithit dhe fikhut që lexohen falas, në anglisht dhe shqip. PDF-të, Kurani dhe përmbledhjet kryesore të hadithit hapen drejtpërdrejt në shfletues."
+  },
+  "skip": "Kalo te përmbajtja",
+  "nav": {
+    "home": "Ballina",
+    "label": "Navigimi kryesor",
+    "breadcrumb": "Vendndodhja",
+    "quran": "Kurani",
+    "hadith": "Hadithi",
+    "fiqh": "Fikhu",
+    "library": "Të gjithë librat",
+    "read": "Lexo",
+    "readQuran": "Lexo Kuranin",
+    "readHadith": "Lexo hadithin",
+    "apis": "API",
+    "openData": "Të dhëna të hapura",
+    "translate": "Në shqip",
+    "about": "Rreth projektit",
+    "search": "Kërko",
+    "searchLabel": "Kërko në faqe",
+    "searchPlaceholder": "Kërko libra, sure, kapituj…",
+    "language": "Gjuha"
+  },
+  "footer": {
+    "library": "Biblioteka",
+    "allBooks": "Të gjithë librat",
+    "read": "Lexo",
+    "developers": "Për zhvilluesit",
+    "project": "Projekti",
+    "verified": "Lidhjet dhe rrugët u verifikuan për herë të fundit më {date}.",
+    "terms": "Çdo libër mbetet nën kushtet e botuesit të vet. Skanimet në domen publik ripërdoren lirisht; për të tjerat, pyesni botuesin para se t'i ripublikoni ose përktheni."
+  },
+  "stats": {
+    "books": "libra",
+    "apis": "API dhe grupe të dhënash",
+    "albanian": "tashmë në shqip",
+    "pd": "në domen publik"
+  },
+  "home": {
+    "lede": "Libra të Kuranit, hadithit dhe fikhut që lexohen falas, në anglisht dhe, kur ka përkthim, në shqip. Shumica hapen këtu, drejtpërdrejt në shfletues.",
+    "searchPlaceholder": "Kërko titull, autor, sure ose kapitull",
+    "libraryTitle": "Biblioteka",
+    "catText": {
+      "quran": "Përkthime në anglisht dhe shqip, tefsire dhe mjete studimi.",
+      "hadith": "Përmbledhjet kryesore, përzgjedhje si Rijadus Salihin dhe Dyzet hadithet, si dhe shkencat e hadithit.",
+      "fiqh": "Tekste klasike të katër medhhebeve, usulul-fikh, doracakë dhe udhëzues për adhurimet."
+    },
+    "booksCount": "{n} libra",
+    "readTitle": "Lexo në shfletues",
+    "readQuranTitle": "Lexuesi i Kuranit",
+    "readQuranText": "Të 114 suret në arabisht, me një përkthim anglisht dhe një shqip pranë njëri-tjetrit.",
+    "readHadithTitle": "Lexuesi i hadithit",
+    "readHadithText": "Buhariu, Muslimi, katër Sunenet dhe Muvatta në anglisht dhe arabisht: {collections} përmbledhje, {chapters} kapituj.",
+    "shelfTitle": "Tashmë në shqip",
+    "shelfMore": "Të gjitha {n}",
+    "progressTitle": "Përkthimi në shqip",
+    "progressText": "{done} nga {total} libra që kanë nevojë për të kanë botim shqip.",
+    "progressLink": "Shiko radhën e përkthimit",
+    "devTitle": "Për zhvilluesit",
+    "devText": "I gjithë katalogu është JSON i hapur. Qendra e API-ve rendit API-të publike të Kuranit dhe hadithit që përdor kjo faqe, dhe secilën mund ta provoni nga faqja."
+  },
+  "category": {
+    "intro": {
+      "quran": "Përkthime të Kuranit në anglisht dhe shqip, tefsire dhe mjete për studim.",
+      "hadith": "Përmbledhje hadithesh, përzgjedhje dhe libra për shkencat e hadithit, me PDF kur botuesi i ofron.",
+      "fiqh": "Tekste klasike të medhhebeve hanefi, maliki, shafi'i dhe hanbeli, usulul-fikh dhe rregulla juridike, si dhe doracakë për adhurimet."
+    },
+    "readerQuran": "Lexuesi i Kuranit:",
+    "readerQuranText": "lexoni çdo sure në arabisht me përkthime anglisht dhe shqip.",
+    "readerHadith": "Lexuesi i hadithit:",
+    "readerHadithText": "lexoni Buhariun, Muslimin dhe përmbledhjet e tjera kapitull pas kapitulli."
+  },
+  "books": {
+    "title": "Të gjithë librat",
+    "intro": "Gjithçka që ka biblioteka. Ngushtojeni sipas kategorisë, medhhebit, botimit shqip ose licencës."
+  },
+  "index": {
+    "filtersLabel": "Filtro librat",
+    "tabsLabel": "Lloji",
+    "searchLabel": "Kërko në këta libra",
+    "searchPlaceholder": "Titulli, autori ose titulli arab…",
+    "schoolLabel": "Medhhebi",
+    "allSchools": "Të gjitha medhhebet",
+    "sqLabel": "Shqip",
+    "sqAll": "Çdo gjuhë",
+    "sqAvailable": "Ka botim shqip",
+    "sqNeeded": "Ka nevojë për përkthim shqip",
+    "pdOnly": "Vetëm domen publik",
+    "pdfOnly": "Ka PDF",
+    "showing": "Po shfaqen {shown} nga {total} libra",
+    "empty": "Asnjë libër nuk përputhet me këta filtra.",
+    "reset": "Hiq filtrat"
+  },
+  "cats": {
+    "all": "Të gjitha",
+    "quran": "Kurani",
+    "hadith": "Hadithi",
+    "fiqh": "Fikhu",
+    "library": "Biblioteka"
+  },
+  "groups": {
+    "quran": "Kurani dhe tefsiri",
+    "hadith": "Hadithi",
+    "fiqh": "Fikhu"
+  },
+  "schools": {
+    "hanafi": "Hanefi",
+    "maliki": "Maliki",
+    "shafii": "Shafi'i",
+    "hanbali": "Hanbeli"
+  },
+  "sub": {
+    "translation": "Përkthim",
+    "tafsir": "Tefsir",
+    "study": "Mjet studimi",
+    "data": "Të dhëna",
+    "collection": "Përmbledhje kryesore",
+    "selection": "Përzgjedhje",
+    "ahkam": "Hadithet e dispozitave",
+    "sciences": "Shkencat e hadithit",
+    "classical": "Tekst klasik",
+    "usul": "Usulul-fikh",
+    "manual": "Doracak",
+    "compendium": "Përmbledhje",
+    "maxims": "Rregulla juridike"
+  },
+  "license": {
+    "pd": "Domen publik",
+    "free": "Falas për lexim",
+    "open": "Licencë e hapur"
+  },
+  "sqStatus": {
+    "available": "Ka botim shqip",
+    "in_progress": "Shqip: në përkthim",
+    "needed": "Shqip: për t'u përkthyer",
+    "na": "Nuk aplikohet"
+  },
+  "langNames": {
+    "en": "Anglisht",
+    "sq": "Shqip",
+    "ar": "Arabisht"
+  },
+  "book": {
+    "translatorShort": "përkth.",
+    "openRead": "Lexo",
+    "openDetails": "Detajet",
+    "documents": "Dokumentet",
+    "pdfNote": "Skedari ngarkohet nga {host} kur e hapni.",
+    "readHere": "Lexo këtu",
+    "openPdf": "Hap PDF-në",
+    "scan": "Skanim",
+    "scanNote": "Imazhe të faqeve të librit të shtypur, në lexuesin e Internet Archive.",
+    "openScan": "Hap skanimin",
+    "openArchive": "Hape në archive.org",
+    "readAt": "Lexo te {host}",
+    "sqAvailableTitle": "Ka botim shqip",
+    "sqAvailableText": "Ky libër mund të lexohet në shqip:",
+    "sqProgressTitle": "Përkthimi në shqip është në punë",
+    "sqNeededTitle": "Ende pa botim shqip",
+    "sqNeededPd": "Ky përkthim është në domen publik, prandaj mund të përkthehet në shqip dhe të botohet lirisht.",
+    "sqNeededFree": "Të drejtat i ka botuesi. Pyeteni para se të botoni një përkthim shqip, ose përktheni nga origjinali arab.",
+    "translateLink": "Si të ndihmoni me përkthimin",
+    "author": "Autori",
+    "translator": "Përkthyesi",
+    "year": "Viti",
+    "category": "Kategoria",
+    "school": "Medhhebi",
+    "languages": "Gjuhët",
+    "license": "Licenca",
+    "albanian": "Shqip",
+    "readInSite": "Lexo në Kutubhane",
+    "copyLink": "Kopjo lidhjen",
+    "read": "Lexo",
+    "readerQuranText": "Teksti arab me këtë përkthim, sure pas sureje.",
+    "readerHadithText": "Anglisht dhe arabisht, kapitull pas kapitulli.",
+    "downloads": "Shkarkime dhe lidhje",
+    "jsonText": "Ky libër si JSON:",
+    "related": "Libra të ngjashëm"
+  },
+  "quran": {
+    "indexTitle": "Lexuesi i Kuranit",
+    "indexIntro": "Zgjidhni një sure për të lexuar tekstin arab me përkthime anglisht dhe shqip. Teksti ngarkohet nga QuranEnc, Enciklopedia e Kuranit Fisnik.",
+    "filterLabel": "Gjej një sure",
+    "filterPlaceholder": "Emri ose numri",
+    "ayahs": "{n} ajete",
+    "makkah": "Mekase",
+    "madinah": "Medinase",
+    "sourcesNote": "Përkthimet: Hasan Efendi Nahi, Qendra e Përkthimit Rowad, Sherif Ahmeti dhe Feti Mehdiu (shqip); Saheeh International, Qendra e Përkthimit Rowad, Hilali dhe Khan, Pickthall dhe Jusuf Ali (anglisht).",
+    "none": "Asnjë",
+    "pagerLabel": "Suret",
+    "surah": "Sureja",
+    "translation1": "Përkthimi",
+    "translation2": "Përkthimi i dytë",
+    "arabic": "Arabisht",
+    "footnotes": "Shënimet",
+    "fontSize": "Madhësia e tekstit",
+    "smaller": "Tekst më i vogël",
+    "larger": "Tekst më i madh",
+    "loading": "Duke ngarkuar suren…",
+    "noscript": "Lexuesi kërkon JavaScript. Lexojeni këtë sure te",
+    "surahDescription": "Sureja {name} ({ar}), {n} ajete, në arabisht me përkthime anglisht dhe shqip."
+  },
+  "hadith": {
+    "indexTitle": "Lexuesi i hadithit",
+    "indexIntro": "Sahihu i Buhariut, Sahihu i Muslimit, katër Sunenet dhe Muvatta, kapitull pas kapitulli, në anglisht dhe arabisht. Teksti ngarkohet nga Hadith API e hapur.",
+    "chapters": "{n} kapituj",
+    "hadiths": "{n} hadithe",
+    "sourcesNote": "Teksti anglisht dhe arab: Hadith API nga Fawaz Ahmed, nëpërmjet jsDelivr. Këto përmbledhje nuk kanë ende përkthim shqip.",
+    "aboutBook": "Rreth këtij libri",
+    "titlesNote": "Titujt e kapitujve shfaqen në anglisht, sepse ende nuk ka burim shqip për ta.",
+    "filterLabel": "Gjej një kapitull",
+    "filterPlaceholder": "Emri ose numri i kapitullit",
+    "range": "Hadithet {first}–{last}",
+    "collectionDescription": "{name}: {n} kapituj në anglisht dhe arabisht.",
+    "pagerLabel": "Kapitujt",
+    "chapter": "Kapitulli",
+    "showArabic": "Arabisht",
+    "loading": "Duke ngarkuar kapitullin…",
+    "noscript": "Lexuesi kërkon JavaScript.",
+    "sources": "Teksti: Hadith API (Fawaz Ahmed) nëpërmjet jsDelivr. Gradimet sipas burimit.",
+    "sectionDescription": "{title}: hadithet {first}–{last} nga {name}, në anglisht dhe arabisht."
+  },
+  "apis": {
+    "title": "API dhe grupe të dhënash",
+    "intro": "Të gjitha këto punojnë drejtpërdrejt nga shfletuesi. Shtypni Ekzekuto për të provuar një rrugë këtu; ato që kërkojnë çelës tregojnë ku merret.",
+    "filterLabel": "Filtro API-të",
+    "noKey": "Pa çelës",
+    "needsKey": "Kërkon çelës",
+    "cors": "CORS",
+    "docs": "Dokumentimi",
+    "albanian": "Shqip:"
+  },
+  "own": {
+    "title": "Të dhëna të hapura",
+    "intro": "Katalogu publikohet edhe si JSON i thjeshtë, që ta përdorin aplikacionet dhe skriptet. Çdo faqe mund ta lexojë, dhe përgjigjet ruhen në cache për një orë.",
+    "endpoints": {
+      "index": "Lista e rrugëve",
+      "catalog": "Gjithçka: libra, API dhe licenca",
+      "books": "Të gjithë librat",
+      "book": "Një libër sipas id-së, për shembull bukhari",
+      "quran": "Kurani dhe tefsiri",
+      "hadith": "Hadithi",
+      "fiqh": "Fikhu",
+      "albanian": "Libra me botim shqip",
+      "toTranslate": "Radha e përkthimit në shqip",
+      "apis": "API-të e jashtme në qendrën e API-ve"
+    },
+    "shapeTitle": "Si duket një libër",
+    "shapeText": "Çdo libër ka titull dhe përshkrim në anglisht dhe shqip, licencën, statusin shqip dhe lidhjet e veta:"
+  },
+  "actions": {
+    "run": "Ekzekuto",
+    "copy": "Kopjo",
+    "open": "Hap"
+  },
+  "translate": {
+    "eyebrow": "Në shqip",
+    "title": "Përkthimi në shqip",
+    "intro": "Shënime për këdo që i përkthen këta libra në shqip, dhe lista e librave që ende s'kanë botim shqip.",
+    "steps": [
+      "Kontrolloni çfarë ekziston para se të filloni. Filtroni bibliotekën me “Ka botim shqip” dhe shikoni HadeethEnc, që ka tashmë mijëra hadithe në shqip.",
+      "Librat në domen publik (përkthimet dhe skanimet e viteve 1734–1916) mund të përkthehen dhe botohen lirisht. Për çdo gjë të shënuar “Falas për lexim”, pyesni më parë botuesin: IslamHouse, IIUM, Rowad ose fondacionin e autorit.",
+      "Për veprat klasike është më mirë të përktheni nga arabishtja. Buhariu, Neveviu, Ibn Haxheri dhe Merginaniu nuk kanë më të drejta autori, dhe kështu shmangni gabimet që lindin kur përkthehet një përkthim.",
+      "Hadith API dhe hadith-json kanë çdo hadith si JSON, me arabishten dhe anglishten bashkë. Kjo shkon mirë me mjetet e përkthimit dhe e ruan numërimin.",
+      "Përdorni termat që lexuesit i njohin nga Sherif Ahmeti, Hasan Nahi dhe HadeethEnc. Fjalori ka më të zakonshmit."
+    ],
+    "glossary": "Fjalor termash",
+    "colEn": "Anglisht",
+    "colSq": "Shqip",
+    "colAr": "Arabisht",
+    "queueTitle": "Radha e përkthimit ({n} libra)",
+    "queueIntro": "Libra që ende s'kanë botim shqip. Ata në domen publik janë të parët, sepse për t'i përkthyer nuk duhet leja e askujt.",
+    "colBook": "Libri",
+    "colCategory": "Kategoria",
+    "colLicense": "Licenca",
+    "queueApi": "E njëjta listë si JSON:"
+  },
+  "about": {
+    "title": "Rreth Kutubhanes",
+    "intro": "Kutubhane është një listë librash të Kuranit, hadithit dhe fikhut që lexohen falas, bashkë me botimet shqip që njohim.",
+    "sections": [
+      [
+        "Çfarë ka këtu",
+        "Çdo libër i listës botohet falas nga botuesi i vet ose nga një bibliotekë. Ne e përshkruajmë secilin në anglisht dhe shqip dhe, kur burimi e lejon, e shfaqim tekstin në faqe. Kopje të librave nuk mbajmë."
+      ],
+      [
+        "Burimet",
+        "PDF-të vijnë nga IslamHouse dhe Internet Archive. Lexuesi i Kuranit e merr tekstin arab dhe përkthimet nga QuranEnc (Enciklopedia e Kuranit Fisnik) dhe kalon te AlQuran Cloud kur QuranEnc nuk punon. Lexuesi i hadithit përdor Hadith API-në e hapur të Fawaz Ahmedit. Çdo faqe tregon nga vjen teksti i saj."
+      ],
+      [
+        "Të drejtat e autorit",
+        "Përkthimet e botuara para vitit 1930 janë në domen publik, prandaj mund t'i ripërdorni dhe përktheni lirisht. Gjithçka tjetër i përket botuesit: lexojeni këtu falas, por pyeteni para se ta ripublikoni ose përktheni."
+      ],
+      [
+        "Për dispozitat",
+        "Kjo është bibliotekë, jo shërbim fetvash. Nëse ju duhet një dispozitë për rastin tuaj, pyesni një dijetar të kualifikuar."
+      ],
+      [
+        "Të dhëna të hapura",
+        "Katalogu ofrohet si JSON nën /api/v1/, ndërsa qendra e API-ve rendit API-të e Kuranit dhe hadithit mbi të cilat mbështetet faqja."
+      ],
+      [
+        "Lidhjet",
+        "Lidhjet kontrollohen automatikisht çdo javë. Data e kontrollit të fundit të plotë është në fund të çdo faqeje."
+      ],
+      [
+        "Shkronjat",
+        "Alegreya, Alegreya Sans, Amiri dhe IBM Plex Mono, të gjitha nën licencën SIL Open Font License."
+      ]
+    ]
+  },
+  "search": {
+    "title": "Kërko",
+    "noscript": "Kërkimi kërkon JavaScript. Bibliotekën mund ta shfletoni gjithsesi nga menyja."
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Në këtë adresë nuk ka asgjë. Faqja mund të jetë zhvendosur, ose lidhja mund të ketë një gabim shtypi.",
+    "home": "Shko te ballina"
+  },
+  "client": {
+    "showing": "Po shfaqen {shown} nga {total} libra",
+    "run": "Ekzekuto",
+    "copy": "Kopjo",
+    "copied": "U kopjua",
+    "calling": "Duke thirrur…",
+    "blocked": "Rruga nuk u arrit. Mund të jetë jashtë funksionit, ose rrjeti juaj mund ta bllokojë. Provoni ta hapni lidhjen në një skedë të re.",
+    "truncated": "(përgjigjja është shkurtuar për shfaqje)",
+    "listNone": "Asnjë përputhje.",
+    "scanTitle": "Libër i skanuar në Internet Archive",
+    "viewer": {
+      "toolbar": "Kontrollet e PDF-së",
+      "prev": "Faqja e mëparshme",
+      "next": "Faqja tjetër",
+      "page": "Faqja",
+      "of": "nga {total}",
+      "zoomIn": "Zmadho",
+      "zoomOut": "Zvogëlo",
+      "zoom": "Zmadhimi",
+      "fitWidth": "Sa gjerësia",
+      "fitPage": "Sa faqja",
+      "find": "Kërko në dokument",
+      "findNext": "Përputhja tjetër",
+      "findPrev": "Përputhja e mëparshme",
+      "noMatch": "Asnjë përputhje",
+      "matches": "{current} nga {total}",
+      "fullscreen": "Ekran i plotë",
+      "openOriginal": "Hap PDF-në",
+      "loading": "Duke ngarkuar… {percent}",
+      "error": "Kjo PDF nuk u shfaq dot këtu. Mund ta hapni drejtpërdrejt."
+    },
+    "quran": {
+      "error": "Sureja nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.",
+      "retry": "Provo përsëri",
+      "sources": "Teksti arab dhe përkthimet: {sources}.",
+      "fallback": "QuranEnc nuk po përgjigjet tani, prandaj ky tekst vjen nga AlQuran Cloud.",
+      "copyAyah": "Kopjo lidhjen e {ref}",
+      "notes": "Shënime"
+    },
+    "hadith": {
+      "error": "Kapitulli nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.",
+      "retry": "Provo përsëri",
+      "grade": "Gradimi",
+      "noEnglish": "Burimi s'ka tekst anglisht për këtë hadith.",
+      "copyHadith": "Kopjo lidhjen e hadithit {n}",
+      "hadithLabel": "Hadithi {n}",
+      "reference": "Libri {book}, hadithi {hadith}",
+      "empty": "Burimi s'ka hadithe në këtë kapitull."
+    },
+    "search": {
+      "results": "{n} rezultate për “{q}”",
+      "none": "Asgjë nuk përputhet me “{q}”.",
+      "prompt": "Shkruani një titull, autor, sure ose kapitull.",
+      "error": "Kërkimi nuk po punon tani.",
+      "more": "Po shfaqen të parat {n}.",
+      "types": {
+        "book": "Libra",
+        "surah": "Sure",
+        "collection": "Përmbledhje hadithesh",
+        "section": "Kapituj hadithesh",
+        "page": "Faqe"
+      }
+    }
+  }
+}

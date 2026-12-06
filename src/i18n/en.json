@@ -1,0 +1,392 @@
+{
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
+  "name": "English",
+  "site": {
+    "title": "Kutubhane · Free Qur'an, Hadith and Fiqh Books",
+    "description": "Qur'an, hadith and fiqh books you can read for free, in English and Albanian. PDFs, the Qur'an and the main hadith collections open right in the browser."
+  },
+  "skip": "Skip to content",
+  "nav": {
+    "home": "Home",
+    "label": "Main",
+    "breadcrumb": "Breadcrumb",
+    "quran": "Qur'an",
+    "hadith": "Hadith",
+    "fiqh": "Fiqh",
+    "library": "All books",
+    "read": "Read",
+    "readQuran": "Read the Qur'an",
+    "readHadith": "Read hadith",
+    "apis": "APIs",
+    "openData": "Open data",
+    "translate": "Into Albanian",
+    "about": "About",
+    "search": "Search",
+    "searchLabel": "Search the site",
+    "searchPlaceholder": "Search books, surahs, chapters…",
+    "language": "Language"
+  },
+  "footer": {
+    "library": "Library",
+    "allBooks": "All books",
+    "read": "Read",
+    "developers": "Developers",
+    "project": "Project",
+    "verified": "Links and endpoints last verified on {date}.",
+    "terms": "Every book stays under its publisher's terms. Public-domain scans are free to reuse; for anything else, check with the publisher before republishing or translating."
+  },
+  "stats": {
+    "books": "books",
+    "apis": "APIs and datasets",
+    "albanian": "already in Albanian",
+    "pd": "in the public domain"
+  },
+  "home": {
+    "lede": "Qur'an, hadith and fiqh books you can read for free, in English and, where a translation exists, in Albanian. Most of them open right here in the browser.",
+    "searchPlaceholder": "Search a title, author, surah or chapter",
+    "libraryTitle": "The library",
+    "catText": {
+      "quran": "Translations in English and Albanian, tafsir and study aids.",
+      "hadith": "The major collections, selections such as Riyad as-Salihin and the Forty Hadith, and hadith sciences.",
+      "fiqh": "Classical texts of the four schools, legal theory, handbooks and worship manuals."
+    },
+    "booksCount": "{n} books",
+    "readTitle": "Read in the browser",
+    "readQuranTitle": "Qur'an reader",
+    "readQuranText": "All 114 surahs in Arabic, with an English and an Albanian translation next to each other.",
+    "readHadithTitle": "Hadith reader",
+    "readHadithText": "Bukhari, Muslim, the four Sunan and the Muwatta in English and Arabic: {collections} collections, {chapters} chapters.",
+    "shelfTitle": "Already in Albanian",
+    "shelfMore": "All {n}",
+    "progressTitle": "Albanian translation",
+    "progressText": "{done} of {total} books that need one have an Albanian edition.",
+    "progressLink": "See the translation queue",
+    "devTitle": "For developers",
+    "devText": "The whole catalogue is open JSON. The API hub lists the public Qur'an and hadith APIs this site uses, and you can try each one from the page."
+  },
+  "category": {
+    "intro": {
+      "quran": "English and Albanian translations of the Qur'an, tafsir, and tools for study.",
+      "hadith": "Hadith collections, selections and books on the hadith sciences, with PDFs where the publisher offers them.",
+      "fiqh": "Classical texts of the Hanafi, Maliki, Shafi'i and Hanbali schools, legal theory and maxims, and manuals on worship."
+    },
+    "readerQuran": "Qur'an reader:",
+    "readerQuranText": "read any surah in Arabic with English and Albanian translations.",
+    "readerHadith": "Hadith reader:",
+    "readerHadithText": "read Bukhari, Muslim and the other collections chapter by chapter."
+  },
+  "books": {
+    "title": "All books",
+    "intro": "Everything in the library. Narrow it down by category, school of law, Albanian edition or licence."
+  },
+  "index": {
+    "filtersLabel": "Filter the books",
+    "tabsLabel": "Type",
+    "searchLabel": "Search these books",
+    "searchPlaceholder": "Title, author or Arabic title…",
+    "schoolLabel": "School of law",
+    "allSchools": "All schools",
+    "sqLabel": "Albanian",
+    "sqAll": "Any language",
+    "sqAvailable": "Has an Albanian edition",
+    "sqNeeded": "Needs Albanian translation",
+    "pdOnly": "Public domain only",
+    "pdfOnly": "Has a PDF",
+    "showing": "Showing {shown} of {total} books",
+    "empty": "No books match these filters.",
+    "reset": "Clear filters"
+  },
+  "cats": {
+    "all": "All",
+    "quran": "Qur'an",
+    "hadith": "Hadith",
+    "fiqh": "Fiqh",
+    "library": "Libraries"
+  },
+  "groups": {
+    "quran": "Qur'an and tafsir",
+    "hadith": "Hadith",
+    "fiqh": "Fiqh"
+  },
+  "schools": {
+    "hanafi": "Hanafi",
+    "maliki": "Maliki",
+    "shafii": "Shafi'i",
+    "hanbali": "Hanbali"
+  },
+  "sub": {
+    "translation": "Translation",
+    "tafsir": "Tafsir",
+    "study": "Study aid",
+    "data": "Data",
+    "collection": "Major collection",
+    "selection": "Selection",
+    "ahkam": "Hadith of rulings",
+    "sciences": "Hadith sciences",
+    "classical": "Classical text",
+    "usul": "Legal theory",
+    "manual": "Manual",
+    "compendium": "Compendium",
+    "maxims": "Legal maxims"
+  },
+  "license": {
+    "pd": "Public domain",
+    "free": "Free to read",
+    "open": "Open licence"
+  },
+  "sqStatus": {
+    "available": "Albanian edition",
+    "in_progress": "Albanian: in progress",
+    "needed": "Albanian: to translate",
+    "na": "Not applicable"
+  },
+  "langNames": {
+    "en": "English",
+    "sq": "Albanian",
+    "ar": "Arabic"
+  },
+  "book": {
+    "translatorShort": "tr.",
+    "openRead": "Read",
+    "openDetails": "Details",
+    "documents": "Documents",
+    "pdfNote": "The file loads from {host} when you open it.",
+    "readHere": "Read here",
+    "openPdf": "Open PDF",
+    "scan": "Scan",
+    "scanNote": "Page images of the printed book, in the Internet Archive's reader.",
+    "openScan": "Open the scan",
+    "openArchive": "Open at archive.org",
+    "readAt": "Read at {host}",
+    "sqAvailableTitle": "Albanian edition available",
+    "sqAvailableText": "This book can be read in Albanian:",
+    "sqProgressTitle": "Albanian translation in progress",
+    "sqNeededTitle": "No Albanian edition yet",
+    "sqNeededPd": "This translation is in the public domain, so it can be translated into Albanian and published freely.",
+    "sqNeededFree": "The publisher keeps the rights. Ask them before publishing an Albanian translation, or translate from the Arabic original.",
+    "translateLink": "How to help translate",
+    "author": "Author",
+    "translator": "Translator",
+    "year": "Year",
+    "category": "Category",
+    "school": "School of law",
+    "languages": "Languages",
+    "license": "Licence",
+    "albanian": "Albanian",
+    "readInSite": "Read in Kutubhane",
+    "copyLink": "Copy link",
+    "read": "Read",
+    "readerQuranText": "Arabic text with this translation, surah by surah.",
+    "readerHadithText": "English and Arabic, chapter by chapter.",
+    "downloads": "Downloads and links",
+    "jsonText": "This entry as JSON:",
+    "related": "Related books"
+  },
+  "quran": {
+    "indexTitle": "Qur'an reader",
+    "indexIntro": "Choose a surah to read the Arabic text with English and Albanian translations. The text loads from QuranEnc, the Encyclopedia of the Noble Qur'an.",
+    "filterLabel": "Find a surah",
+    "filterPlaceholder": "Name or number",
+    "ayahs": "{n} ayahs",
+    "makkah": "Meccan",
+    "madinah": "Medinan",
+    "sourcesNote": "Translations: Saheeh International, Rowad Translation Center, Hilali & Khan, Pickthall and Yusuf Ali (English); Hasan Efendi Nahi, Rowad Translation Center, Sherif Ahmeti and Feti Mehdiu (Albanian).",
+    "none": "None",
+    "pagerLabel": "Surahs",
+    "surah": "Surah",
+    "translation1": "Translation",
+    "translation2": "Second translation",
+    "arabic": "Arabic",
+    "footnotes": "Notes",
+    "fontSize": "Text size",
+    "smaller": "Smaller text",
+    "larger": "Larger text",
+    "loading": "Loading the surah…",
+    "noscript": "The reader needs JavaScript. Read this surah at",
+    "surahDescription": "Surah {name} ({ar}), {n} ayahs, in Arabic with English and Albanian translations."
+  },
+  "hadith": {
+    "indexTitle": "Hadith reader",
+    "indexIntro": "Sahih al-Bukhari, Sahih Muslim, the four Sunan and the Muwatta, chapter by chapter, in English and Arabic. The text loads from the open Hadith API.",
+    "chapters": "{n} chapters",
+    "hadiths": "{n} hadith",
+    "sourcesNote": "English and Arabic text: Hadith API by Fawaz Ahmed, served through jsDelivr. These collections have no Albanian translation yet.",
+    "aboutBook": "About this book",
+    "titlesNote": "Chapter titles are shown in English because there is no Albanian source for them yet.",
+    "filterLabel": "Find a chapter",
+    "filterPlaceholder": "Chapter name or number",
+    "range": "Hadith {first}–{last}",
+    "collectionDescription": "{name}: {n} chapters in English and Arabic.",
+    "pagerLabel": "Chapters",
+    "chapter": "Chapter",
+    "showArabic": "Arabic",
+    "loading": "Loading the chapter…",
+    "noscript": "The reader needs JavaScript.",
+    "sources": "Text: Hadith API (Fawaz Ahmed) through jsDelivr. Grades as given in the source.",
+    "sectionDescription": "{title}: hadith {first}–{last} of {name}, in English and Arabic."
+  },
+  "apis": {
+    "title": "APIs and datasets",
+    "intro": "All of these work straight from the browser. Press Run to try an endpoint here; the ones that need a key tell you where to get one.",
+    "filterLabel": "Filter APIs",
+    "noKey": "No key",
+    "needsKey": "Key required",
+    "cors": "CORS",
+    "docs": "Docs",
+    "albanian": "Albanian:"
+  },
+  "own": {
+    "title": "Open data",
+    "intro": "The catalogue is also published as plain JSON, so apps and scripts can use it. Any site can fetch it, and responses are cached for an hour.",
+    "endpoints": {
+      "index": "List of endpoints",
+      "catalog": "Everything: books, APIs and licences",
+      "books": "All books",
+      "book": "One book by id, for example bukhari",
+      "quran": "Qur'an and tafsir",
+      "hadith": "Hadith",
+      "fiqh": "Fiqh",
+      "albanian": "Books with an Albanian edition",
+      "toTranslate": "Albanian translation queue",
+      "apis": "External APIs listed in the API hub"
+    },
+    "shapeTitle": "What a book looks like",
+    "shapeText": "Every book has an English and an Albanian title and description, a licence, an Albanian status and its links:"
+  },
+  "actions": {
+    "run": "Run",
+    "copy": "Copy",
+    "open": "Open"
+  },
+  "translate": {
+    "eyebrow": "Into Albanian",
+    "title": "Translating into Albanian",
+    "intro": "Notes for anyone translating these books into Albanian, and the list of books that don't have an Albanian edition yet.",
+    "steps": [
+      "Check what already exists before you start. Filter the library by “Has an Albanian edition”, and look at HadeethEnc, which already has thousands of hadith in Albanian.",
+      "Public-domain books (the translations and scans from 1734 to 1916) can be translated and published freely. For anything marked “Free to read”, ask the publisher first: IslamHouse, IIUM, Rowad or the author's foundation.",
+      "For classical works it's better to translate from the Arabic. Bukhari, Nawawi, Ibn Hajar and Marghinani are long out of copyright, and you avoid the mistakes that creep in when you translate a translation.",
+      "The Hadith API and hadith-json have every hadith as JSON with the Arabic and English together. That works well with translation tools and keeps the numbering intact.",
+      "Use the terms readers already know from Sherif Ahmeti, Hasan Nahi and HadeethEnc. The glossary has the common ones."
+    ],
+    "glossary": "Term glossary",
+    "colEn": "English",
+    "colSq": "Albanian",
+    "colAr": "Arabic",
+    "queueTitle": "Translation queue ({n} books)",
+    "queueIntro": "Books with no Albanian edition yet. Public-domain ones come first, since nobody's permission is needed to translate them.",
+    "colBook": "Book",
+    "colCategory": "Category",
+    "colLicense": "Licence",
+    "queueApi": "The same list as JSON:"
+  },
+  "about": {
+    "title": "About Kutubhane",
+    "intro": "Kutubhane is a list of Qur'an, hadith and fiqh books that are free to read, together with the Albanian editions we know of.",
+    "sections": [
+      [
+        "What's here",
+        "Every book on the list is published free of charge by its publisher or by a library. We describe each one in English and Albanian and, where the host allows it, show the text on the page. We don't keep copies of the books."
+      ],
+      [
+        "Sources",
+        "PDFs come from IslamHouse and the Internet Archive. The Qur'an reader takes the Arabic and the translations from QuranEnc (the Encyclopedia of the Noble Qur'an) and switches to AlQuran Cloud when QuranEnc is down. The hadith reader uses Fawaz Ahmed's open Hadith API. Each page says where its text comes from."
+      ],
+      [
+        "Copyright",
+        "Translations published before 1930 are in the public domain, so you can reuse and translate them freely. Everything else belongs to its publisher: read it here for free, but ask them before republishing or translating it."
+      ],
+      [
+        "About rulings",
+        "This is a library, not a fatwa service. If you need a ruling for your own situation, ask a qualified scholar."
+      ],
+      [
+        "Open data",
+        "The catalogue is available as JSON under /api/v1/, and the API hub lists the Qur'an and hadith APIs the site relies on."
+      ],
+      [
+        "Broken links",
+        "Links are checked automatically every week. The date of the last full check is at the bottom of each page."
+      ],
+      [
+        "Fonts",
+        "Alegreya, Alegreya Sans, Amiri and IBM Plex Mono, all under the SIL Open Font License."
+      ]
+    ]
+  },
+  "search": {
+    "title": "Search",
+    "noscript": "Search needs JavaScript. You can still browse the library from the menu."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "There's nothing at this address. The page may have moved, or the link may have a typo.",
+    "home": "Go to the home page"
+  },
+  "client": {
+    "showing": "Showing {shown} of {total} books",
+    "run": "Run",
+    "copy": "Copy",
+    "copied": "Copied",
+    "calling": "Calling…",
+    "blocked": "Couldn't reach this endpoint. It may be down, or your network may be blocking it. Try opening the link in a new tab.",
+    "truncated": "(response shortened for display)",
+    "listNone": "No matches.",
+    "scanTitle": "Scanned book at the Internet Archive",
+    "viewer": {
+      "toolbar": "PDF controls",
+      "prev": "Previous page",
+      "next": "Next page",
+      "page": "Page",
+      "of": "of {total}",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "zoom": "Zoom",
+      "fitWidth": "Fit width",
+      "fitPage": "Fit page",
+      "find": "Find in document",
+      "findNext": "Next match",
+      "findPrev": "Previous match",
+      "noMatch": "No matches",
+      "matches": "{current} of {total}",
+      "fullscreen": "Full screen",
+      "openOriginal": "Open PDF",
+      "loading": "Loading… {percent}",
+      "error": "Couldn't show this PDF here. You can still open it directly."
+    },
+    "quran": {
+      "error": "Couldn't load the surah. Check your connection and try again.",
+      "retry": "Try again",
+      "sources": "Arabic text and translations: {sources}.",
+      "fallback": "QuranEnc isn't responding right now, so this text is from AlQuran Cloud.",
+      "copyAyah": "Copy link to {ref}",
+      "notes": "Notes"
+    },
+    "hadith": {
+      "error": "Couldn't load this chapter. Check your connection and try again.",
+      "retry": "Try again",
+      "grade": "Grade",
+      "noEnglish": "No English text for this hadith in the source.",
+      "copyHadith": "Copy link to hadith {n}",
+      "hadithLabel": "Hadith {n}",
+      "reference": "Book {book}, hadith {hadith}",
+      "empty": "The source has no hadith in this chapter."
+    },
+    "search": {
+      "results": "{n} results for “{q}”",
+      "none": "Nothing matches “{q}”.",
+      "prompt": "Type a title, author, surah or chapter.",
+      "error": "Search isn't working right now.",
+      "more": "Showing the first {n}.",
+      "types": {
+        "book": "Books",
+        "surah": "Surahs",
+        "collection": "Hadith collections",
+        "section": "Hadith chapters",
+        "page": "Pages"
+      }
+    }
+  }
+}

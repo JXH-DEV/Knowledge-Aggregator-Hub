@@ -1,0 +1,1142 @@
+[
+  {
+    "n": 1,
+    "ar": "الفاتحة",
+    "en": "Al-Fatihah",
+    "meaning": "The Opener",
+    "sq": "El Fatiha",
+    "ayahs": 7,
+    "place": "makkah",
+    "order": 5
+  },
+  {
+    "n": 2,
+    "ar": "البقرة",
+    "en": "Al-Baqarah",
+    "meaning": "The Cow",
+    "sq": "El Bekare",
+    "ayahs": 286,
+    "place": "madinah",
+    "order": 87
+  },
+  {
+    "n": 3,
+    "ar": "آل عمران",
+    "en": "Ali 'Imran",
+    "meaning": "Family of Imran",
+    "sq": "Ali Imran",
+    "ayahs": 200,
+    "place": "madinah",
+    "order": 89
+  },
+  {
+    "n": 4,
+    "ar": "النساء",
+    "en": "An-Nisa",
+    "meaning": "The Women",
+    "sq": "En Nisa",
+    "ayahs": 176,
+    "place": "madinah",
+    "order": 92
+  },
+  {
+    "n": 5,
+    "ar": "المائدة",
+    "en": "Al-Ma'idah",
+    "meaning": "The Table Spread",
+    "sq": "El Maide",
+    "ayahs": 120,
+    "place": "madinah",
+    "order": 112
+  },
+  {
+    "n": 6,
+    "ar": "الأنعام",
+    "en": "Al-An'am",
+    "meaning": "The Cattle",
+    "sq": "El Enam",
+    "ayahs": 165,
+    "place": "makkah",
+    "order": 55
+  },
+  {
+    "n": 7,
+    "ar": "الأعراف",
+    "en": "Al-A'raf",
+    "meaning": "The Heights",
+    "sq": "El A’raf",
+    "ayahs": 206,
+    "place": "makkah",
+    "order": 39
+  },
+  {
+    "n": 8,
+    "ar": "الأنفال",
+    "en": "Al-Anfal",
+    "meaning": "The Spoils of War",
+    "sq": "El Enfal",
+    "ayahs": 75,
+    "place": "madinah",
+    "order": 88
+  },
+  {
+    "n": 9,
+    "ar": "التوبة",
+    "en": "At-Tawbah",
+    "meaning": "The Repentance",
+    "sq": "Et Tevbe",
+    "ayahs": 129,
+    "place": "madinah",
+    "order": 113
+  },
+  {
+    "n": 10,
+    "ar": "يونس",
+    "en": "Yunus",
+    "meaning": "Jonah",
+    "sq": "Junus",
+    "ayahs": 109,
+    "place": "makkah",
+    "order": 51
+  },
+  {
+    "n": 11,
+    "ar": "هود",
+    "en": "Hud",
+    "meaning": "Hud",
+    "sq": "Hud",
+    "ayahs": 123,
+    "place": "makkah",
+    "order": 52
+  },
+  {
+    "n": 12,
+    "ar": "يوسف",
+    "en": "Yusuf",
+    "meaning": "Joseph",
+    "sq": "Jusuf",
+    "ayahs": 111,
+    "place": "makkah",
+    "order": 53
+  },
+  {
+    "n": 13,
+    "ar": "الرعد",
+    "en": "Ar-Ra'd",
+    "meaning": "The Thunder",
+    "sq": "Er Rad",
+    "ayahs": 43,
+    "place": "madinah",
+    "order": 96
+  },
+  {
+    "n": 14,
+    "ar": "ابراهيم",
+    "en": "Ibrahim",
+    "meaning": "Abraham",
+    "sq": "Ibrahim",
+    "ayahs": 52,
+    "place": "makkah",
+    "order": 72
+  },
+  {
+    "n": 15,
+    "ar": "الحجر",
+    "en": "Al-Hijr",
+    "meaning": "The Rocky Tract",
+    "sq": "El Hixhr",
+    "ayahs": 99,
+    "place": "makkah",
+    "order": 54
+  },
+  {
+    "n": 16,
+    "ar": "النحل",
+    "en": "An-Nahl",
+    "meaning": "The Bee",
+    "sq": "En Nahl",
+    "ayahs": 128,
+    "place": "makkah",
+    "order": 70
+  },
+  {
+    "n": 17,
+    "ar": "الإسراء",
+    "en": "Al-Isra",
+    "meaning": "The Night Journey",
+    "sq": "El Isra",
+    "ayahs": 111,
+    "place": "makkah",
+    "order": 50
+  },
+  {
+    "n": 18,
+    "ar": "الكهف",
+    "en": "Al-Kahf",
+    "meaning": "The Cave",
+    "sq": "El Kehf",
+    "ayahs": 110,
+    "place": "makkah",
+    "order": 69
+  },
+  {
+    "n": 19,
+    "ar": "مريم",
+    "en": "Maryam",
+    "meaning": "Mary",
+    "sq": "Merjem",
+    "ayahs": 98,
+    "place": "makkah",
+    "order": 44
+  },
+  {
+    "n": 20,
+    "ar": "طه",
+    "en": "Taha",
+    "meaning": "Ta-Ha",
+    "sq": "Taha",
+    "ayahs": 135,
+    "place": "makkah",
+    "order": 45
+  },
+  {
+    "n": 21,
+    "ar": "الأنبياء",
+    "en": "Al-Anbya",
+    "meaning": "The Prophets",
+    "sq": "El Enbija",
+    "ayahs": 112,
+    "place": "makkah",
+    "order": 73
+  },
+  {
+    "n": 22,
+    "ar": "الحج",
+    "en": "Al-Hajj",
+    "meaning": "The Pilgrimage",
+    "sq": "El Haxh",
+    "ayahs": 78,
+    "place": "madinah",
+    "order": 103
+  },
+  {
+    "n": 23,
+    "ar": "المؤمنون",
+    "en": "Al-Mu'minun",
+    "meaning": "The Believers",
+    "sq": "El Muminun",
+    "ayahs": 118,
+    "place": "makkah",
+    "order": 74
+  },
+  {
+    "n": 24,
+    "ar": "النور",
+    "en": "An-Nur",
+    "meaning": "The Light",
+    "sq": "En Nur",
+    "ayahs": 64,
+    "place": "madinah",
+    "order": 102
+  },
+  {
+    "n": 25,
+    "ar": "الفرقان",
+    "en": "Al-Furqan",
+    "meaning": "The Criterion",
+    "sq": "El Furkan",
+    "ayahs": 77,
+    "place": "makkah",
+    "order": 42
+  },
+  {
+    "n": 26,
+    "ar": "الشعراء",
+    "en": "Ash-Shu'ara",
+    "meaning": "The Poets",
+    "sq": "Esh Shuara",
+    "ayahs": 227,
+    "place": "makkah",
+    "order": 47
+  },
+  {
+    "n": 27,
+    "ar": "النمل",
+    "en": "An-Naml",
+    "meaning": "The Ant",
+    "sq": "En Neml",
+    "ayahs": 93,
+    "place": "makkah",
+    "order": 48
+  },
+  {
+    "n": 28,
+    "ar": "القصص",
+    "en": "Al-Qasas",
+    "meaning": "The Stories",
+    "sq": "El Kasas",
+    "ayahs": 88,
+    "place": "makkah",
+    "order": 49
+  },
+  {
+    "n": 29,
+    "ar": "العنكبوت",
+    "en": "Al-'Ankabut",
+    "meaning": "The Spider",
+    "sq": "El Ankebut",
+    "ayahs": 69,
+    "place": "makkah",
+    "order": 85
+  },
+  {
+    "n": 30,
+    "ar": "الروم",
+    "en": "Ar-Rum",
+    "meaning": "The Romans",
+    "sq": "Er Rrum",
+    "ayahs": 60,
+    "place": "makkah",
+    "order": 84
+  },
+  {
+    "n": 31,
+    "ar": "لقمان",
+    "en": "Luqman",
+    "meaning": "Luqman",
+    "sq": "Lukman",
+    "ayahs": 34,
+    "place": "makkah",
+    "order": 57
+  },
+  {
+    "n": 32,
+    "ar": "السجدة",
+    "en": "As-Sajdah",
+    "meaning": "The Prostration",
+    "sq": "Es Sexhde",
+    "ayahs": 30,
+    "place": "makkah",
+    "order": 75
+  },
+  {
+    "n": 33,
+    "ar": "الأحزاب",
+    "en": "Al-Ahzab",
+    "meaning": "The Combined Forces",
+    "sq": "El Ahzab",
+    "ayahs": 73,
+    "place": "madinah",
+    "order": 90
+  },
+  {
+    "n": 34,
+    "ar": "سبإ",
+    "en": "Saba",
+    "meaning": "Sheba",
+    "sq": "Sebe’",
+    "ayahs": 54,
+    "place": "makkah",
+    "order": 58
+  },
+  {
+    "n": 35,
+    "ar": "فاطر",
+    "en": "Fatir",
+    "meaning": "Originator",
+    "sq": "Fatir",
+    "ayahs": 45,
+    "place": "makkah",
+    "order": 43
+  },
+  {
+    "n": 36,
+    "ar": "يس",
+    "en": "Ya-Sin",
+    "meaning": "Ya Sin",
+    "sq": "Jasin",
+    "ayahs": 83,
+    "place": "makkah",
+    "order": 41
+  },
+  {
+    "n": 37,
+    "ar": "الصافات",
+    "en": "As-Saffat",
+    "meaning": "Those who set the Ranks",
+    "sq": "Es Saffat",
+    "ayahs": 182,
+    "place": "makkah",
+    "order": 56
+  },
+  {
+    "n": 38,
+    "ar": "ص",
+    "en": "Sad",
+    "meaning": "The Letter \"Saad\"",
+    "sq": "Sad",
+    "ayahs": 88,
+    "place": "makkah",
+    "order": 38
+  },
+  {
+    "n": 39,
+    "ar": "الزمر",
+    "en": "Az-Zumar",
+    "meaning": "The Troops",
+    "sq": "Zumer",
+    "ayahs": 75,
+    "place": "makkah",
+    "order": 59
+  },
+  {
+    "n": 40,
+    "ar": "غافر",
+    "en": "Ghafir",
+    "meaning": "The Forgiver",
+    "sq": "Gafir",
+    "ayahs": 85,
+    "place": "makkah",
+    "order": 60
+  },
+  {
+    "n": 41,
+    "ar": "فصلت",
+    "en": "Fussilat",
+    "meaning": "Explained in Detail",
+    "sq": "Fussilet",
+    "ayahs": 54,
+    "place": "makkah",
+    "order": 61
+  },
+  {
+    "n": 42,
+    "ar": "الشورى",
+    "en": "Ash-Shuraa",
+    "meaning": "The Consultation",
+    "sq": "Esh Shura",
+    "ayahs": 53,
+    "place": "makkah",
+    "order": 62
+  },
+  {
+    "n": 43,
+    "ar": "الزخرف",
+    "en": "Az-Zukhruf",
+    "meaning": "The Ornaments of Gold",
+    "sq": "Ez Zuhruf",
+    "ayahs": 89,
+    "place": "makkah",
+    "order": 63
+  },
+  {
+    "n": 44,
+    "ar": "الدخان",
+    "en": "Ad-Dukhan",
+    "meaning": "The Smoke",
+    "sq": "Ed Duhan",
+    "ayahs": 59,
+    "place": "makkah",
+    "order": 64
+  },
+  {
+    "n": 45,
+    "ar": "الجاثية",
+    "en": "Al-Jathiyah",
+    "meaning": "The Crouching",
+    "sq": "El Xhathije",
+    "ayahs": 37,
+    "place": "makkah",
+    "order": 65
+  },
+  {
+    "n": 46,
+    "ar": "الأحقاف",
+    "en": "Al-Ahqaf",
+    "meaning": "The Wind-Curved Sandhills",
+    "sq": "El Ahkaf",
+    "ayahs": 35,
+    "place": "makkah",
+    "order": 66
+  },
+  {
+    "n": 47,
+    "ar": "محمد",
+    "en": "Muhammad",
+    "meaning": "Muhammad",
+    "sq": "Muhamed",
+    "ayahs": 38,
+    "place": "madinah",
+    "order": 95
+  },
+  {
+    "n": 48,
+    "ar": "الفتح",
+    "en": "Al-Fath",
+    "meaning": "The Victory",
+    "sq": "El Fet-h",
+    "ayahs": 29,
+    "place": "madinah",
+    "order": 111
+  },
+  {
+    "n": 49,
+    "ar": "الحجرات",
+    "en": "Al-Hujurat",
+    "meaning": "The Rooms",
+    "sq": "El Huxhurat",
+    "ayahs": 18,
+    "place": "madinah",
+    "order": 106
+  },
+  {
+    "n": 50,
+    "ar": "ق",
+    "en": "Qaf",
+    "meaning": "The Letter \"Qaf\"",
+    "sq": "Kaf",
+    "ayahs": 45,
+    "place": "makkah",
+    "order": 34
+  },
+  {
+    "n": 51,
+    "ar": "الذاريات",
+    "en": "Adh-Dhariyat",
+    "meaning": "The Winnowing Winds",
+    "sq": "Edh Dharijat",
+    "ayahs": 60,
+    "place": "makkah",
+    "order": 67
+  },
+  {
+    "n": 52,
+    "ar": "الطور",
+    "en": "At-Tur",
+    "meaning": "The Mount",
+    "sq": "Et Tur",
+    "ayahs": 49,
+    "place": "makkah",
+    "order": 76
+  },
+  {
+    "n": 53,
+    "ar": "النجم",
+    "en": "An-Najm",
+    "meaning": "The Star",
+    "sq": "En Nexhm",
+    "ayahs": 62,
+    "place": "makkah",
+    "order": 23
+  },
+  {
+    "n": 54,
+    "ar": "القمر",
+    "en": "Al-Qamar",
+    "meaning": "The Moon",
+    "sq": "El Kamer",
+    "ayahs": 55,
+    "place": "makkah",
+    "order": 37
+  },
+  {
+    "n": 55,
+    "ar": "الرحمن",
+    "en": "Ar-Rahman",
+    "meaning": "The Beneficent",
+    "sq": "Err Rrahman",
+    "ayahs": 78,
+    "place": "madinah",
+    "order": 97
+  },
+  {
+    "n": 56,
+    "ar": "الواقعة",
+    "en": "Al-Waqi'ah",
+    "meaning": "The Inevitable",
+    "sq": "El Vakia",
+    "ayahs": 96,
+    "place": "makkah",
+    "order": 46
+  },
+  {
+    "n": 57,
+    "ar": "الحديد",
+    "en": "Al-Hadid",
+    "meaning": "The Iron",
+    "sq": "El Hadid",
+    "ayahs": 29,
+    "place": "madinah",
+    "order": 94
+  },
+  {
+    "n": 58,
+    "ar": "المجادلة",
+    "en": "Al-Mujadila",
+    "meaning": "The Pleading Woman",
+    "sq": "El Muxhadele",
+    "ayahs": 22,
+    "place": "madinah",
+    "order": 105
+  },
+  {
+    "n": 59,
+    "ar": "الحشر",
+    "en": "Al-Hashr",
+    "meaning": "The Exile",
+    "sq": "El Hashr",
+    "ayahs": 24,
+    "place": "madinah",
+    "order": 101
+  },
+  {
+    "n": 60,
+    "ar": "الممتحنة",
+    "en": "Al-Mumtahanah",
+    "meaning": "She that is to be examined",
+    "sq": "El Mumtehine",
+    "ayahs": 13,
+    "place": "madinah",
+    "order": 91
+  },
+  {
+    "n": 61,
+    "ar": "الصف",
+    "en": "As-Saf",
+    "meaning": "The Ranks",
+    "sq": "Es Saff",
+    "ayahs": 14,
+    "place": "madinah",
+    "order": 109
+  },
+  {
+    "n": 62,
+    "ar": "الجمعة",
+    "en": "Al-Jumu'ah",
+    "meaning": "The Congregation, Friday",
+    "sq": "El Xhumua",
+    "ayahs": 11,
+    "place": "madinah",
+    "order": 110
+  },
+  {
+    "n": 63,
+    "ar": "المنافقون",
+    "en": "Al-Munafiqun",
+    "meaning": "The Hypocrites",
+    "sq": "El Munafikun",
+    "ayahs": 11,
+    "place": "madinah",
+    "order": 104
+  },
+  {
+    "n": 64,
+    "ar": "التغابن",
+    "en": "At-Taghabun",
+    "meaning": "The Mutual Disillusion",
+    "sq": "Et Tegabun",
+    "ayahs": 18,
+    "place": "madinah",
+    "order": 108
+  },
+  {
+    "n": 65,
+    "ar": "الطلاق",
+    "en": "At-Talaq",
+    "meaning": "The Divorce",
+    "sq": "Et Talak",
+    "ayahs": 12,
+    "place": "madinah",
+    "order": 99
+  },
+  {
+    "n": 66,
+    "ar": "التحريم",
+    "en": "At-Tahrim",
+    "meaning": "The Prohibition",
+    "sq": "Et Tahrim",
+    "ayahs": 12,
+    "place": "madinah",
+    "order": 107
+  },
+  {
+    "n": 67,
+    "ar": "الملك",
+    "en": "Al-Mulk",
+    "meaning": "The Sovereignty",
+    "sq": "El Mulk",
+    "ayahs": 30,
+    "place": "makkah",
+    "order": 77
+  },
+  {
+    "n": 68,
+    "ar": "القلم",
+    "en": "Al-Qalam",
+    "meaning": "The Pen",
+    "sq": "El Kalem",
+    "ayahs": 52,
+    "place": "makkah",
+    "order": 2
+  },
+  {
+    "n": 69,
+    "ar": "الحاقة",
+    "en": "Al-Haqqah",
+    "meaning": "The Reality",
+    "sq": "El Hakkah",
+    "ayahs": 52,
+    "place": "makkah",
+    "order": 78
+  },
+  {
+    "n": 70,
+    "ar": "المعارج",
+    "en": "Al-Ma'arij",
+    "meaning": "The Ascending Stairways",
+    "sq": "El Mearixh",
+    "ayahs": 44,
+    "place": "makkah",
+    "order": 79
+  },
+  {
+    "n": 71,
+    "ar": "نوح",
+    "en": "Nuh",
+    "meaning": "Noah",
+    "sq": "Nuh",
+    "ayahs": 28,
+    "place": "makkah",
+    "order": 71
+  },
+  {
+    "n": 72,
+    "ar": "الجن",
+    "en": "Al-Jinn",
+    "meaning": "The Jinn",
+    "sq": "El Xhinn",
+    "ayahs": 28,
+    "place": "makkah",
+    "order": 40
+  },
+  {
+    "n": 73,
+    "ar": "المزمل",
+    "en": "Al-Muzzammil",
+    "meaning": "The Enshrouded One",
+    "sq": "El Muzzemmil",
+    "ayahs": 20,
+    "place": "makkah",
+    "order": 3
+  },
+  {
+    "n": 74,
+    "ar": "المدثر",
+    "en": "Al-Muddaththir",
+    "meaning": "The Cloaked One",
+    "sq": "El Mudethir",
+    "ayahs": 56,
+    "place": "makkah",
+    "order": 4
+  },
+  {
+    "n": 75,
+    "ar": "القيامة",
+    "en": "Al-Qiyamah",
+    "meaning": "The Resurrection",
+    "sq": "El Kijame",
+    "ayahs": 40,
+    "place": "makkah",
+    "order": 31
+  },
+  {
+    "n": 76,
+    "ar": "الانسان",
+    "en": "Al-Insan",
+    "meaning": "The Man",
+    "sq": "El Insan",
+    "ayahs": 31,
+    "place": "madinah",
+    "order": 98
+  },
+  {
+    "n": 77,
+    "ar": "المرسلات",
+    "en": "Al-Mursalat",
+    "meaning": "The Emissaries",
+    "sq": "El Murselat",
+    "ayahs": 50,
+    "place": "makkah",
+    "order": 33
+  },
+  {
+    "n": 78,
+    "ar": "النبإ",
+    "en": "An-Naba",
+    "meaning": "The Tidings",
+    "sq": "En Nebe’",
+    "ayahs": 40,
+    "place": "makkah",
+    "order": 80
+  },
+  {
+    "n": 79,
+    "ar": "النازعات",
+    "en": "An-Nazi'at",
+    "meaning": "Those who drag forth",
+    "sq": "En Naziat",
+    "ayahs": 46,
+    "place": "makkah",
+    "order": 81
+  },
+  {
+    "n": 80,
+    "ar": "عبس",
+    "en": "'Abasa",
+    "meaning": "He Frowned",
+    "sq": "Abese",
+    "ayahs": 42,
+    "place": "makkah",
+    "order": 24
+  },
+  {
+    "n": 81,
+    "ar": "التكوير",
+    "en": "At-Takwir",
+    "meaning": "The Overthrowing",
+    "sq": "Et Tekvir",
+    "ayahs": 29,
+    "place": "makkah",
+    "order": 7
+  },
+  {
+    "n": 82,
+    "ar": "الإنفطار",
+    "en": "Al-Infitar",
+    "meaning": "The Cleaving",
+    "sq": "El Infitar",
+    "ayahs": 19,
+    "place": "makkah",
+    "order": 82
+  },
+  {
+    "n": 83,
+    "ar": "المطففين",
+    "en": "Al-Mutaffifin",
+    "meaning": "The Defrauding",
+    "sq": "El Mutaffifin",
+    "ayahs": 36,
+    "place": "makkah",
+    "order": 86
+  },
+  {
+    "n": 84,
+    "ar": "الإنشقاق",
+    "en": "Al-Inshiqaq",
+    "meaning": "The Sundering",
+    "sq": "El Inshikak",
+    "ayahs": 25,
+    "place": "makkah",
+    "order": 83
+  },
+  {
+    "n": 85,
+    "ar": "البروج",
+    "en": "Al-Buruj",
+    "meaning": "The Mansions of the Stars",
+    "sq": "El Buruxh",
+    "ayahs": 22,
+    "place": "makkah",
+    "order": 27
+  },
+  {
+    "n": 86,
+    "ar": "الطارق",
+    "en": "At-Tariq",
+    "meaning": "The Nightcommer",
+    "sq": "Et Tarik",
+    "ayahs": 17,
+    "place": "makkah",
+    "order": 36
+  },
+  {
+    "n": 87,
+    "ar": "الأعلى",
+    "en": "Al-A'la",
+    "meaning": "The Most High",
+    "sq": "El A’la",
+    "ayahs": 19,
+    "place": "makkah",
+    "order": 8
+  },
+  {
+    "n": 88,
+    "ar": "الغاشية",
+    "en": "Al-Ghashiyah",
+    "meaning": "The Overwhelming",
+    "sq": "El Gashije",
+    "ayahs": 26,
+    "place": "makkah",
+    "order": 68
+  },
+  {
+    "n": 89,
+    "ar": "الفجر",
+    "en": "Al-Fajr",
+    "meaning": "The Dawn",
+    "sq": "El Fexhr",
+    "ayahs": 30,
+    "place": "makkah",
+    "order": 10
+  },
+  {
+    "n": 90,
+    "ar": "البلد",
+    "en": "Al-Balad",
+    "meaning": "The City",
+    "sq": "El Beled",
+    "ayahs": 20,
+    "place": "makkah",
+    "order": 35
+  },
+  {
+    "n": 91,
+    "ar": "الشمس",
+    "en": "Ash-Shams",
+    "meaning": "The Sun",
+    "sq": "Esh Shems",
+    "ayahs": 15,
+    "place": "makkah",
+    "order": 26
+  },
+  {
+    "n": 92,
+    "ar": "الليل",
+    "en": "Al-Layl",
+    "meaning": "The Night",
+    "sq": "El Lejl",
+    "ayahs": 21,
+    "place": "makkah",
+    "order": 9
+  },
+  {
+    "n": 93,
+    "ar": "الضحى",
+    "en": "Ad-Duhaa",
+    "meaning": "The Morning Hours",
+    "sq": "Ed Duha",
+    "ayahs": 11,
+    "place": "makkah",
+    "order": 11
+  },
+  {
+    "n": 94,
+    "ar": "الشرح",
+    "en": "Ash-Sharh",
+    "meaning": "The Relief",
+    "sq": "Esh Sherh",
+    "ayahs": 8,
+    "place": "makkah",
+    "order": 12
+  },
+  {
+    "n": 95,
+    "ar": "التين",
+    "en": "At-Tin",
+    "meaning": "The Fig",
+    "sq": "Et Tin",
+    "ayahs": 8,
+    "place": "makkah",
+    "order": 28
+  },
+  {
+    "n": 96,
+    "ar": "العلق",
+    "en": "Al-'Alaq",
+    "meaning": "The Clot",
+    "sq": "El Alak",
+    "ayahs": 19,
+    "place": "makkah",
+    "order": 1
+  },
+  {
+    "n": 97,
+    "ar": "القدر",
+    "en": "Al-Qadr",
+    "meaning": "The Power",
+    "sq": "El Kadr",
+    "ayahs": 5,
+    "place": "makkah",
+    "order": 25
+  },
+  {
+    "n": 98,
+    "ar": "البينة",
+    "en": "Al-Bayyinah",
+    "meaning": "The Clear Proof",
+    "sq": "El Bejjine",
+    "ayahs": 8,
+    "place": "madinah",
+    "order": 100
+  },
+  {
+    "n": 99,
+    "ar": "الزلزلة",
+    "en": "Az-Zalzalah",
+    "meaning": "The Earthquake",
+    "sq": "Ez Zelzele",
+    "ayahs": 8,
+    "place": "madinah",
+    "order": 93
+  },
+  {
+    "n": 100,
+    "ar": "العاديات",
+    "en": "Al-'Adiyat",
+    "meaning": "The Courser",
+    "sq": "El Adijat",
+    "ayahs": 11,
+    "place": "makkah",
+    "order": 14
+  },
+  {
+    "n": 101,
+    "ar": "القارعة",
+    "en": "Al-Qari'ah",
+    "meaning": "The Calamity",
+    "sq": "El Karia",
+    "ayahs": 11,
+    "place": "makkah",
+    "order": 30
+  },
+  {
+    "n": 102,
+    "ar": "التكاثر",
+    "en": "At-Takathur",
+    "meaning": "The Rivalry in world increase",
+    "sq": "Et Tekathur",
+    "ayahs": 8,
+    "place": "makkah",
+    "order": 16
+  },
+  {
+    "n": 103,
+    "ar": "العصر",
+    "en": "Al-'Asr",
+    "meaning": "The Declining Day",
+    "sq": "El Asr",
+    "ayahs": 3,
+    "place": "makkah",
+    "order": 13
+  },
+  {
+    "n": 104,
+    "ar": "الهمزة",
+    "en": "Al-Humazah",
+    "meaning": "The Traducer",
+    "sq": "El Hemze",
+    "ayahs": 9,
+    "place": "makkah",
+    "order": 32
+  },
+  {
+    "n": 105,
+    "ar": "الفيل",
+    "en": "Al-Fil",
+    "meaning": "The Elephant",
+    "sq": "El Fil",
+    "ayahs": 5,
+    "place": "makkah",
+    "order": 19
+  },
+  {
+    "n": 106,
+    "ar": "قريش",
+    "en": "Quraysh",
+    "meaning": "Quraysh",
+    "sq": "Kurejsh",
+    "ayahs": 4,
+    "place": "makkah",
+    "order": 29
+  },
+  {
+    "n": 107,
+    "ar": "الماعون",
+    "en": "Al-Ma'un",
+    "meaning": "The Small kindnesses",
+    "sq": "El Maun",
+    "ayahs": 7,
+    "place": "makkah",
+    "order": 17
+  },
+  {
+    "n": 108,
+    "ar": "الكوثر",
+    "en": "Al-Kawthar",
+    "meaning": "The Abundance",
+    "sq": "El Kevther",
+    "ayahs": 3,
+    "place": "makkah",
+    "order": 15
+  },
+  {
+    "n": 109,
+    "ar": "الكافرون",
+    "en": "Al-Kafirun",
+    "meaning": "The Disbelievers",
+    "sq": "El Kafirun",
+    "ayahs": 6,
+    "place": "makkah",
+    "order": 18
+  },
+  {
+    "n": 110,
+    "ar": "النصر",
+    "en": "An-Nasr",
+    "meaning": "The Divine Support",
+    "sq": "En Nasr",
+    "ayahs": 3,
+    "place": "madinah",
+    "order": 114
+  },
+  {
+    "n": 111,
+    "ar": "المسد",
+    "en": "Al-Masad",
+    "meaning": "The Palm Fiber",
+    "sq": "El Mesed",
+    "ayahs": 5,
+    "place": "makkah",
+    "order": 6
+  },
+  {
+    "n": 112,
+    "ar": "الإخلاص",
+    "en": "Al-Ikhlas",
+    "meaning": "The Sincerity",
+    "sq": "El Ihlas",
+    "ayahs": 4,
+    "place": "makkah",
+    "order": 22
+  },
+  {
+    "n": 113,
+    "ar": "الفلق",
+    "en": "Al-Falaq",
+    "meaning": "The Daybreak",
+    "sq": "El Felek",
+    "ayahs": 5,
+    "place": "makkah",
+    "order": 20
+  },
+  {
+    "n": 114,
+    "ar": "الناس",
+    "en": "An-Nas",
+    "meaning": "Mankind",
+    "sq": "En Nas",
+    "ayahs": 6,
+    "place": "makkah",
+    "order": 21
+  }
+]

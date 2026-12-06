@@ -1,0 +1,11 @@
+[
+  { "id": "english_saheeh", "lang": "en", "name": "Saheeh International", "source": "quranenc", "fallback": "en.sahih", "fallbackName": "Saheeh International" },
+  { "id": "english_rwwad", "lang": "en", "name": "Rowad Translation Center", "source": "quranenc", "fallback": "en.sahih", "fallbackName": "Saheeh International" },
+  { "id": "english_hilali_khan", "lang": "en", "name": "Hilali & Khan", "source": "quranenc", "fallback": "en.hilali", "fallbackName": "Hilali & Khan" },
+  { "id": "en.pickthall", "lang": "en", "name": "M. M. Pickthall", "source": "alquran" },
+  { "id": "en.yusufali", "lang": "en", "name": "A. Yusuf Ali", "source": "alquran" },
+  { "id": "albanian_nahi", "lang": "sq", "name": "Hasan Efendi Nahi", "source": "quranenc", "fallback": "sq.nahi", "fallbackName": "Hasan Efendi Nahi" },
+  { "id": "albanian_rwwad", "lang": "sq", "name": "Rowad Translation Center", "source": "quranenc", "fallback": "sq.ahmeti", "fallbackName": "Sherif Ahmeti" },
+  { "id": "sq.ahmeti", "lang": "sq", "name": "Sherif Ahmeti", "source": "alquran" },
+  { "id": "sq.mehdiu", "lang": "sq", "name": "Feti Mehdiu", "source": "alquran" }
+]

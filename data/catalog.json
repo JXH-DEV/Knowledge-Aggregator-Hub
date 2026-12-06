@@ -1,0 +1,4315 @@
+{
+  "name": "Kutubhane",
+  "version": "2.0.0",
+  "verified": "2026-11-16",
+  "description": {
+    "en": "Free Qur'an, hadith and fiqh books in English and Albanian, and the public APIs that serve them.",
+    "sq": "Libra falas të Kuranit, hadithit dhe fikhut në anglisht dhe shqip, dhe API-të publike që i ofrojnë."
+  },
+  "licenses": {
+    "pd": {
+      "en": "Public domain",
+      "sq": "Domen publik"
+    },
+    "free": {
+      "en": "Free to read",
+      "sq": "Falas për lexim"
+    },
+    "open": {
+      "en": "Open licence",
+      "sq": "Licencë e hapur"
+    }
+  },
+  "books": [
+    {
+      "id": "quran-saheeh",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Qur'an (Saheeh International)",
+        "sq": "Kurani (përkthimi Saheeh International)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Saheeh International (1997)",
+      "year": 1997,
+      "desc": {
+        "en": "Plain modern English, and one of the most widely read translations today.",
+        "sq": "Anglisht e thjeshtë bashkëkohore, një nga përkthimet më të lexuara sot."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "na",
+      "reader": {
+        "type": "quran",
+        "translation": "english_saheeh"
+      },
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-translation-of-the-meanings-of-the-quran.pdf",
+          "size": "22.21 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/78592/"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "AlQuran Cloud",
+          "url": "https://api.alquran.cloud/v1/surah/1/en.sahih"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/api/v1/translation/sura/english_saheeh/1"
+        }
+      ]
+    },
+    {
+      "id": "quran-hilali-khan",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Noble Qur'an (Hilali & Khan)",
+        "sq": "Kurani Fisnik (Hilali dhe Khan)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Muhammad Taqi-ud-Din al-Hilali, Muhammad Muhsin Khan",
+      "year": null,
+      "desc": {
+        "en": "Explanatory translation with bracketed commentary from Tabari, Qurtubi and Ibn Kathir, printed by the King Fahd Complex in Madinah.",
+        "sq": "Përkthim shpjegues me komente në kllapa nga Taberiu, Kurtubiu dhe Ibn Kethiri, i botuar nga Kompleksi i Mbretit Fehd në Medine."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "na",
+      "reader": {
+        "type": "quran",
+        "translation": "english_hilali_khan"
+      },
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_translation_of_the_Meanings_kuran.pdf",
+          "size": "18.9 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/1237/"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "AlQuran Cloud",
+          "url": "https://api.alquran.cloud/v1/surah/1/en.hilali"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/api/v1/translation/sura/english_hilali_khan/1"
+        }
+      ]
+    },
+    {
+      "id": "quran-rowad-en",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "Explanation of the Meanings of the Noble Qur'an (Rowad)",
+        "sq": "Shpjegimi i kuptimeve të Kuranit Fisnik (Rowad, anglisht)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Rowad Translation Center",
+      "year": null,
+      "desc": {
+        "en": "A recent team translation from the Rowad Translation Center, reviewed and kept up to date on QuranEnc.",
+        "sq": "Përkthim i ri i Qendrës së Përkthimit Rowad, i rishikuar dhe i përditësuar rregullisht në QuranEnc."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "na",
+      "reader": {
+        "type": "quran",
+        "translation": "english_rwwad"
+      },
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-translation-the-meaning-of-quran-pure.pdf",
+          "size": "16.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2830633/"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/en/browse/english_rwwad"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/api/v1/translation/sura/english_rwwad/1"
+        }
+      ]
+    },
+    {
+      "id": "quran-three",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "Three translations side by side: Yusuf Ali, Pickthall, Shakir",
+        "sq": "Tre përkthime krah për krah: Jusuf Ali, Pikthall, Shakir"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Abdullah Yusuf Ali (1934), M. M. Pickthall (1930), M. H. Shakir",
+      "year": null,
+      "desc": {
+        "en": "The three classic 20th-century translations aligned verse by verse, as a free Project Gutenberg e-book (HTML, EPUB, plain text).",
+        "sq": "Tre përkthimet klasike të shekullit XX, të radhitura ajet për ajet, si libër elektronik falas në Project Gutenberg (HTML, EPUB, tekst)."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "na",
+      "reader": {
+        "type": "quran",
+        "translation": "en.yusufali"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/16955"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "AlQuran Cloud",
+          "url": "https://api.alquran.cloud/v1/ayah/2:255/editions/en.yusufali,en.pickthall,en.shakir"
+        }
+      ]
+    },
+    {
+      "id": "quran-abdel-haleem",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Qur'an (M. A. S. Abdel Haleem)",
+        "sq": "Kurani (M. A. S. Abdel Haleem)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "M. A. S. Abdel Haleem (2004)",
+      "year": 2004,
+      "desc": {
+        "en": "Fluent academic translation (Oxford, 2004). Quran.com lets you read it for free, although the printed book is still under copyright.",
+        "sq": "Përkthim akademik i rrjedhshëm (Oxford, 2004). Quran.com ju lejon ta lexoni falas, edhe pse libri i shtypur ka ende të drejta autori."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "na",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Quran.com",
+          "url": "https://quran.com/1?translations=85"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "Quran.com",
+          "url": "https://api.quran.com/api/v4/verses/by_key/2:255?translations=85"
+        }
+      ]
+    },
+    {
+      "id": "quran-rodwell",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Koran (J. M. Rodwell, 1861)",
+        "sq": "Kurani (J. M. Rodwell, 1861)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "John Medows Rodwell (1861)",
+      "year": 1861,
+      "desc": {
+        "en": "Historical translation by an English clergyman, with the surahs in the order he thought they were revealed. Mostly of interest for the history of English translations.",
+        "sq": "Përkthim historik nga një klerik anglez, me suret sipas rendit që ai mendonte se ishin shpallur. Ka interes kryesisht për historinë e përkthimeve në anglisht."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "na",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/2800"
+        }
+      ]
+    },
+    {
+      "id": "quran-sale",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Koran (George Sale, 1734)",
+        "sq": "Kurani (George Sale, 1734)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "George Sale (1734)",
+      "year": 1734,
+      "desc": {
+        "en": "The first widely read English translation, with a long 'Preliminary Discourse'. Of historical interest only.",
+        "sq": "Përkthimi i parë anglisht që u lexua gjerësisht, me një 'Hyrje paraprake' të gjatë. Ka vlerë vetëm historike."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "na",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/7440"
+        }
+      ]
+    },
+    {
+      "id": "quran-sq-ahmeti",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Noble Qur'an in Albanian (Sherif Ahmeti)",
+        "sq": "Kurani Fisnik dhe përkthimi i domethënieve të tij në gjuhën shqipe (Sherif Ahmeti)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Sherif Ahmeti",
+      "year": null,
+      "desc": {
+        "en": "The best-known Albanian translation, printed by the King Fahd Complex in Madinah. There are two PDF editions, and you can also read it in the Qur'an reader here.",
+        "sq": "Përkthimi më i njohur shqip, i botuar nga Kompleksi i Mbretit Fehd në Medine. Ka dy botime PDF, dhe mund ta lexoni edhe në lexuesin e Kuranit këtu."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "reader": {
+        "type": "quran",
+        "translation": "sq.ahmeti"
+      },
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Kurani_Fisnik.pdf",
+          "size": "2.1 MB"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Qurani_Fisnik.pdf",
+          "size": "26.6 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/232/"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "AlQuran Cloud",
+          "url": "https://api.alquran.cloud/v1/surah/1/sq.ahmeti"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "Quran.com",
+          "url": "https://api.quran.com/api/v4/quran/translations/89?chapter_number=1"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-sherifahmeti/1.json"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "Tanzil",
+          "url": "https://tanzil.net/trans/sq.ahmeti"
+        }
+      ]
+    },
+    {
+      "id": "quran-sq-nahi",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Majestic Qur'an in Albanian (Hasan I. Nahi)",
+        "sq": "Kurani i madhërishëm (Hasan I. Nahi)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Hasan Efendi Nahi",
+      "year": 2006,
+      "desc": {
+        "en": "Hasan Efendi Nahi's translation, edited by the Albanian Institute of Islamic Thought and Civilization (2006).",
+        "sq": "Përkthimi i Hasan Efendi Nahit, i redaktuar nga Instituti Shqiptar i Mendimit dhe i Qytetërimit Islam (2006)."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "reader": {
+        "type": "quran",
+        "translation": "albanian_nahi"
+      },
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-kurani-madherishem.pdf",
+          "size": "1.92 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/332470/"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/en/browse/albanian_nahi"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/api/v1/translation/sura/albanian_nahi/1"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "AlQuran Cloud",
+          "url": "https://api.alquran.cloud/v1/surah/1/sq.nahi"
+        }
+      ]
+    },
+    {
+      "id": "quran-sq-mehdiu",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Qur'an in Albanian (Feti Mehdiu)",
+        "sq": "Kurani (përkthimi i Feti Mehdiut)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Feti Mehdiu",
+      "year": null,
+      "desc": {
+        "en": "Feti Mehdiu's translation. Tanzil has the full text, and you can read it in the Qur'an reader here.",
+        "sq": "Përkthimi i Feti Mehdiut. Tanzil ka tekstin e plotë, dhe mund ta lexoni edhe në lexuesin e Kuranit këtu."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "reader": {
+        "type": "quran",
+        "translation": "sq.mehdiu"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "Tanzil",
+          "url": "https://tanzil.net/trans/sq.mehdiu"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "AlQuran Cloud",
+          "url": "https://api.alquran.cloud/v1/surah/1/sq.mehdiu"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-fetimehdiu/2/255.json"
+        }
+      ]
+    },
+    {
+      "id": "quran-sq-rowad",
+      "cat": "quran",
+      "sub": "translation",
+      "madhhab": null,
+      "title": {
+        "en": "The Qur'an in Albanian (Rowad Translation Center)",
+        "sq": "Kurani (përkthimi shqip i Qendrës Rowad)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": "Rowad Translation Center",
+      "year": null,
+      "desc": {
+        "en": "A new reviewed Albanian translation with footnotes, published on QuranEnc with downloadable files.",
+        "sq": "Përkthim i ri shqip i rishikuar, me shënime, i botuar në QuranEnc me skedarë për shkarkim."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "reader": {
+        "type": "quran",
+        "translation": "albanian_rwwad"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/en/browse/albanian_rwwad"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "QuranEnc",
+          "url": "https://quranenc.com/api/v1/translation/sura/albanian_rwwad/1"
+        }
+      ]
+    },
+    {
+      "id": "quran-tanzil",
+      "cat": "quran",
+      "sub": "data",
+      "madhhab": null,
+      "title": {
+        "en": "Tanzil: verified Qur'an text and translations",
+        "sq": "Tanzil: teksti i verifikuar i Kuranit dhe përkthimet"
+      },
+      "ar": "تنزيل",
+      "author": null,
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Download the Arabic text in several scripts plus 100+ translations, including Albanian (sq.ahmeti, sq.mehdiu, sq.nahi), as plain text, XML or SQL.",
+        "sq": "Shkarkoni tekstin arab në disa shkrime dhe mbi 100 përkthime, përfshirë shqipen (sq.ahmeti, sq.mehdiu, sq.nahi), si tekst, XML ose SQL."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "open",
+      "sq": "available",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Tanzil",
+          "url": "https://tanzil.net/download/"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "Tanzil",
+          "url": "https://tanzil.net/trans/"
+        }
+      ]
+    },
+    {
+      "id": "quran-corpus",
+      "cat": "quran",
+      "sub": "study",
+      "madhhab": null,
+      "title": {
+        "en": "Quranic Arabic Corpus (word by word)",
+        "sq": "Korpusi arab i Kuranit (fjalë për fjalë)"
+      },
+      "ar": "القرآن الكريم",
+      "author": null,
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Word-by-word English glosses, grammar and morphology for every verse. Handy if you're translating straight from the Arabic.",
+        "sq": "Përkthim fjalë për fjalë në anglisht, gramatikë dhe morfologji për çdo ajet. I dobishëm kur përktheni drejtpërdrejt nga arabishtja."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "open",
+      "sq": "na",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Quranic Arabic Corpus",
+          "url": "https://corpus.quran.com/"
+        }
+      ]
+    },
+    {
+      "id": "tafsir-ibn-kathir",
+      "cat": "quran",
+      "sub": "tafsir",
+      "madhhab": null,
+      "title": {
+        "en": "Tafsir Ibn Kathir (abridged, English)",
+        "sq": "Tefsiri i Ibn Kethirit (i shkurtuar, anglisht)"
+      },
+      "ar": "تفسير القرآن العظيم",
+      "author": "Ibn Kathir (d. 774/1373)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Probably the most widely read classical tafsir. The abridged English is free on Quran.com, and there's a separate PDF of his commentary on Surat al-Kahf.",
+        "sq": "Ndoshta tefsiri klasik më i lexuar. Versioni i shkurtuar anglisht lexohet falas në Quran.com, dhe ka edhe një PDF më vete me komentin e sures El-Kehf."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Quran.com",
+          "url": "https://quran.com/1:1/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "Quran.com",
+          "url": "https://api.quran.com/api/v4/tafsirs/169/by_ayah/1:1"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "Tafsir API",
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafisr-ibn-kathir/1/1.json"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_tafsir_surat_al_kahf_chapter_18.pdf",
+          "size": "1 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/314958/"
+        }
+      ]
+    },
+    {
+      "id": "tafsir-saadi-sq",
+      "cat": "quran",
+      "sub": "tafsir",
+      "madhhab": null,
+      "title": {
+        "en": "Tafsir al-Sa'di in Albanian (4 volumes)",
+        "sq": "Lehtësimi i Bujarit të Gjithmëshirshëm në komentimin e Fjalës së Bamirësit (Tefsiri i Sa'diut, 4 vëllime)"
+      },
+      "ar": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "author": "'Abd al-Rahman al-Sa'di (d. 1376/1956)",
+      "translator": "Uthman Agolli",
+      "year": null,
+      "desc": {
+        "en": "Al-Sa'di's full commentary, written in plain language, in four PDF volumes. The Tafsir API has the same text verse by verse.",
+        "sq": "Komenti i plotë i Sa'diut, i shkruar në gjuhë të thjeshtë, në katër vëllime PDF. Tafsir API ka të njëjtin tekst ajet për ajet."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/chain/tafseer_alsadii/sq_01_ELFATIHA_ELMAIDE.pdf",
+          "size": "24.32 MB",
+          "part": "1: el-Fatiha – el-Maide"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/chain/tafseer_alsadii/sq_02.ELENAM_ELISRA.pdf",
+          "size": "20.66 MB",
+          "part": "2: el-En'am – el-Isra"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/chain/tafseer_alsadii/sq_03_ELKEHF_ELSAFFAT.pdf",
+          "size": "19.95 MB",
+          "part": "3: el-Kehf – es-Saffat"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/chain/tafseer_alsadii/sq_04_SAD_ELNAS.pdf",
+          "size": "19.89 MB",
+          "part": "4: Sad – en-Nas"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2839809/"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "Tafsir API",
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/sq-saadi/1/1.json"
+        }
+      ]
+    },
+    {
+      "id": "tafsir-jalalayn",
+      "cat": "quran",
+      "sub": "tafsir",
+      "madhhab": null,
+      "title": {
+        "en": "Tafsir al-Jalalayn (English)",
+        "sq": "Tefsiri i Xhelalejnit (anglisht)"
+      },
+      "ar": "تفسير الجلالين",
+      "author": "Jalal al-Din al-Mahalli (d. 864/1459) and Jalal al-Din al-Suyuti (d. 911/1505)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "The short commentary by two authors that madrasas have taught for centuries.",
+        "sq": "Komenti i shkurtër i dy autorëve që medresetë e kanë mësuar për shekuj."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "Tafsir API",
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-al-jalalayn/1/1.json"
+        }
+      ]
+    },
+    {
+      "id": "tafsir-mukhtasar",
+      "cat": "quran",
+      "sub": "tafsir",
+      "madhhab": null,
+      "title": {
+        "en": "Al-Mukhtasar fi Tafsir al-Qur'an (English)",
+        "sq": "El-Muhtasar fi Tefsiril-Kuran (anglisht)"
+      },
+      "ar": "المختصر في تفسير القرآن الكريم",
+      "author": "Tafsir Center for Quranic Studies",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "A short modern commentary from the Tafsir Center for Quranic Studies.",
+        "sq": "Koment i shkurtër bashkëkohor nga Qendra e Tefsirit për Studime Kuranore."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "Tafsir API",
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafsir-al-mukhtasar/1/1.json"
+        }
+      ]
+    },
+    {
+      "id": "tafsir-last-tenth",
+      "cat": "quran",
+      "sub": "tafsir",
+      "madhhab": null,
+      "title": {
+        "en": "An Explanation of the Last Tenth of the Qur'an",
+        "sq": "Shpjegimi i pjesës së fundit të Kuranit"
+      },
+      "ar": "تفسير العشر الأخير",
+      "author": "Group of scholars (al-'Ushr al-Akhir project)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Short commentary on the final three juz' with rulings every Muslim needs. The Albanian edition comes from the same project.",
+        "sq": "Koment i shkurtër i tri xhuzeve të fundit, me dispozitat që i nevojiten çdo muslimani. Botimi shqip vjen nga i njëjti projekt."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Explanation_of_the_Last_Tenth_of_the_Quran.pdf",
+          "size": "32.1 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/178975/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Explanation_of_the_Last_Tenth_of_the_Quran.pdf",
+          "size": "65.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/384093/"
+        }
+      ]
+    },
+    {
+      "id": "quran-objectives",
+      "cat": "quran",
+      "sub": "study",
+      "madhhab": null,
+      "title": {
+        "en": "Objectives and Lessons of the Qur'anic Surahs",
+        "sq": "Qëllimet dhe mësimet e sureve të Kuranit"
+      },
+      "ar": null,
+      "author": "Arshad Basheer al-Madani",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Surah by surah summary of each chapter's main themes and lessons.",
+        "sq": "Përmbledhje sure pas sureje e temave dhe mësimeve kryesore të secilës."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-objectives-and-lessons-of-quranic-surah.pdf",
+          "size": "6.4 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2843303/"
+        }
+      ]
+    },
+    {
+      "id": "quran-sq-udhezimet",
+      "cat": "quran",
+      "sub": "study",
+      "madhhab": null,
+      "title": {
+        "en": "Guidance of the Qur'anic Surahs (Albanian)",
+        "sq": "Udhëzimet e sureve të Kuranit"
+      },
+      "ar": null,
+      "author": "Tadabbur Centre",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Main topics of each surah, prepared by the Tadabbur Centre to help readers reflect on the Qur'an.",
+        "sq": "Temat kryesore të çdo sureje, përgatitur nga Qendra 'Tedebbur' për ta ndihmuar lexuesin të meditojë mbi Kuranin."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Udhezimet_e_sureve.pdf",
+          "size": "4 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2783398/"
+        }
+      ]
+    },
+    {
+      "id": "quran-vocabulary",
+      "cat": "quran",
+      "sub": "study",
+      "madhhab": null,
+      "title": {
+        "en": "Vocabulary of the Holy Qur'an",
+        "sq": "Fjalori i Kuranit Fisnik"
+      },
+      "ar": null,
+      "author": "Abdullah Abbas Nadwi",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Arabic-English dictionary of every word in the Qur'an, arranged by root.",
+        "sq": "Fjalor arabisht-anglisht i çdo fjale të Kuranit, i renditur sipas rrënjës."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/chain/en_Islamic_Dictionaries/en_Vocabulary_Of_The_Holy_Quran.pdf",
+          "size": "65.7 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/401302/"
+        }
+      ]
+    },
+    {
+      "id": "quran-sq-texhvid",
+      "cat": "quran",
+      "sub": "study",
+      "madhhab": null,
+      "title": {
+        "en": "Tajwid for reading the Qur'an (Albanian)",
+        "sq": "Texhvid i preferuar – Kuran për të lexuar"
+      },
+      "ar": null,
+      "author": "Shefqet Krasniqi, Osman Abazi",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Albanian handbook on the rules of Qur'an recitation.",
+        "sq": "Doracak shqip për rregullat e leximit të Kuranit."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Texhvidi_i_preferuar_Kuran_per_te_lexuar.pdf",
+          "size": "342.9 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/231877/"
+        }
+      ]
+    },
+    {
+      "id": "bukhari",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": null,
+      "title": {
+        "en": "Sahih al-Bukhari",
+        "sq": "Sahihu i Buhariut"
+      },
+      "ar": "صحيح البخاري",
+      "author": "Muhammad ibn Isma'il al-Bukhari (d. 256/870)",
+      "translator": "Muhammad Muhsin Khan",
+      "year": null,
+      "desc": {
+        "en": "The most authentic hadith collection, in Muhsin Khan's translation. Read it here chapter by chapter, by book at IIUM, or as a PDF.",
+        "sq": "Përmbledhja më e saktë e haditheve, në përkthimin e Muhsin Khanit. Lexojeni këtu kapitull pas kapitulli, sipas librave në IIUM, ose si PDF."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "bukhari"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/hadith/bukhari/index.html"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Sahih_Al-Bukhari.pdf",
+          "size": "5.8 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/70510/"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json"
+        }
+      ]
+    },
+    {
+      "id": "muslim",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": null,
+      "title": {
+        "en": "Sahih Muslim",
+        "sq": "Sahihu i Muslimit"
+      },
+      "ar": "صحيح مسلم",
+      "author": "Muslim ibn al-Hajjaj (d. 261/875)",
+      "translator": "Abdul Hamid Siddiqui",
+      "year": null,
+      "desc": {
+        "en": "The second of the two Sahihs, in Abdul Hamid Siddiqui's translation.",
+        "sq": "I dyti nga dy Sahihët, në përkthimin e Abdul Hamid Sidikit."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "muslim"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/hadith/muslim/index.html"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json"
+        }
+      ]
+    },
+    {
+      "id": "abudawud",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": null,
+      "title": {
+        "en": "Sunan Abi Dawud",
+        "sq": "Sunenet e Ebu Davudit"
+      },
+      "ar": "سنن أبي داود",
+      "author": "Abu Dawud al-Sijistani (d. 275/889)",
+      "translator": "Ahmad Hasan (partial)",
+      "year": null,
+      "desc": {
+        "en": "The main collection of legal hadith among the Sunan. IIUM has Ahmad Hasan's partial translation; the full English text is in the hadith reader.",
+        "sq": "Përmbledhja kryesore e haditheve juridike ndër Sunenet. IIUM ka përkthimin e pjesshëm të Ahmad Hasanit; teksti i plotë anglisht është te lexuesi i hadithit."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "abudawud"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/hadith/abudawood/index.html"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/1.json"
+        }
+      ]
+    },
+    {
+      "id": "tirmidhi",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": null,
+      "title": {
+        "en": "Jami' at-Tirmidhi",
+        "sq": "Xhamiu i Tirmidhiut"
+      },
+      "ar": "جامع الترمذي",
+      "author": "Abu 'Isa al-Tirmidhi (d. 279/892)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Known for grading each hadith and recording how the jurists acted on it.",
+        "sq": "I njohur për gradimin e çdo hadithi dhe për shënimin e qëndrimit të juristëve ndaj tij."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "tirmidhi"
+      },
+      "links": [
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-tirmidhi/1.json"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Sunnah.com",
+          "url": "https://sunnah.com/tirmidhi"
+        }
+      ]
+    },
+    {
+      "id": "nasai",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": null,
+      "title": {
+        "en": "Sunan an-Nasa'i",
+        "sq": "Sunenet e Nesaiut"
+      },
+      "ar": "سنن النسائي",
+      "author": "Ahmad ibn Shu'ayb al-Nasa'i (d. 303/915)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "The 'Small Sunan' (al-Mujtaba), strict in its choice of narrators.",
+        "sq": "'Sunenet e vogla' (el-Muxhteba), të rrepta në zgjedhjen e transmetuesve."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "nasai"
+      },
+      "links": [
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nasai/1.json"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Sunnah.com",
+          "url": "https://sunnah.com/nasai"
+        }
+      ]
+    },
+    {
+      "id": "ibnmajah",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": null,
+      "title": {
+        "en": "Sunan Ibn Majah",
+        "sq": "Sunenet e Ibn Maxhes"
+      },
+      "ar": "سنن ابن ماجه",
+      "author": "Ibn Majah al-Qazwini (d. 273/887)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "The sixth of the six canonical books.",
+        "sq": "I gjashti nga gjashtë librat kanonikë."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "ibnmajah"
+      },
+      "links": [
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-ibnmajah/1.json"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Sunnah.com",
+          "url": "https://sunnah.com/ibnmajah"
+        }
+      ]
+    },
+    {
+      "id": "muwatta",
+      "cat": "hadith",
+      "sub": "collection",
+      "madhhab": "maliki",
+      "title": {
+        "en": "Al-Muwatta of Imam Malik",
+        "sq": "El-Muvatta i imam Malikut"
+      },
+      "ar": "الموطأ",
+      "author": "Malik ibn Anas (d. 179/795)",
+      "translator": "'A'isha 'Abdarahman at-Tarjumana and Ya'qub Johnson",
+      "year": null,
+      "desc": {
+        "en": "The earliest surviving book of hadith and fiqh together, and the basis of the Maliki school. IIUM has Aisha Bewley's translation (published as 'A'isha at-Tarjumana) for free.",
+        "sq": "Libri më i hershëm i ruajtur që bashkon hadithin dhe fikhun, baza e medhhebit maliki. IIUM ka falas përkthimin e Aisha Bewley-t (botuar me emrin 'A'isha et-Terxhumana)."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "reader": {
+        "type": "hadith",
+        "collection": "malik"
+      },
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/hadith/malik/index.html"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-malik/1.json"
+        }
+      ]
+    },
+    {
+      "id": "nawawi-40",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "The Forty Hadith of Imam al-Nawawi",
+        "sq": "Dyzet hadithet e imam Neveviut"
+      },
+      "ar": "الأربعون النووية",
+      "author": "Yahya ibn Sharaf al-Nawawi (d. 676/1277)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Forty-two hadith that sum up the religion. There's an English PDF and two Albanian editions, one of them with Ibn Rajab's eight extra hadith.",
+        "sq": "Dyzet e dy hadithe që përmbledhin fenë. Ka një PDF anglisht dhe dy botime shqip, njëri prej tyre me tetë hadithet shtesë të Ibn Rexhebit."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-hadith-nawawy-sahih.pdf",
+          "size": "1.06 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2828006/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-alarba3on.pdf",
+          "size": "906.22 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2837566/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-dyzet-hadithet-e-neveviut.pdf",
+          "size": "631.84 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2821956/"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json"
+        }
+      ]
+    },
+    {
+      "id": "qudsi-40",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "Forty Hadith Qudsi",
+        "sq": "Dyzet hadithe kudsijj"
+      },
+      "ar": "الأحاديث القدسية",
+      "author": null,
+      "translator": "Ezzeddin Ibrahim, Denys Johnson-Davies",
+      "year": null,
+      "desc": {
+        "en": "Sayings in which the Prophet ﷺ relates words from Allah.",
+        "sq": "Thënie në të cilat Profeti ﷺ përcjell fjalë nga Allahu."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/hadith/other/hadithqudsi.html"
+        },
+        {
+          "t": "api",
+          "lang": "en",
+          "host": "fawazahmed0",
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-qudsi.min.json"
+        }
+      ]
+    },
+    {
+      "id": "riyad",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "Riyad as-Salihin (Gardens of the Righteous)",
+        "sq": "Rijadus Salihin (Kopshtet e të drejtëve)"
+      },
+      "ar": "رياض الصالحين",
+      "author": "Yahya ibn Sharaf al-Nawawi (d. 676/1277)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Nawawi's classic on character and worship. IslamHouse has the complete Albanian translation. In English there are excerpts, a commentary on the first 24 hadith, and the full text on Sunnah.com.",
+        "sq": "Klasiku i Neveviut për moralin dhe adhurimin. IslamHouse ka përkthimin e plotë shqip. Në anglisht ka pjesë të zgjedhura, një koment për 24 hadithet e para dhe tekstin e plotë në Sunnah.com."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_riyad_alsaliheen.pdf",
+          "size": "2.1 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/231837/"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en_Excerpts_from_Riyadh_us-Saliheen.pdf",
+          "size": "9 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/396797/"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_An_Explanation_of_Riyadh_al-Saliheen.pdf",
+          "size": "11.1 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/290811/"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Sunnah.com",
+          "url": "https://sunnah.com/riyadussalihin"
+        }
+      ]
+    },
+    {
+      "id": "bulugh",
+      "cat": "hadith",
+      "sub": "ahkam",
+      "madhhab": null,
+      "title": {
+        "en": "Bulugh al-Maram (Attainment of the Objective)",
+        "sq": "Bulugul Meram (Arritja e qëllimit)"
+      },
+      "ar": "بلوغ المرام من أدلة الأحكام",
+      "author": "Ibn Hajar al-'Asqalani (d. 852/1449)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "The standard handbook of the hadith used as evidence in legal rulings, arranged by the chapters of fiqh.",
+        "sq": "Doracaku standard i haditheve që përdoren si argument në dispozita, i renditur sipas kapitujve të fikhut."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Bulugh_Al-Maram.pdf",
+          "size": "25.3 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/291076/"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Sunnah.com",
+          "url": "https://sunnah.com/bulugh"
+        }
+      ]
+    },
+    {
+      "id": "mishkat",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "Mishkat al-Masabih (Matthews, 1809–10)",
+        "sq": "Mishkatul Mesabih (Matthews, 1809–10)"
+      },
+      "ar": "مشكاة المصابيح",
+      "author": "al-Khatib al-Tabrizi (d. 741/1340)",
+      "translator": "Abdul Haqq Matthews (1809–10)",
+      "year": 1810,
+      "desc": {
+        "en": "The first English translation of a major hadith collection, scanned in full. The scan is very large; Sunnah.com has a modern text.",
+        "sq": "Përkthimi i parë anglisht i një përmbledhjeje të madhe hadithesh, i skanuar i plotë. Skanimi është shumë i madh; Sunnah.com ka një tekst modern."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/dli.csl.6689"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Sunnah.com",
+          "url": "https://sunnah.com/mishkat"
+        }
+      ]
+    },
+    {
+      "id": "hisn",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "Fortress of the Muslim (Hisn al-Muslim)",
+        "sq": "Fortesa e Muslimanit (Hisnul Muslim)"
+      },
+      "ar": "حصن المسلم",
+      "author": "Sa'id ibn 'Ali ibn Wahf al-Qahtani",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Pocket collection of supplications from the Qur'an and Sunnah, in English and Albanian.",
+        "sq": "Përmbledhje xhepi e lutjeve nga Kurani dhe Suneti, në anglisht dhe shqip."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf",
+          "size": "2.21 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2846907/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq-hisnul_muslim.pdf",
+          "size": "1.74 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2846932/"
+        }
+      ]
+    },
+    {
+      "id": "hadeethenc",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "Encyclopedia of Translated Prophetic Hadiths",
+        "sq": "Enciklopedia e haditheve profetike të përkthyera"
+      },
+      "ar": "موسوعة الأحاديث النبوية",
+      "author": "Rowad Translation Center",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Selected hadith, each with its grade and a short explanation, translated into more than 60 languages, Albanian among them. The English edition comes in eight PDF parts.",
+        "sq": "Hadithe të zgjedhura, secili me gradën dhe një shpjegim të shkurtër, të përkthyera në mbi 60 gjuhë, mes tyre edhe shqip. Botimi anglisht vjen në tetë pjesë PDF."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/chain/en_Encyclopedia_of_Translated_Prophetic_Hadiths/en-01-encyclopedia-of-translated-prophetic-hadiths.pdf",
+          "size": "6.38 MB",
+          "part": "part 1 of 8"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2828281/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-selected-from-the-encyclopedia-of-prophetic-hadiths.pdf",
+          "size": "3.95 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2839300/"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "HadeethEnc",
+          "url": "https://hadeethenc.com/sq/home"
+        },
+        {
+          "t": "api",
+          "lang": "sq",
+          "host": "HadeethEnc",
+          "url": "https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&id=2962"
+        }
+      ]
+    },
+    {
+      "id": "sahihayn-fasting-hajj",
+      "cat": "hadith",
+      "sub": "ahkam",
+      "madhhab": null,
+      "title": {
+        "en": "Hadith on Fasting and Hajj from the Two Sahihs",
+        "sq": "Hadithet për agjërimin dhe haxhin nga dy Sahihët"
+      },
+      "ar": null,
+      "author": "'Abd al-Muhsin al-Qasim",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Two booklets gathering the agreed-upon hadith of fasting and of Hajj from Bukhari and Muslim.",
+        "sq": "Dy libërtha që mbledhin hadithet e agjërimit dhe të haxhit të përcjella nga Buhariu dhe Muslimi."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-ahadeeth-alsyam-pp.pdf",
+          "size": "4.81 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2840916/"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-ahadeethalhaj-pp.pdf",
+          "size": "1.59 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2840969/"
+        }
+      ]
+    },
+    {
+      "id": "sq-libri-hadithit",
+      "cat": "hadith",
+      "sub": "selection",
+      "madhhab": null,
+      "title": {
+        "en": "The Book of Hadith (Albanian)",
+        "sq": "Libri i hadithit"
+      },
+      "ar": null,
+      "author": "Group of scholars",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Fifteen hadith on Muslim character, each with a short explanation.",
+        "sq": "Pesëmbëdhjetë hadithe për etikën e muslimanit, secili me shpjegim të shkurtër."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_libri_hadithit.pdf",
+          "size": "1 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2770902/"
+        }
+      ]
+    },
+    {
+      "id": "nukhbah",
+      "cat": "hadith",
+      "sub": "sciences",
+      "madhhab": null,
+      "title": {
+        "en": "Nukhbat al-Fikr (hadith terminology)",
+        "sq": "Nuhbetul Fikr (terminologjia e hadithit)"
+      },
+      "ar": "نخبة الفكر",
+      "author": "Ibn Hajar al-'Asqalani (d. 852/1449)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Ibn Hajar's short classic defining the categories of hadith.",
+        "sq": "Vepra e shkurtër klasike e Ibn Haxherit që përkufizon kategoritë e hadithit."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Nukhbat_al_Fikr.pdf",
+          "size": "206 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/291282/"
+        }
+      ]
+    },
+    {
+      "id": "hadith-sciences-intro",
+      "cat": "hadith",
+      "sub": "sciences",
+      "madhhab": null,
+      "title": {
+        "en": "An Introduction to the Sciences of Hadith",
+        "sq": "Hyrje në shkencat e hadithit"
+      },
+      "ar": null,
+      "author": "Suhaib Hasan 'Abdul-Ghaffar",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Clear modern overview of isnad, grading and the main books.",
+        "sq": "Pasqyrë e qartë bashkëkohore e senedit, gradimit dhe librave kryesorë."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_A_Introduction_to_the_Science_of_Hadith.pdf",
+          "size": "163 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/290813/"
+        }
+      ]
+    },
+    {
+      "id": "hadith-criticism",
+      "cat": "hadith",
+      "sub": "sciences",
+      "madhhab": null,
+      "title": {
+        "en": "Rules Governing the Criticism of Hadith",
+        "sq": "Rregullat e kritikës së hadithit"
+      },
+      "ar": null,
+      "author": "Mahmud al-Tahhan",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Short text on how scholars judge narrators and chains.",
+        "sq": "Tekst i shkurtër se si dijetarët i vlerësojnë transmetuesit dhe zinxhirët."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Rules_Hadeeth.pdf",
+          "size": "86.4 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/291284/"
+        }
+      ]
+    },
+    {
+      "id": "minhaj",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "shafii",
+      "title": {
+        "en": "Minhaj al-Talibin: a manual of Shafi'i law",
+        "sq": "Minhaxhut-Talibin: doracak i fikhut shafi'i"
+      },
+      "ar": "منهاج الطالبين",
+      "author": "Yahya ibn Sharaf al-Nawawi (d. 676/1277)",
+      "translator": "E. C. Howard (1914, from the French of L. W. C. van den Berg)",
+      "year": 1914,
+      "desc": {
+        "en": "The core text of the later Shafi'i school: worship, trade, family law and much more. Complete 1914 translation, in the public domain.",
+        "sq": "Teksti bazë i medhhebit shafi'i të mëvonshëm: adhurimi, tregtia, e drejta familjare e shumë të tjera. Përkthimi i plotë i vitit 1914, në domen publik."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/download/cu31924023205390/cu31924023205390.pdf",
+          "size": "29.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/cu31924023205390"
+        }
+      ]
+    },
+    {
+      "id": "hidaya",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "hanafi",
+      "title": {
+        "en": "Al-Hidayah (The Hedaya): a commentary on Hanafi law",
+        "sq": "El-Hidaje: koment i fikhut hanefi"
+      },
+      "ar": "الهداية في شرح بداية المبتدي",
+      "author": "Burhan al-Din al-Marghinani (d. 593/1197)",
+      "translator": "Charles Hamilton (1791)",
+      "year": 1791,
+      "desc": {
+        "en": "The most influential Hanafi legal text. Hamilton worked from a Persian version, so his translation is loose in places.",
+        "sq": "Teksti juridik hanefi më me ndikim. Hamiltoni punoi nga një version persisht, prandaj përkthimi i tij në disa vende është i lirë."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/download/hedaysorguide00hamigoog/hedaysorguide00hamigoog.pdf",
+          "size": "34.3 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/hedaysorguide00hamigoog"
+        }
+      ]
+    },
+    {
+      "id": "khalil",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "maliki",
+      "title": {
+        "en": "Mukhtasar Khalil (Maliki Law, Ruxton 1916)",
+        "sq": "Muhtasari i Halilit (E drejta malikite, Ruxton 1916)"
+      },
+      "ar": "مختصر خليل",
+      "author": "Khalil ibn Ishaq al-Jundi (d. 776/1374)",
+      "translator": "F. H. Ruxton (1916)",
+      "year": 1916,
+      "desc": {
+        "en": "The standard Maliki legal digest, in Ruxton's 1916 English summary. The scan is large.",
+        "sq": "Përmbledhja standarde juridike malikite, në përmbledhjen anglisht të Ruxton-it më 1916. Skanimi është i madh."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/ruxton1916maliki-law-khalil"
+        }
+      ]
+    },
+    {
+      "id": "risala-1906",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "maliki",
+      "title": {
+        "en": "First Steps in Muslim Jurisprudence (Ibn Abi Zayd's Risala, 1906)",
+        "sq": "Hapat e parë në fikhun islam (Risaleja e Ibn Ebi Zejdit, 1906)"
+      },
+      "ar": "باكورة السعد",
+      "author": "Ibn Abi Zayd al-Qayrawani (d. 386/996)",
+      "translator": "A. D. Russell, A. M. Suhrawardy (1906)",
+      "year": 1906,
+      "desc": {
+        "en": "Excerpts from the Risala with Arabic text facing the English. Public domain.",
+        "sq": "Pjesë nga Risaleja, me tekstin arab përballë anglishtes. Në domen publik."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/download/firststepsinmusl00abdauoft/firststepsinmusl00abdauoft.pdf",
+          "size": "8.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/firststepsinmusl00abdauoft"
+        }
+      ]
+    },
+    {
+      "id": "risala-daura",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "maliki",
+      "title": {
+        "en": "The Risala: a treatise on Maliki fiqh",
+        "sq": "Risaleja: traktat i fikhut maliki"
+      },
+      "ar": "الرسالة",
+      "author": "Ibn Abi Zayd al-Qayrawani (d. 386/996)",
+      "translator": "Alhaj Bello Mohammad Daura",
+      "year": null,
+      "desc": {
+        "en": "Complete translation of the Risala with notes from the commentary ath-Thamr ad-Dani, free to read at IIUM.",
+        "sq": "Përkthim i plotë i Risales me shënime nga komenti eth-Themr ed-Dani, falas për lexim në IIUM."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/lawbase/risalah_maliki/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sirajiyya",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "hanafi",
+      "title": {
+        "en": "Al-Sirajiyyah: the law of inheritance",
+        "sq": "Es-Sirajijje: e drejta e trashëgimisë"
+      },
+      "ar": "السراجية",
+      "author": "Siraj al-Din al-Sajawandi (d. c. 600/1203)",
+      "translator": "Sir William Jones (1792), ed. Almaric Rumsey (1869)",
+      "year": 1869,
+      "desc": {
+        "en": "The classic Hanafi manual of inheritance shares (fara'id), with Rumsey's commentary. Public domain.",
+        "sq": "Doracaku klasik hanefi i pjesëve të trashëgimisë (feraid), me komentin e Rumsey-t. Në domen publik."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/download/alsirajiyyahorm00rumsgoog/alsirajiyyahorm00rumsgoog.pdf",
+          "size": "2.5 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/alsirajiyyahorm00rumsgoog"
+        }
+      ]
+    },
+    {
+      "id": "alamgiri",
+      "cat": "fiqh",
+      "sub": "classical",
+      "madhhab": "hanafi",
+      "title": {
+        "en": "A Digest of Hanafi Law from the Fatawa 'Alamgiri",
+        "sq": "Përmbledhje e fikhut hanefi nga Fetava Alemgirije"
+      },
+      "ar": "الفتاوى الهندية",
+      "author": "Compiled under Aurangzeb (1660s–70s)",
+      "translator": "Neil B. E. Baillie (1875 ed.)",
+      "year": 1875,
+      "desc": {
+        "en": "Baillie's digest of family, property and contract law, drawn mainly from al-Fatawa al-Hindiyya. Public domain.",
+        "sq": "Përmbledhja e Baillie-t për të drejtën familjare, pronësinë dhe kontratat, kryesisht nga el-Fetava el-Hindijje. Në domen publik."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "pd",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/download/digestmoohummud00bailgoog/digestmoohummud00bailgoog.pdf",
+          "size": "26.8 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "Internet Archive",
+          "url": "https://archive.org/details/digestmoohummud00bailgoog"
+        }
+      ]
+    },
+    {
+      "id": "shafii-risala",
+      "cat": "fiqh",
+      "sub": "usul",
+      "madhhab": "shafii",
+      "title": {
+        "en": "Al-Shafi'i's Risala: foundations of Islamic jurisprudence",
+        "sq": "Risaleja e Shafiut: themelet e fikhut"
+      },
+      "ar": "الرسالة",
+      "author": "Muhammad ibn Idris al-Shafi'i (d. 204/820)",
+      "translator": "Majid Khadduri",
+      "year": null,
+      "desc": {
+        "en": "The first book of usul al-fiqh, on how rulings are derived from the Qur'an and Sunnah.",
+        "sq": "Libri i parë i usulul-fikhut, se si nxirren dispozitat nga Kurani dhe Suneti."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Shaafi_Risaala_fi_Usul_al_Fiqh.pdf",
+          "size": "62.5 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/344944/"
+        }
+      ]
+    },
+    {
+      "id": "malik-principles",
+      "cat": "fiqh",
+      "sub": "usul",
+      "madhhab": "maliki",
+      "title": {
+        "en": "The Fundamental Principles of Imam Malik's Fiqh",
+        "sq": "Parimet themelore të fikhut të imam Malikut"
+      },
+      "ar": null,
+      "author": "Muhammad Abu Zahrah (d. 1394/1974)",
+      "translator": "Aisha Bewley",
+      "year": null,
+      "desc": {
+        "en": "How the Maliki school uses Qur'an, Sunnah, the practice of Madinah, analogy and public interest.",
+        "sq": "Si i përdor medhhebi maliki Kuranin, Sunetin, praktikën e Medines, analogjinë dhe interesin e përgjithshëm."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IIUM",
+          "url": "https://www.iium.edu.my/deed/lawbase/maliki_fiqh/index.html"
+        }
+      ]
+    },
+    {
+      "id": "umdah",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": "hanbali",
+      "title": {
+        "en": "Commentary on 'Umdat al-Fiqh",
+        "sq": "Koment mbi 'Umdetul Fikh"
+      },
+      "ar": "عمدة الفقه",
+      "author": "Ibn Qudamah al-Maqdisi (d. 620/1223); comm. Hatem Elhagaly",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "English commentary on Ibn Qudamah's beginner text of Hanbali fiqh.",
+        "sq": "Koment anglisht mbi tekstin fillestar të fikhut hanbeli nga Ibn Kudame."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_umdah_al_fiqh.pdf",
+          "size": "1.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/321935/"
+        }
+      ]
+    },
+    {
+      "id": "ahmad-salah",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": "hanbali",
+      "title": {
+        "en": "Ahmad ibn Hanbal's Treatise on Prayer",
+        "sq": "Traktati i Ahmed ibn Hanbelit për namazin"
+      },
+      "ar": "رسالة الصلاة",
+      "author": "Ahmad ibn Hanbal (d. 241/855)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Imam Ahmad's letter on the correct performance of the prayer.",
+        "sq": "Letra e imam Ahmedit për kryerjen e saktë të namazit."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Ahmad_ibn_Hanbals_Treatise_on_Prayer.pdf",
+          "size": "212.8 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/321977/"
+        }
+      ]
+    },
+    {
+      "id": "fiqh-sunnah",
+      "cat": "fiqh",
+      "sub": "compendium",
+      "madhhab": null,
+      "title": {
+        "en": "Fiqh us-Sunnah",
+        "sq": "Fikhus-Suneh"
+      },
+      "ar": "فقه السنة",
+      "author": "Sayyid Sabiq (d. 1420/2000)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Popular fiqh across the schools, with the evidence: purification, prayer, zakat, fasting and Hajj. The Book of Hajj is a separate PDF.",
+        "sq": "Fikh i njohur përtej medhhebeve, me argumentet: pastërtia, namazi, zekati, agjërimi dhe haxhi. Libri i Haxhit është PDF më vete."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Fiqh-us-Sunnah.pdf",
+          "size": "4.4 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/51828/"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Fiqh_as-Sunnah_The_Book_of_Hajj.pdf",
+          "size": "1011.1 KB",
+          "part": "Book of Hajj"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/1395/"
+        }
+      ]
+    },
+    {
+      "id": "tuwaijri",
+      "cat": "fiqh",
+      "sub": "compendium",
+      "madhhab": null,
+      "title": {
+        "en": "Summarized Islamic Fiqh",
+        "sq": "Fikhu islam i përmbledhur"
+      },
+      "ar": "مختصر الفقه الإسلامي",
+      "author": "Muhammad ibn Ibrahim al-Tuwaijri",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Compact handbook of belief, worship, transactions, family law and manners, with evidence.",
+        "sq": "Doracak i ngjeshur për besimin, adhurimin, marrëdhëniet, të drejtën familjare dhe edukatën, me argumente."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-summarized-islamic-fiqh.pdf",
+          "size": "13.8 MB"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-the-summarized-islamic-fiqh.pdf",
+          "size": "8.18 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/716520/"
+        }
+      ]
+    },
+    {
+      "id": "fawzan-mulakhkhas",
+      "cat": "fiqh",
+      "sub": "compendium",
+      "madhhab": null,
+      "title": {
+        "en": "A Summary of Islamic Jurisprudence (2 volumes)",
+        "sq": "Përmbledhje e fikhut islam (2 vëllime)"
+      },
+      "ar": "الملخص الفقهي",
+      "author": "Salih al-Fawzan",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Complete fiqh with proofs: worship, trade, partnership, renting, inheritance, marriage, crimes and judiciary.",
+        "sq": "Fikh i plotë me argumente: adhurimi, tregtia, ortakëria, qiraja, trashëgimia, martesa, krimet dhe gjyqësia."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/parts/A_Summary_of_Islamic_Jurisprudence/en_A_Summary_of_islamic_Jurisprudence_part_1.pdf",
+          "size": "28.2 MB",
+          "part": "vol. 1"
+        },
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/parts/A_Summary_of_Islamic_Jurisprudence/en_A_Summary_of_islamic_Jurisprudence_part_2.pdf",
+          "size": "31.5 MB",
+          "part": "vol. 2"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/250010/"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-issues",
+      "cat": "fiqh",
+      "sub": "compendium",
+      "madhhab": null,
+      "title": {
+        "en": "Simplified Encyclopaedia of Contemporary Fiqh Issues",
+        "sq": "Enciklopedi e thjeshtuar e çështjeve bashkëkohore të fikhut"
+      },
+      "ar": null,
+      "author": "Center of Research Excellence in Contemporary Fiqh Issues",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Rulings on modern questions: finance, medicine, technology and minorities.",
+        "sq": "Dispozita për çështje moderne: financa, mjekësia, teknologjia dhe pakicat."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single3/en-the-simplified-encyclopaedia-of-contemporary-issues-in-islamic-jurisprudence-fiqh.pdf",
+          "size": "24.28 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2833637/"
+        }
+      ]
+    },
+    {
+      "id": "medical-fiqh",
+      "cat": "fiqh",
+      "sub": "compendium",
+      "madhhab": null,
+      "title": {
+        "en": "Islamic Medical Jurisprudence",
+        "sq": "Fikhu mjekësor islam"
+      },
+      "ar": null,
+      "author": null,
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Rulings related to treatment, worship of the sick and medical ethics.",
+        "sq": "Dispozita për mjekimin, adhurimin e të sëmurit dhe etikën mjekësore."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-islamic-medical-jurisprudence-final.pdf",
+          "size": "6.29 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2836566/"
+        }
+      ]
+    },
+    {
+      "id": "saadi-maxims",
+      "cat": "fiqh",
+      "sub": "maxims",
+      "madhhab": null,
+      "title": {
+        "en": "Maxims of Fiqh (poem)",
+        "sq": "Rregullat e fikhut (poemë)"
+      },
+      "ar": "منظومة القواعد الفقهية",
+      "author": "'Abd al-Rahman al-Sa'di (d. 1376/1956)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Al-Sa'di's short didactic poem of legal maxims, made for memorisation.",
+        "sq": "Poema e shkurtër mësimore e Sa'diut për rregullat juridike, e bërë për memorizim."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-workbook-manzumat-al-qawaid-al-fiqhiyyah.pdf",
+          "size": "307.95 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2838265/"
+        }
+      ]
+    },
+    {
+      "id": "saadi-principles",
+      "cat": "fiqh",
+      "sub": "maxims",
+      "madhhab": null,
+      "title": {
+        "en": "The Basic Rulings and Principles of Fiqh",
+        "sq": "Dispozitat dhe parimet bazë të fikhut"
+      },
+      "ar": null,
+      "author": "'Abd al-Rahman al-Sa'di (d. 1376/1956)",
+      "translator": "Saleh As-Saleh",
+      "year": null,
+      "desc": {
+        "en": "Al-Sa'di's classification of general principles that tie many rulings together.",
+        "sq": "Klasifikimi i Sa'diut për parimet e përgjithshme që lidhin shumë dispozita."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Basic_Rulings_and_Foundations_of_Fiqh.pdf",
+          "size": "999.8 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/353516/"
+        }
+      ]
+    },
+    {
+      "id": "legal-maxims",
+      "cat": "fiqh",
+      "sub": "maxims",
+      "madhhab": null,
+      "title": {
+        "en": "Legal Maxims of Islamic Jurisprudence",
+        "sq": "Rregullat juridike të fikhut islam"
+      },
+      "ar": null,
+      "author": null,
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "The five major maxims and their sub-rules, with examples.",
+        "sq": "Pesë rregullat e mëdha dhe nën-rregullat e tyre, me shembuj."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en_Legal_Maxims_of_Islamic_Jurisprudence.pdf",
+          "size": "2.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/729618/"
+        }
+      ]
+    },
+    {
+      "id": "usul-principles",
+      "cat": "fiqh",
+      "sub": "usul",
+      "madhhab": null,
+      "title": {
+        "en": "Principles of Islamic Jurisprudence",
+        "sq": "Parimet e usulul-fikhut"
+      },
+      "ar": null,
+      "author": null,
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Introductory course in usul al-fiqh: sources, rulings and interpretation.",
+        "sq": "Kurs hyrës në usulul-fikh: burimet, dispozitat dhe interpretimi."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en_Principles_of_Islamic_Jurisprudence.pdf",
+          "size": "1.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/729621/"
+        }
+      ]
+    },
+    {
+      "id": "evolution-fiqh",
+      "cat": "fiqh",
+      "sub": "usul",
+      "madhhab": null,
+      "title": {
+        "en": "The Evolution of Fiqh",
+        "sq": "Zhvillimi i fikhut"
+      },
+      "ar": null,
+      "author": "Bilal Philips",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "History of Islamic law from the Prophet's time through the four schools.",
+        "sq": "Historia e së drejtës islame nga koha e Profetit deri te katër medhhebet."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_evolution_of_fiqh.pdf",
+          "size": "498.6 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/291542/"
+        }
+      ]
+    },
+    {
+      "id": "sq-rregullat-fikhore",
+      "cat": "fiqh",
+      "sub": "maxims",
+      "madhhab": null,
+      "title": {
+        "en": "Legal Maxims for Beginners (Albanian)",
+        "sq": "Rregullat fikhore"
+      },
+      "ar": null,
+      "author": "Jusuf Kastrati",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Short summary of fiqh maxims for beginners, written in Albanian.",
+        "sq": "Përmbledhje e shkurtër e rregullave të fikhut për fillestarët, e shkruar në shqip."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Rregullat_fikhore_publik.pdf",
+          "size": "982.6 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2790400/"
+        }
+      ]
+    },
+    {
+      "id": "prayer-albani",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Prophet's Prayer Described",
+        "sq": "Përshkrimi i namazit të Profetit ﷺ"
+      },
+      "ar": "صفة صلاة النبي",
+      "author": "Muhammad Nasir al-Din al-Albani (d. 1420/1999)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Step-by-step description of the prayer from takbir to taslim, from the hadith.",
+        "sq": "Përshkrim hap pas hapi i namazit nga tekbiri deri te selami, sipas hadithit."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_The_Prophets_Prayer_Albaani.pdf",
+          "size": "645.2 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/306370/"
+        }
+      ]
+    },
+    {
+      "id": "prayer-ibnbaz",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Prophet's Manner of Prayer",
+        "sq": "Forma e namazit të Profetit ﷺ"
+      },
+      "ar": "كيفية صلاة النبي",
+      "author": "'Abd al-'Aziz ibn Baz (d. 1420/1999)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Short guide to performing the prayer as the Prophet ﷺ did, in English and Albanian.",
+        "sq": "Udhëzues i shkurtër për ta falur namazin si Profeti ﷺ, në anglisht dhe shqip."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en-kaifiyah_solat-2.1.pdf",
+          "size": "1.22 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2842319/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq_kaifiyah-solat-nabi.pdf",
+          "size": "1.05 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2843763/"
+        }
+      ]
+    },
+    {
+      "id": "purification-uthaymeen",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Ablution, Bathing, Tayammum and Prayer",
+        "sq": "Abdesti, gusli, tejemumi dhe namazi"
+      },
+      "ar": null,
+      "author": "Muhammad ibn Salih al-'Uthaymin (d. 1421/2001)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Concise study of purification and prayer.",
+        "sq": "Studim i përmbledhur i pastërtisë dhe namazit."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Study_on_Ablution_Bathing_Dry_Ablution_Tayammum.pdf",
+          "size": "175.4 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/305082/"
+        }
+      ]
+    },
+    {
+      "id": "prayer-conditions",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Conditions, Pillars and Obligations of Prayer",
+        "sq": "Kushtet, shtyllat dhe detyrat e namazit"
+      },
+      "ar": "شروط الصلاة وأركانها وواجباتها",
+      "author": "Muhammad ibn 'Abd al-Wahhab (d. 1206/1792)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Classic short text listing what makes the prayer valid.",
+        "sq": "Tekst klasik i shkurtër që rendit ato që e bëjnë namazin të vlefshëm."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-339163-prayer-conditions-46564.pdf",
+          "size": "553.43 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/339163/"
+        }
+      ]
+    },
+    {
+      "id": "prayer-times",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "A Treatise on the Times of Prayer",
+        "sq": "Traktat për kohët e namazit"
+      },
+      "ar": "رسالة في مواقيت الصلاة",
+      "author": "Muhammad ibn Salih al-'Uthaymin (d. 1421/2001)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "When each prayer begins and ends, with the evidence.",
+        "sq": "Kur fillon dhe mbaron secili namaz, me argumente."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single3/en-treatise-on-the-times-of-prayer.pdf",
+          "size": "168.26 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2831947/"
+        }
+      ]
+    },
+    {
+      "id": "purity",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Purity and Purification",
+        "sq": "Pastërtia dhe pastrimi"
+      },
+      "ar": null,
+      "author": null,
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Water, impurities, wudu, ghusl and tayammum.",
+        "sq": "Uji, papastërtitë, abdesti, gusli dhe tejemumi."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-purity-and-purification.pdf",
+          "size": "1.4 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2828009/"
+        }
+      ]
+    },
+    {
+      "id": "zakat",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Book of Zakat",
+        "sq": "Libri i zekatit"
+      },
+      "ar": null,
+      "author": "Muhammad Iqbal Kelani",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Who pays zakat, on what wealth, how much, and who receives it.",
+        "sq": "Kush e jep zekatin, për çfarë pasurie, sa dhe kush e merr."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en_the_Book_of_Zakaat.pdf",
+          "size": "3.2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2779527/"
+        }
+      ]
+    },
+    {
+      "id": "fasting-tuwaijri",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Book of Fasting",
+        "sq": "Libri i agjërimit"
+      },
+      "ar": null,
+      "author": "Muhammad ibn Ibrahim al-Tuwaijri",
+      "translator": "Mahmoud Reda Murad",
+      "year": null,
+      "desc": {
+        "en": "Rulings of Ramadan and voluntary fasts.",
+        "sq": "Dispozitat e Ramazanit dhe të agjërimeve vullnetare."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_The_Book_of_fasting.pdf",
+          "size": "425.8 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/330818/"
+        }
+      ]
+    },
+    {
+      "id": "fasting-uthaymeen",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Rulings of Fasting, Tarawih and Zakat al-Fitr",
+        "sq": "Rregullat e agjërimit, teravive dhe zekatul-fitrit"
+      },
+      "ar": null,
+      "author": "Muhammad ibn Salih al-'Uthaymin (d. 1421/2001)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Ibn 'Uthaymin's lessons on fasting, the night prayer of Ramadan and the end-of-Ramadan charity, in English and Albanian.",
+        "sq": "Mësimet e Ibn Uthejminit për agjërimin, namazin e natës së Ramazanit dhe sadakatul-fitrin, në anglisht dhe shqip."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_fasting_traweh_zakat.pdf",
+          "size": "364.3 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/53897/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-lessons-on-fasting-taraweeh-zakat.pdf",
+          "size": "351.95 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/231844/"
+        }
+      ]
+    },
+    {
+      "id": "fasting-ammari",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Preparing for Fasting",
+        "sq": "Pajisja e agjëruesit"
+      },
+      "ar": null,
+      "author": "Fahd ibn Yahya al-'Ammari",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Practical rulings for the fasting person, in English and Albanian.",
+        "sq": "Dispozita praktike për agjëruesin, në anglisht dhe shqip."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-preparing-for-fasting.pdf",
+          "size": "6.02 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2829488/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-pajisja-e-agjeruesit.pdf",
+          "size": "5.13 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2829650/"
+        }
+      ]
+    },
+    {
+      "id": "tarawih",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Summary of Tarawih Rulings",
+        "sq": "Përmbledhje e rregullave të teravisë"
+      },
+      "ar": null,
+      "author": "Fahd ibn Yahya al-'Ammari",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "The night prayer of Ramadan: number of rak'ahs, recitation and etiquette.",
+        "sq": "Namazi i natës së Ramazanit: numri i rekateve, leximi dhe edukata."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en-taraaweeh-rulings.pdf",
+          "size": "819.25 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2843564/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-taraaweeh-rulings.pdf",
+          "size": "1.18 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2843566/"
+        }
+      ]
+    },
+    {
+      "id": "udhiyah",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Main Rulings of Udhiyah (Sacrifice)",
+        "sq": "Rregullat e kurbanit"
+      },
+      "ar": null,
+      "author": "Fahd ibn Yahya al-'Ammari",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Which animals, when to slaughter, and how to divide the meat.",
+        "sq": "Cilat kafshë, kur therret dhe si ndahet mishi."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single2/en-udhiyah.pdf",
+          "size": "3.76 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2844699/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-mukhtasar-ahkam-al-udhia.pdf",
+          "size": "7.06 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2844698/"
+        }
+      ]
+    },
+    {
+      "id": "hajj-albani",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Rites of Hajj and Umrah",
+        "sq": "Dispozitat e haxhit dhe të umres"
+      },
+      "ar": "مناسك الحج والعمرة",
+      "author": "Muhammad Nasir al-Din al-Albani (d. 1420/1999)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Hajj and Umrah as described in the Qur'an, the Sunnah and by the early generations, with the innovations to avoid. In English and Albanian.",
+        "sq": "Haxhi dhe umreja siç përshkruhen në Kuran, në Sunet dhe nga të parët, me risitë që duhen shmangur. Në anglisht dhe shqip."
+      },
+      "langs": [
+        "en",
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Rites_of_Hajj_and_Umrah.pdf",
+          "size": "233.2 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/51774/"
+        },
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Dispozitat_e_Haxhit.pdf",
+          "size": "622.7 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2785078/"
+        }
+      ]
+    },
+    {
+      "id": "hajj-uthaymeen",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "How to Perform Hajj",
+        "sq": "Si kryhet haxhi"
+      },
+      "ar": null,
+      "author": "Muhammad ibn Salih al-'Uthaymin (d. 1421/2001)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Illustrated step-by-step Hajj guide.",
+        "sq": "Udhëzues i ilustruar hap pas hapi për haxhin."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_sifat_alhajj.pdf",
+          "size": "3.11 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/2842496/"
+        }
+      ]
+    },
+    {
+      "id": "sq-hajj-ibnbaz",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Visiting the Holy Places: Hajj and Umrah (Albanian)",
+        "sq": "Vizita në vendet e shenjta: haxhi dhe umra"
+      },
+      "ar": null,
+      "author": "'Abd al-'Aziz ibn Baz (d. 1420/1999)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Ibn Baz's guide to Hajj, Umrah and visiting Madinah.",
+        "sq": "Udhëzuesi i Ibn Bazit për haxhin, umren dhe vizitën e Medines."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-haj-wa-3umrah.pdf",
+          "size": "6.63 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2835389/"
+        }
+      ]
+    },
+    {
+      "id": "sq-hajj-mistakes",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Mistakes Some Pilgrims Make (Albanian)",
+        "sq": "Gabime në të cilat bien disa haxhilerë"
+      },
+      "ar": null,
+      "author": "Muhammad ibn Salih al-'Uthaymin (d. 1421/2001)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Common errors in the rites of Hajj and how to do them correctly.",
+        "sq": "Gabimet e zakonshme në ritet e haxhit dhe si kryhen saktë."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Gabime_ne_te_cilat_bien_disa_haxhilere.pdf",
+          "size": "702.2 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/327422/"
+        }
+      ]
+    },
+    {
+      "id": "funeral",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Funeral Rites in Islam",
+        "sq": "Ritet e xhenazes në Islam"
+      },
+      "ar": null,
+      "author": "Bilal Philips",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Washing, shrouding, the funeral prayer and burial.",
+        "sq": "Larja, qefinosja, namazi i xhenazes dhe varrimi."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_Funeral_Rites.pdf",
+          "size": "2 MB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/250756/"
+        }
+      ]
+    },
+    {
+      "id": "sq-janazah",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Funeral Prayer (Albanian)",
+        "sq": "Namazi i xhenazes"
+      },
+      "ar": null,
+      "author": "'Abd Allah ibn 'Abd al-Rahman al-Jibrin",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Practical guide to the funeral prayer, reviewed by Ibn Jibrin.",
+        "sq": "Udhëzues praktik për namazin e xhenazes, i rishikuar nga Ibn Xhibrini."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-namazi-i-xhenazes.pdf",
+          "size": "1.36 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2845421/"
+        }
+      ]
+    },
+    {
+      "id": "marriage",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "The Etiquette of Marriage and Wedding",
+        "sq": "Edukata e martesës dhe e dasmës"
+      },
+      "ar": "آداب الزفاف",
+      "author": "Muhammad Nasir al-Din al-Albani (d. 1420/1999)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Sunnah practices and rulings of the wedding and married life.",
+        "sq": "Sunetet dhe dispozitat e dasmës dhe të jetës bashkëshortore."
+      },
+      "langs": [
+        "en"
+      ],
+      "license": "free",
+      "sq": "needed",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/en/ih_books/single/en_The_Etiquettes_of_Marriage_and_Wedding.pdf",
+          "size": "305.3 KB"
+        },
+        {
+          "t": "web",
+          "lang": "en",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/en/books/1275/"
+        }
+      ]
+    },
+    {
+      "id": "sq-women",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Rulings Specific to Believing Women (Albanian)",
+        "sq": "Udhëzime rreth dispozitave të veçanta për besimtaret"
+      },
+      "ar": null,
+      "author": "Salih al-Fawzan",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Adornment, menstruation, prayer, fasting and Hajj rulings specific to women.",
+        "sq": "Dispozitat e veçanta për gratë: zbukurimi, menstruacionet, namazi, agjërimi dhe haxhi."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-udhezime-rreth-dispozitave-te-vecanta-per-besimtaret.pdf",
+          "size": "861.97 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2831924/"
+        }
+      ]
+    },
+    {
+      "id": "sq-natural-blood",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Natural Blood of Women (Albanian)",
+        "sq": "Broshurë mbi llojet e gjakut të natyrshëm të femrave"
+      },
+      "ar": "رسالة في الدماء الطبيعية للنساء",
+      "author": "Muhammad ibn Salih al-'Uthaymin (d. 1421/2001)",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Rulings of menstruation, istihadah and postnatal bleeding.",
+        "sq": "Dispozitat e menstruacioneve, istihadës dhe lehonisë."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq_risalahfidimaa.pdf",
+          "size": "1.63 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2846589/"
+        }
+      ]
+    },
+    {
+      "id": "sq-traveller",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Rulings for the Traveller (Albanian)",
+        "sq": "Dispozitat e udhëtarit"
+      },
+      "ar": null,
+      "author": "Fahd ibn Yahya al-'Ammari",
+      "translator": null,
+      "year": null,
+      "desc": {
+        "en": "Shortening and joining prayers, fasting and wiping over socks while travelling.",
+        "sq": "Shkurtimi dhe bashkimi i namazeve, agjërimi dhe fërkimi mbi mestet gjatë udhëtimit."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq-dispozitat-e-udheetarit.pdf",
+          "size": "1.17 MB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/2831918/"
+        }
+      ]
+    },
+    {
+      "id": "sq-qahtani-fasting",
+      "cat": "fiqh",
+      "sub": "manual",
+      "madhhab": null,
+      "title": {
+        "en": "Fasting, Night Prayer and Tarawih (Albanian)",
+        "sq": "Agjërimi, namazi i natës dhe i teravive"
+      },
+      "ar": null,
+      "author": "Sa'id ibn 'Ali ibn Wahf al-Qahtani",
+      "translator": "Nexhat Ceka",
+      "year": null,
+      "desc": {
+        "en": "Meaning, virtues and rulings of fasting and the night prayer.",
+        "sq": "Kuptimi, vlerat dhe dispozitat e agjërimit dhe namazit të natës."
+      },
+      "langs": [
+        "sq"
+      ],
+      "license": "free",
+      "sq": "available",
+      "links": [
+        {
+          "t": "pdf",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://d1.islamhouse.com/data/sq/ih_books/single/sq_Agjerimi_namazi_i_nates_dhe_i_teravive.pdf",
+          "size": "526.2 KB"
+        },
+        {
+          "t": "web",
+          "lang": "sq",
+          "host": "IslamHouse",
+          "url": "https://islamhouse.com/sq/books/897006/"
+        }
+      ]
+    }
+  ],
+  "apis": [
+    {
+      "id": "alquran-cloud",
+      "cat": "quran",
+      "name": "AlQuran Cloud",
+      "base": "https://api.alquran.cloud/v1",
+      "docs": "https://alquran.cloud/api",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en",
+        "sq"
+      ],
+      "sqNote": "sq.ahmeti · sq.mehdiu · sq.nahi",
+      "desc": {
+        "en": "Full Qur'an text with 17 English and 3 Albanian translations, search and audio. Easy to use if you want Arabic, English and Albanian side by side.",
+        "sq": "Teksti i plotë i Kuranit me 17 përkthime anglisht dhe 3 shqip, kërkim dhe audio. I lehtë për t'u përdorur kur doni arabishten, anglishten dhe shqipen krah për krah."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Albanian editions",
+            "sq": "Botimet shqip"
+          },
+          "url": "https://api.alquran.cloud/v1/edition?language=sq",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Ayat al-Kursi in Arabic, English and Albanian",
+            "sq": "Ajetul Kursijj në arabisht, anglisht dhe shqip"
+          },
+          "url": "https://api.alquran.cloud/v1/ayah/2:255/editions/quran-uthmani,en.sahih,sq.ahmeti",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Surah al-Fatiha, Nahi translation",
+            "sq": "Sureja El-Fatiha, përkthimi i Nahit"
+          },
+          "url": "https://api.alquran.cloud/v1/surah/1/sq.nahi",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Search the English text",
+            "sq": "Kërko në tekstin anglisht"
+          },
+          "url": "https://api.alquran.cloud/v1/search/mercy/all/en.sahih",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "quran-com",
+      "cat": "quran",
+      "name": "Quran.com API v4",
+      "base": "https://api.quran.com/api/v4",
+      "docs": "https://api-docs.quran.foundation/",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en",
+        "sq"
+      ],
+      "sqNote": "ids 88 (Nahi) · 89 (Ahmeti) · 47",
+      "desc": {
+        "en": "The API behind Quran.com: 126 translations, tafsir (Ibn Kathir in English among them), word data and chapter info. The newer Quran Foundation APIs need client credentials, but these v4 routes are still open.",
+        "sq": "API-ja pas Quran.com: 126 përkthime, tefsire (mes tyre Ibn Kethiri anglisht), të dhëna për fjalët dhe suret. API-të e reja të Quran Foundation kërkojnë kredenciale, por këto rrugë v4 janë ende të hapura."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "All translations with ids",
+            "sq": "Të gjitha përkthimet me id"
+          },
+          "url": "https://api.quran.com/api/v4/resources/translations",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Verse 1:1 in English (20) and Albanian (88, 89)",
+            "sq": "Ajeti 1:1 anglisht (20) dhe shqip (88, 89)"
+          },
+          "url": "https://api.quran.com/api/v4/verses/by_key/1:1?translations=20,88,89",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Surah 1, Sherif Ahmeti",
+            "sq": "Sureja 1, Sherif Ahmeti"
+          },
+          "url": "https://api.quran.com/api/v4/quran/translations/89?chapter_number=1",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Ibn Kathir (English) on 1:1",
+            "sq": "Ibn Kethiri (anglisht) për 1:1"
+          },
+          "url": "https://api.quran.com/api/v4/tafsirs/169/by_ayah/1:1",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "quranenc",
+      "cat": "quran",
+      "name": "QuranEnc",
+      "base": "https://quranenc.com/api/v1",
+      "docs": "https://quranenc.com/en/home/api/",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en",
+        "sq"
+      ],
+      "sqNote": "albanian_nahi · albanian_rwwad",
+      "desc": {
+        "en": "The Encyclopedia of the Noble Qur'an: reviewed translations with footnotes, each verse returned with its Arabic text. Two Albanian and three English translations.",
+        "sq": "Enciklopedia e Kuranit Fisnik: përkthime të rishikuara me shënime, çdo ajet kthehet bashkë me tekstin arab. Dy përkthime shqip dhe tre anglisht."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Albanian translations",
+            "sq": "Përkthimet shqip"
+          },
+          "url": "https://quranenc.com/api/v1/translations/list/sq",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Surah 1, Nahi (with footnotes)",
+            "sq": "Sureja 1, Nahi (me shënime)"
+          },
+          "url": "https://quranenc.com/api/v1/translation/sura/albanian_nahi/1",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Verse 2:255, Saheeh International",
+            "sq": "Ajeti 2:255, Saheeh International"
+          },
+          "url": "https://quranenc.com/api/v1/translation/aya/english_saheeh/2/255",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "fawaz-quran",
+      "cat": "quran",
+      "name": "Quran API (fawazahmed0)",
+      "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1",
+      "docs": "https://github.com/fawazahmed0/quran-api",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON (static, CDN)",
+      "langs": [
+        "ar",
+        "en",
+        "sq"
+      ],
+      "sqNote": "sqi-sherifahmeti · sqi-fetimehdiu · sqi-hasanefendinahi (+ Latin variants)",
+      "desc": {
+        "en": "Static JSON on a CDN: more than 400 translations in over 90 languages, with no rate limits. A whole translation comes back in one request. Unlicense.",
+        "sq": "JSON statik në CDN: mbi 400 përkthime në më shumë se 90 gjuhë, pa kufizime kërkesash. Një përkthim i tërë vjen me një kërkesë. Licencë Unlicense."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "All editions",
+            "sq": "Të gjitha botimet"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Verse 1:1, Sherif Ahmeti",
+            "sq": "Ajeti 1:1, Sherif Ahmeti"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-sherifahmeti/1/1.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Surah 1, Hasan Nahi",
+            "sq": "Sureja 1, Hasan Nahi"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-hasanefendinahi/1.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Verse 2:255, Saheeh International",
+            "sq": "Ajeti 2:255, Saheeh International"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-ummmuhammad/2/255.json",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "tafsir-api",
+      "cat": "quran",
+      "name": "Tafsir API (spa5k)",
+      "base": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir",
+      "docs": "https://github.com/spa5k/tafsir_api",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON (static, CDN)",
+      "langs": [
+        "ar",
+        "en",
+        "sq"
+      ],
+      "sqNote": "sq-saadi",
+      "desc": {
+        "en": "123 tafsir editions as static JSON, including Ibn Kathir, al-Jalalayn and al-Mukhtasar in English and al-Sa'di in Albanian. MIT licence.",
+        "sq": "123 botime tefsiri si JSON statik, përfshirë Ibn Kethirin, Xhelalejnin dhe el-Muhtasarin në anglisht dhe Sa'diun në shqip. Licencë MIT."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "All tafsir editions",
+            "sq": "Të gjitha botimet e tefsirit"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/editions.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Al-Sa'di in Albanian, 1:1",
+            "sq": "Sa'diu shqip, 1:1"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/sq-saadi/1/1.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Ibn Kathir in English, 1:1",
+            "sq": "Ibn Kethiri anglisht, 1:1"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafisr-ibn-kathir/1/1.json",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "quranapi-pages",
+      "cat": "quran",
+      "name": "Quran API (quranapi.pages.dev)",
+      "base": "https://quranapi.pages.dev/api",
+      "docs": "https://quranapi.pages.dev/",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "sqNote": null,
+      "desc": {
+        "en": "Simple verse and surah endpoints with Arabic, English, Bengali and Urdu, plus recitation audio links. No Albanian.",
+        "sq": "Rrugë të thjeshta për ajete dhe sure me arabisht, anglisht, bengalisht dhe urdu, plus lidhje audio të recitimit. Pa shqip."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "List of surahs",
+            "sq": "Lista e sureve"
+          },
+          "url": "https://quranapi.pages.dev/api/surah.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Verse 2:255",
+            "sq": "Ajeti 2:255"
+          },
+          "url": "https://quranapi.pages.dev/api/2/255.json",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "fawaz-hadith",
+      "cat": "hadith",
+      "name": "Hadith API (fawazahmed0)",
+      "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1",
+      "docs": "https://github.com/fawazahmed0/hadith-api",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON (static, CDN)",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "sqNote": null,
+      "desc": {
+        "en": "The nine main collections plus Nawawi's 40, Hadith Qudsi and Dehlawi's 40, with Arabic, English and grades. A good source text if you're translating into Albanian. Unlicense.",
+        "sq": "Nëntë përmbledhjet kryesore plus 40 hadithet e Neveviut, hadithet kudsijj dhe 40 hadithet e Dehleviut, me arabisht, anglisht dhe gradime. Tekst burimor i mirë nëse përktheni në shqip. Licencë Unlicense."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "All editions",
+            "sq": "Të gjitha botimet"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Bukhari, hadith 1",
+            "sq": "Buhariu, hadithi 1"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Sahih Muslim, Book of Faith",
+            "sq": "Sahihu i Muslimit, Libri i imanit"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "All of Nawawi's 40 (minified)",
+            "sq": "Të gjitha 40 hadithet e Neveviut"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "hadeethenc",
+      "cat": "hadith",
+      "name": "HadeethEnc API",
+      "base": "https://hadeethenc.com/api/v1",
+      "docs": "https://hadeethenc.com/en/home",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en",
+        "sq"
+      ],
+      "sqNote": "language=sq",
+      "desc": {
+        "en": "The Encyclopedia of Translated Prophetic Hadiths: each hadith with its grade, source, explanation and benefits, in more than 60 languages. This is where to look for hadith that are already in Albanian. Category 4 is fiqh.",
+        "sq": "Enciklopedia e haditheve profetike të përkthyera: çdo hadith me gradën, burimin, shpjegimin dhe dobitë, në mbi 60 gjuhë. Këtu duhet kërkuar për hadithet që janë tashmë në shqip. Kategoria 4 është fikhu."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Languages",
+            "sq": "Gjuhët"
+          },
+          "url": "https://hadeethenc.com/api/v1/languages",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Top categories in Albanian",
+            "sq": "Kategoritë kryesore në shqip"
+          },
+          "url": "https://hadeethenc.com/api/v1/categories/roots/?language=sq",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Fiqh hadith in Albanian (page 1)",
+            "sq": "Hadithet e fikhut në shqip (faqja 1)"
+          },
+          "url": "https://hadeethenc.com/api/v1/hadeeths/list/?language=sq&category_id=4&page=1&per_page=10",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "One hadith with explanation, Albanian",
+            "sq": "Një hadith me shpjegim, shqip"
+          },
+          "url": "https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&id=2962",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Same hadith in English",
+            "sq": "I njëjti hadith në anglisht"
+          },
+          "url": "https://hadeethenc.com/api/v1/hadeeths/one/?language=en&id=2962",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "sunnah-com",
+      "cat": "hadith",
+      "name": "Sunnah.com API",
+      "base": "https://api.sunnah.com/v1",
+      "docs": "https://sunnah.com/developers",
+      "auth": "key",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "sqNote": null,
+      "keyHow": {
+        "en": "Free key on request: open an issue on github.com/sunnah-com/api, then send it in the X-API-Key header.",
+        "sq": "Çelës falas me kërkesë: hapni një 'issue' në github.com/sunnah-com/api, pastaj dërgojeni te koka X-API-Key."
+      },
+      "desc": {
+        "en": "The largest English hadith library online (Riyad as-Salihin, Bulugh al-Maram, Mishkat and more), with chapter structure and grades.",
+        "sq": "Biblioteka më e madhe e haditheve në anglisht në internet (Rijadus Salihin, Bulugul Meram, Mishkat e të tjera), me strukturë kapitujsh dhe gradime."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Collections",
+            "sq": "Përmbledhjet"
+          },
+          "url": "https://api.sunnah.com/v1/collections",
+          "run": false
+        },
+        {
+          "label": {
+            "en": "Books of Bukhari",
+            "sq": "Librat e Buhariut"
+          },
+          "url": "https://api.sunnah.com/v1/collections/bukhari/books",
+          "run": false
+        },
+        {
+          "label": {
+            "en": "Random hadith",
+            "sq": "Hadith i rastësishëm"
+          },
+          "url": "https://api.sunnah.com/v1/hadiths/random",
+          "run": false
+        }
+      ]
+    },
+    {
+      "id": "hadithapi-com",
+      "cat": "hadith",
+      "name": "HadithAPI.com",
+      "base": "https://hadithapi.com/api",
+      "docs": "https://hadithapi.com/docs/hadiths",
+      "auth": "key",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "ar",
+        "en",
+        "ur"
+      ],
+      "sqNote": null,
+      "keyHow": {
+        "en": "Free key after signing up on hadithapi.com; pass it as ?apiKey=…",
+        "sq": "Çelës falas pas regjistrimit në hadithapi.com; jepeni si ?apiKey=…"
+      },
+      "desc": {
+        "en": "Books, chapters and hadith with search and filters, in Arabic, English and Urdu.",
+        "sq": "Libra, kapituj dhe hadithe me kërkim dhe filtra, në arabisht, anglisht dhe urdu."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Books",
+            "sq": "Librat"
+          },
+          "url": "https://hadithapi.com/api/books?apiKey={API_KEY}",
+          "run": false
+        },
+        {
+          "label": {
+            "en": "Chapters of Bukhari",
+            "sq": "Kapitujt e Buhariut"
+          },
+          "url": "https://hadithapi.com/api/sahih-bukhari/chapters?apiKey={API_KEY}",
+          "run": false
+        },
+        {
+          "label": {
+            "en": "Hadith",
+            "sq": "Hadithet"
+          },
+          "url": "https://hadithapi.com/api/hadiths?apiKey={API_KEY}",
+          "run": false
+        }
+      ]
+    },
+    {
+      "id": "hadith-json",
+      "cat": "hadith",
+      "name": "hadith-json dataset",
+      "base": "https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db",
+      "docs": "https://github.com/AhmedBaset/hadith-json",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON files",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "sqNote": null,
+      "desc": {
+        "en": "50,884 hadith from 17 books (the nine books, the forties and others) in Arabic and English, split by book or by chapter. Good for bulk translation work.",
+        "sq": "50 884 hadithe nga 17 libra (nëntë librat, dyzetëshet e të tjerë) në arabisht dhe anglisht, të ndara sipas librit ose kapitullit. I mirë për punë përkthimi në shumicë."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Bukhari, chapter 1",
+            "sq": "Buhariu, kapitulli 1"
+          },
+          "url": "https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/the_9_books/bukhari/1.json",
+          "run": true
+        }
+      ]
+    },
+    {
+      "id": "islamhouse",
+      "cat": "library",
+      "name": "IslamHouse API v3",
+      "base": "https://api3.islamhouse.com/v3/{key}",
+      "docs": "https://islamhouse.com/en/",
+      "auth": "key",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "en",
+        "sq",
+        "+100"
+      ],
+      "sqNote": "161 Albanian books",
+      "keyHow": {
+        "en": "You need a key from IslamHouse, which goes in the path. You don't need it to read the IslamHouse PDFs listed here; they're linked directly.",
+        "sq": "Ju duhet një çelës nga IslamHouse, i cili vendoset në shteg. Për të lexuar PDF-të e IslamHouse që renditen këtu nuk ju duhet; ato janë lidhur drejtpërdrejt."
+      },
+      "desc": {
+        "en": "Catalogue of 811 English and 161 Albanian books (plus audio, video and articles) with direct PDF and DOC links.",
+        "sq": "Katalog me 811 libra anglisht dhe 161 shqip (plus audio, video dhe artikuj) me lidhje të drejtpërdrejta PDF dhe DOC."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Albanian books, page 1",
+            "sq": "Librat shqip, faqja 1"
+          },
+          "url": "https://api3.islamhouse.com/v3/{key}/main/books/sq/sq/1/25/json",
+          "run": false
+        },
+        {
+          "label": {
+            "en": "One item with its files",
+            "sq": "Një titull me skedarët e tij"
+          },
+          "url": "https://api3.islamhouse.com/v3/{key}/main/get-item/231837/sq/json",
+          "run": false
+        },
+        {
+          "label": {
+            "en": "Albanian site sections",
+            "sq": "Seksionet e faqes shqip"
+          },
+          "url": "https://api3.islamhouse.com/v3/{key}/main/sitecontent/sq/sq/json",
+          "run": false
+        }
+      ]
+    },
+    {
+      "id": "internet-archive",
+      "cat": "library",
+      "name": "Internet Archive",
+      "base": "https://archive.org",
+      "docs": "https://archive.org/developers/",
+      "auth": "none",
+      "cors": true,
+      "format": "JSON",
+      "langs": [
+        "en",
+        "ar",
+        "+"
+      ],
+      "sqNote": null,
+      "desc": {
+        "en": "Search and metadata for scanned books, including the public-domain fiqh translations here. Useful for finding more translations from before 1930.",
+        "sq": "Kërkim dhe metadata për libra të skanuar, përfshirë përkthimet e fikhut në domen publik që janë këtu. E dobishme për të gjetur përkthime të tjera nga para vitit 1930."
+      },
+      "endpoints": [
+        {
+          "label": {
+            "en": "Search: Minhaj al-Talibin",
+            "sq": "Kërko: Minhaxhut-Talibin"
+          },
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28minhaj+talibin%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=5&output=json",
+          "run": true
+        },
+        {
+          "label": {
+            "en": "Metadata and files of one book",
+            "sq": "Metadata dhe skedarët e një libri"
+          },
+          "url": "https://archive.org/metadata/cu31924023205390",
+          "run": true
+        }
+      ]
+    }
+  ]
+}
