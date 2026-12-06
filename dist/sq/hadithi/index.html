@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadithi · Kutubhane</title>
+<meta name="description" content="Përmbledhje hadithesh, përzgjedhje dhe libra për shkencat e hadithit, me PDF kur botuesi i ofron.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171b2b" media="(prefers-color-scheme: dark)">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kutubhane">
+<meta property="og:title" content="Hadithi">
+<meta property="og:description" content="Përmbledhje hadithesh, përzgjedhje dhe libra për shkencat e hadithit, me PDF kur botuesi i ofron.">
+<meta property="og:locale" content="sq_AL">
+
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/media/alegreya-sans-400-latin.RCYLOROF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/media/alegreya-700-latin.JGA33URF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.M5W3AIOQ.css">
+<script type="module" src="/assets/main.HLS2XWMR.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+<header class="site-header">
+  <div class="wrap header-top">
+    <a class="logo" href="/sq/" aria-label="Kutubhane, Ballina">
+      <span class="logo-name">Kutubhane</span>
+      <span class="logo-ar" lang="ar" dir="rtl" aria-hidden="true">كتبخانه</span>
+    </a>
+    <form class="header-search" action="/sq/kerko/" method="get" role="search">
+      <label class="sr-only" for="site-q">Kërko në faqe</label>
+      <input id="site-q" name="q" type="search" autocomplete="off" placeholder="Kërko libra, sure, kapituj…">
+    </form>
+    <nav class="lang-switch" aria-label="Gjuha">
+  <a href="/hadith/" lang="en" hreflang="en" data-lang-link>EN</a><a href="/sq/hadithi/" lang="sq" hreflang="sq" data-lang-link aria-current="page">SQ</a>
+</nav>
+  </div>
+  <nav class="site-nav" aria-label="Navigimi kryesor">
+    <div class="wrap">
+      <ul>
+        <li><a href="/sq/kurani/">Kurani</a></li><li><a href="/sq/hadithi/" aria-current="page">Hadithi</a></li><li><a href="/sq/fikhu/">Fikhu</a></li><li><a href="/sq/libra/">Të gjithë librat</a></li><li class="nav-divider"><a href="/sq/lexo/kurani/">Lexo Kuranin</a></li><li><a href="/sq/lexo/hadithi/">Lexo hadithin</a></li><li class="nav-divider"><a href="/sq/api/">API</a></li><li><a href="/sq/perkthimi/">Në shqip</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Vendndodhja">
+  <ol>
+    <li><a href="/sq/">Ballina</a></li><li aria-current="page">Hadithi</li>
+  </ol>
+</nav></div>
+<div class="wrap">
+  <header class="page-head">
+  <p class="eyebrow">Të gjithë librat</p>
+  <h1 id="page-title">Hadithi <span class="h1-ar" lang="ar" dir="rtl">الحديث</span></h1>
+  <p class="page-intro">Përmbledhje hadithesh, përzgjedhje dhe libra për shkencat e hadithit, me PDF kur botuesi i ofron.</p>
+  
+</header>
+  <a class="callout callout-link" href="/sq/lexo/hadithi/"><strong>Lexuesi i hadithit:</strong> lexoni Buhariun, Muslimin dhe përmbledhjet e tjera kapitull pas kapitulli. <span aria-hidden="true">→</span></a>
+  <form class="filters" id="filters" role="search" aria-label="Filtro librat" data-tab-key="sub" hidden>
+  <div class="filter-row tabs" role="group" aria-label="Lloji">
+    <button type="button" class="tab" data-tab="all" aria-pressed="true">Të gjitha <span class="tab-n">19</span></button><button type="button" class="tab" data-tab="collection" aria-pressed="false">Përmbledhje kryesore <span class="tab-n">7</span></button><button type="button" class="tab" data-tab="selection" aria-pressed="false">Përzgjedhje <span class="tab-n">7</span></button><button type="button" class="tab" data-tab="ahkam" aria-pressed="false">Hadithet e dispozitave <span class="tab-n">2</span></button><button type="button" class="tab" data-tab="sciences" aria-pressed="false">Shkencat e hadithit <span class="tab-n">3</span></button>
+  </div>
+  <div class="filter-row">
+    <div class="search">
+      <label class="sr-only" for="q">Kërko në këta libra</label>
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Titulli, autori ose titulli arab…">
+    </div>
+    <label class="sr-only" for="school">Medhhebi</label>
+    <select id="school" name="school">
+      <option value="">Të gjitha medhhebet</option>
+      <option value="hanafi">Hanefi</option><option value="maliki">Maliki</option><option value="shafii">Shafi&#39;i</option><option value="hanbali">Hanbeli</option>
+    </select>
+    <label class="sr-only" for="sq">Shqip</label>
+    <select id="sq" name="sq">
+      <option value="">Çdo gjuhë</option>
+      <option value="available">Ka botim shqip</option>
+      <option value="needed">Ka nevojë për përkthim shqip</option>
+    </select>
+  </div>
+  <div class="filter-row">
+    <label class="check"><input type="checkbox" id="pd" name="pd"> Vetëm domen publik</label>
+    <label class="check"><input type="checkbox" id="pdf" name="pdf"> Ka PDF</label>
+  </div>
+</form>
+<p class="result-line" id="result-line" aria-live="polite">Po shfaqen 19 nga 19 libra</p>
+  <section class="group" data-group="collection" aria-labelledby="group-collection">
+  <h2 class="group-title" id="group-collection">Përmbledhje kryesore<span class="group-n">7</span></h2>
+  <article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="sahih al-bukhari sahihu i buhariut muhammad ibn ismail al-bukhari (d. 256/870) muhammad muhsin khan صحيح البخاري the most authentic hadith collection, in muhsin khans translation. read it here chapter by chapter, by book at iium, or as a pdf. permbledhja me e sakte e haditheve, ne perkthimin e muhsin khanit. lexojeni ketu kapitull pas kapitulli, sipas librave ne iium, ose si pdf.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore</p>
+    <h3><a class="book-title" href="/sq/libra/bukhari/">Sahihu i Buhariut</a></h3>
+    <p class="alt-title" lang="en">Sahih al-Bukhari</p>
+    <p class="byline">Muhammad ibn Isma&#39;il al-Bukhari (d. 256/870)<span class="byline-tr"> · përkth. Muhammad Muhsin Khan</span></p>
+    <p class="desc">Përmbledhja më e saktë e haditheve, në përkthimin e Muhsin Khanit. Lexojeni këtu kapitull pas kapitulli, sipas librave në IIUM, ose si PDF.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/bukhari/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Sahih_Al-Bukhari.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">5.8 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://www.iium.edu.my/deed/hadith/bukhari/index.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/70510/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">صحيح البخاري</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="" data-sq="needed" data-license="free" data-pdf="0" data-search="sahih muslim sahihu i muslimit muslim ibn al-hajjaj (d. 261/875) abdul hamid siddiqui صحيح مسلم the second of the two sahihs, in abdul hamid siddiquis translation. i dyti nga dy sahihet, ne perkthimin e abdul hamid sidikit.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore</p>
+    <h3><a class="book-title" href="/sq/libra/muslim/">Sahihu i Muslimit</a></h3>
+    <p class="alt-title" lang="en">Sahih Muslim</p>
+    <p class="byline">Muslim ibn al-Hajjaj (d. 261/875)<span class="byline-tr"> · përkth. Abdul Hamid Siddiqui</span></p>
+    <p class="desc">I dyti nga dy Sahihët, në përkthimin e Abdul Hamid Sidikit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/muslim/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://www.iium.edu.my/deed/hadith/muslim/index.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">صحيح مسلم</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="" data-sq="needed" data-license="free" data-pdf="0" data-search="sunan abi dawud sunenet e ebu davudit abu dawud al-sijistani (d. 275/889) ahmad hasan (partial) سنن أبي داود the main collection of legal hadith among the sunan. iium has ahmad hasans partial translation; the full english text is in the hadith reader. permbledhja kryesore e haditheve juridike nder sunenet. iium ka perkthimin e pjesshem te ahmad hasanit; teksti i plote anglisht eshte te lexuesi i hadithit.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore</p>
+    <h3><a class="book-title" href="/sq/libra/abudawud/">Sunenet e Ebu Davudit</a></h3>
+    <p class="alt-title" lang="en">Sunan Abi Dawud</p>
+    <p class="byline">Abu Dawud al-Sijistani (d. 275/889)<span class="byline-tr"> · përkth. Ahmad Hasan (partial)</span></p>
+    <p class="desc">Përmbledhja kryesore e haditheve juridike ndër Sunenet. IIUM ka përkthimin e pjesshëm të Ahmad Hasanit; teksti i plotë anglisht është te lexuesi i hadithit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/abudawud/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://www.iium.edu.my/deed/hadith/abudawood/index.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">سنن أبي داود</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="" data-sq="needed" data-license="free" data-pdf="0" data-search="jami at-tirmidhi xhamiu i tirmidhiut abu isa al-tirmidhi (d. 279/892) جامع الترمذي known for grading each hadith and recording how the jurists acted on it. i njohur per gradimin e cdo hadithi dhe per shenimin e qendrimit te juristeve ndaj tij.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore</p>
+    <h3><a class="book-title" href="/sq/libra/tirmidhi/">Xhamiu i Tirmidhiut</a></h3>
+    <p class="alt-title" lang="en">Jami&#39; at-Tirmidhi</p>
+    <p class="byline">Abu &#39;Isa al-Tirmidhi (d. 279/892)</p>
+    <p class="desc">I njohur për gradimin e çdo hadithi dhe për shënimin e qëndrimit të juristëve ndaj tij.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/tirmidhi/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://sunnah.com/tirmidhi" rel="noopener" target="_blank">Sunnah.com <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-tirmidhi/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">جامع الترمذي</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="" data-sq="needed" data-license="free" data-pdf="0" data-search="sunan an-nasai sunenet e nesaiut ahmad ibn shuayb al-nasai (d. 303/915) سنن النسائي the small sunan (al-mujtaba), strict in its choice of narrators. sunenet e vogla (el-muxhteba), te rrepta ne zgjedhjen e transmetuesve.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore</p>
+    <h3><a class="book-title" href="/sq/libra/nasai/">Sunenet e Nesaiut</a></h3>
+    <p class="alt-title" lang="en">Sunan an-Nasa&#39;i</p>
+    <p class="byline">Ahmad ibn Shu&#39;ayb al-Nasa&#39;i (d. 303/915)</p>
+    <p class="desc">&#39;Sunenet e vogla&#39; (el-Muxhteba), të rrepta në zgjedhjen e transmetuesve.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/nasai/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://sunnah.com/nasai" rel="noopener" target="_blank">Sunnah.com <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nasai/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">سنن النسائي</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="" data-sq="needed" data-license="free" data-pdf="0" data-search="sunan ibn majah sunenet e ibn maxhes ibn majah al-qazwini (d. 273/887) سنن ابن ماجه the sixth of the six canonical books. i gjashti nga gjashte librat kanonike.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore</p>
+    <h3><a class="book-title" href="/sq/libra/ibnmajah/">Sunenet e Ibn Maxhes</a></h3>
+    <p class="alt-title" lang="en">Sunan Ibn Majah</p>
+    <p class="byline">Ibn Majah al-Qazwini (d. 273/887)</p>
+    <p class="desc">I gjashti nga gjashtë librat kanonikë.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/ibnmajah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://sunnah.com/ibnmajah" rel="noopener" target="_blank">Sunnah.com <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-ibnmajah/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">سنن ابن ماجه</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="collection" data-school="maliki" data-sq="needed" data-license="free" data-pdf="0" data-search="al-muwatta of imam malik el-muvatta i imam malikut malik ibn anas (d. 179/795) aisha abdarahman at-tarjumana and yaqub johnson الموطأ the earliest surviving book of hadith and fiqh together, and the basis of the maliki school. iium has aisha bewleys translation (published as aisha at-tarjumana) for free. libri me i hershem i ruajtur qe bashkon hadithin dhe fikhun, baza e medhhebit maliki. iium ka falas perkthimin e aisha bewley-t (botuar me emrin aisha et-terxhumana). maliki">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje kryesore · <span class="kicker-school">Maliki</span></p>
+    <h3><a class="book-title" href="/sq/libra/muwatta/">El-Muvatta i imam Malikut</a></h3>
+    <p class="alt-title" lang="en">Al-Muwatta of Imam Malik</p>
+    <p class="byline">Malik ibn Anas (d. 179/795)<span class="byline-tr"> · përkth. &#39;A&#39;isha &#39;Abdarahman at-Tarjumana and Ya&#39;qub Johnson</span></p>
+    <p class="desc">Libri më i hershëm i ruajtur që bashkon hadithin dhe fikhun, baza e medhhebit maliki. IIUM ka falas përkthimin e Aisha Bewley-t (botuar me emrin &#39;A&#39;isha et-Terxhumana).</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/muwatta/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://www.iium.edu.my/deed/hadith/malik/index.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-malik/1.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الموطأ</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="selection" aria-labelledby="group-selection">
+  <h2 class="group-title" id="group-selection">Përzgjedhje<span class="group-n">7</span></h2>
+  <article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="the forty hadith of imam al-nawawi dyzet hadithet e imam neveviut yahya ibn sharaf al-nawawi (d. 676/1277) الأربعون النووية forty-two hadith that sum up the religion. theres an english pdf and two albanian editions, one of them with ibn rajabs eight extra hadith. dyzet e dy hadithe qe permbledhin fene. ka nje pdf anglisht dhe dy botime shqip, njeri prej tyre me tete hadithet shtese te ibn rexhebit.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje</p>
+    <h3><a class="book-title" href="/sq/libra/nawawi-40/">Dyzet hadithet e imam Neveviut</a></h3>
+    <p class="alt-title" lang="en">The Forty Hadith of Imam al-Nawawi</p>
+    <p class="byline">Yahya ibn Sharaf al-Nawawi (d. 676/1277)</p>
+    <p class="desc">Dyzet e dy hadithe që përmbledhin fenë. Ka një PDF anglisht dhe dy botime shqip, njëri prej tyre me tetë hadithet shtesë të Ibn Rexhebit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/nawawi-40/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en-hadith-nawawy-sahih.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.06 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-alarba3on.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">906.22 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-dyzet-hadithet-e-neveviut.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">631.84 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2828006/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2837566/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2821956/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الأربعون النووية</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="needed" data-license="free" data-pdf="0" data-search="forty hadith qudsi dyzet hadithe kudsijj ezzeddin ibrahim, denys johnson-davies الأحاديث القدسية sayings in which the prophet ﷺ relates words from allah. thenie ne te cilat profeti ﷺ percjell fjale nga allahu.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje</p>
+    <h3><a class="book-title" href="/sq/libra/qudsi-40/">Dyzet hadithe kudsijj</a></h3>
+    <p class="alt-title" lang="en">Forty Hadith Qudsi</p>
+    <p class="byline"><span class="byline-tr">përkth. Ezzeddin Ibrahim, Denys Johnson-Davies</span></p>
+    <p class="desc">Thënie në të cilat Profeti ﷺ përcjell fjalë nga Allahu.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/qudsi-40/">Detajet <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://www.iium.edu.my/deed/hadith/other/hadithqudsi.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-api" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-qudsi.min.json" rel="noopener" target="_blank"><span class="lk-type">API</span> fawazahmed0<span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الأحاديث القدسية</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="riyad as-salihin (gardens of the righteous) rijadus salihin (kopshtet e te drejteve) yahya ibn sharaf al-nawawi (d. 676/1277) رياض الصالحين nawawis classic on character and worship. islamhouse has the complete albanian translation. in english there are excerpts, a commentary on the first 24 hadith, and the full text on sunnah.com. klasiku i neveviut per moralin dhe adhurimin. islamhouse ka perkthimin e plote shqip. ne anglisht ka pjese te zgjedhura, nje koment per 24 hadithet e para dhe tekstin e plote ne sunnah.com.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje</p>
+    <h3><a class="book-title" href="/sq/libra/riyad/">Rijadus Salihin (Kopshtet e të drejtëve)</a></h3>
+    <p class="alt-title" lang="en">Riyad as-Salihin (Gardens of the Righteous)</p>
+    <p class="byline">Yahya ibn Sharaf al-Nawawi (d. 676/1277)</p>
+    <p class="desc">Klasiku i Neveviut për moralin dhe adhurimin. IslamHouse ka përkthimin e plotë shqip. Në anglisht ka pjesë të zgjedhura, një koment për 24 hadithet e para dhe tekstin e plotë në Sunnah.com.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/riyad/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq_riyad_alsaliheen.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">2.1 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en_Excerpts_from_Riyadh_us-Saliheen.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">9 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_An_Explanation_of_Riyadh_al-Saliheen.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">11.1 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/231837/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/396797/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/290811/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://sunnah.com/riyadussalihin" rel="noopener" target="_blank">Sunnah.com <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">رياض الصالحين</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="needed" data-license="pd" data-pdf="0" data-search="mishkat al-masabih (matthews, 1809–10) mishkatul mesabih (matthews, 1809–10) al-khatib al-tabrizi (d. 741/1340) abdul haqq matthews (1809–10) مشكاة المصابيح the first english translation of a major hadith collection, scanned in full. the scan is very large; sunnah.com has a modern text. perkthimi i pare anglisht i nje permbledhjeje te madhe hadithesh, i skanuar i plote. skanimi eshte shume i madh; sunnah.com ka nje tekst modern.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje · 1810</p>
+    <h3><a class="book-title" href="/sq/libra/mishkat/">Mishkatul Mesabih (Matthews, 1809–10)</a></h3>
+    <p class="alt-title" lang="en">Mishkat al-Masabih (Matthews, 1809–10)</p>
+    <p class="byline">al-Khatib al-Tabrizi (d. 741/1340)<span class="byline-tr"> · përkth. Abdul Haqq Matthews (1809–10)</span></p>
+    <p class="desc">Përkthimi i parë anglisht i një përmbledhjeje të madhe hadithesh, i skanuar i plotë. Skanimi është shumë i madh; Sunnah.com ka një tekst modern.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/mishkat/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://archive.org/details/dli.csl.6689" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://sunnah.com/mishkat" rel="noopener" target="_blank">Sunnah.com <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">مشكاة المصابيح</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="fortress of the muslim (hisn al-muslim) fortesa e muslimanit (hisnul muslim) said ibn ali ibn wahf al-qahtani حصن المسلم pocket collection of supplications from the quran and sunnah, in english and albanian. permbledhje xhepi e lutjeve nga kurani dhe suneti, ne anglisht dhe shqip.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje</p>
+    <h3><a class="book-title" href="/sq/libra/hisn/">Fortesa e Muslimanit (Hisnul Muslim)</a></h3>
+    <p class="alt-title" lang="en">Fortress of the Muslim (Hisn al-Muslim)</p>
+    <p class="byline">Sa&#39;id ibn &#39;Ali ibn Wahf al-Qahtani</p>
+    <p class="desc">Përmbledhje xhepi e lutjeve nga Kurani dhe Suneti, në anglisht dhe shqip.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hisn/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">2.21 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq-hisnul_muslim.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.74 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2846907/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2846932/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">حصن المسلم</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="encyclopedia of translated prophetic hadiths enciklopedia e haditheve profetike te perkthyera rowad translation center موسوعة الأحاديث النبوية selected hadith, each with its grade and a short explanation, translated into more than 60 languages, albanian among them. the english edition comes in eight pdf parts. hadithe te zgjedhura, secili me graden dhe nje shpjegim te shkurter, te perkthyera ne mbi 60 gjuhe, mes tyre edhe shqip. botimi anglisht vjen ne tete pjese pdf.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje</p>
+    <h3><a class="book-title" href="/sq/libra/hadeethenc/">Enciklopedia e haditheve profetike të përkthyera</a></h3>
+    <p class="alt-title" lang="en">Encyclopedia of Translated Prophetic Hadiths</p>
+    <p class="byline">Rowad Translation Center</p>
+    <p class="desc">Hadithe të zgjedhura, secili me gradën dhe një shpjegim të shkurtër, të përkthyera në mbi 60 gjuhë, mes tyre edhe shqip. Botimi anglisht vjen në tetë pjesë PDF.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hadeethenc/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/chain/en_Encyclopedia_of_Translated_Prophetic_Hadiths/en-01-encyclopedia-of-translated-prophetic-hadiths.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> part 1 of 8 <span class="lk-size">6.38 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-selected-from-the-encyclopedia-of-prophetic-hadiths.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">3.95 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2828281/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2839300/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://hadeethenc.com/sq/home" rel="noopener" target="_blank">HadeethEnc <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-api" href="https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&amp;id=2962" rel="noopener" target="_blank"><span class="lk-type">API</span> HadeethEnc<span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">موسوعة الأحاديث النبوية</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="selection" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="the book of hadith (albanian) libri i hadithit group of scholars fifteen hadith on muslim character, each with a short explanation. pesembedhjete hadithe per etiken e muslimanit, secili me shpjegim te shkurter.">
+  <div class="book-row-main">
+    <p class="kicker">Përzgjedhje</p>
+    <h3><a class="book-title" href="/sq/libra/sq-libri-hadithit/">Libri i hadithit</a></h3>
+    <p class="alt-title" lang="en">The Book of Hadith (Albanian)</p>
+    <p class="byline">Group of scholars</p>
+    <p class="desc">Pesëmbëdhjetë hadithe për etikën e muslimanit, secili me shpjegim të shkurtër.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-libri-hadithit/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq_libri_hadithit.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2770902/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="ahkam" aria-labelledby="group-ahkam">
+  <h2 class="group-title" id="group-ahkam">Hadithet e dispozitave<span class="group-n">2</span></h2>
+  <article class="book-row" data-book data-cat="hadith" data-sub="ahkam" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="bulugh al-maram (attainment of the objective) bulugul meram (arritja e qellimit) ibn hajar al-asqalani (d. 852/1449) بلوغ المرام من أدلة الأحكام the standard handbook of the hadith used as evidence in legal rulings, arranged by the chapters of fiqh. doracaku standard i haditheve qe perdoren si argument ne dispozita, i renditur sipas kapitujve te fikhut.">
+  <div class="book-row-main">
+    <p class="kicker">Hadithet e dispozitave</p>
+    <h3><a class="book-title" href="/sq/libra/bulugh/">Bulugul Meram (Arritja e qëllimit)</a></h3>
+    <p class="alt-title" lang="en">Bulugh al-Maram (Attainment of the Objective)</p>
+    <p class="byline">Ibn Hajar al-&#39;Asqalani (d. 852/1449)</p>
+    <p class="desc">Doracaku standard i haditheve që përdoren si argument në dispozita, i renditur sipas kapitujve të fikhut.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/bulugh/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Bulugh_Al-Maram.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">25.3 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/291076/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://sunnah.com/bulugh" rel="noopener" target="_blank">Sunnah.com <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">بلوغ المرام من أدلة الأحكام</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="ahkam" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="hadith on fasting and hajj from the two sahihs hadithet per agjerimin dhe haxhin nga dy sahihet abd al-muhsin al-qasim two booklets gathering the agreed-upon hadith of fasting and of hajj from bukhari and muslim. dy libertha qe mbledhin hadithet e agjerimit dhe te haxhit te percjella nga buhariu dhe muslimi.">
+  <div class="book-row-main">
+    <p class="kicker">Hadithet e dispozitave</p>
+    <h3><a class="book-title" href="/sq/libra/sahihayn-fasting-hajj/">Hadithet për agjërimin dhe haxhin nga dy Sahihët</a></h3>
+    <p class="alt-title" lang="en">Hadith on Fasting and Hajj from the Two Sahihs</p>
+    <p class="byline">&#39;Abd al-Muhsin al-Qasim</p>
+    <p class="desc">Dy libërtha që mbledhin hadithet e agjërimit dhe të haxhit të përcjella nga Buhariu dhe Muslimi.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sahihayn-fasting-hajj/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en-ahadeeth-alsyam-pp.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">4.81 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en-ahadeethalhaj-pp.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.59 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2840916/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2840969/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="sciences" aria-labelledby="group-sciences">
+  <h2 class="group-title" id="group-sciences">Shkencat e hadithit<span class="group-n">3</span></h2>
+  <article class="book-row" data-book data-cat="hadith" data-sub="sciences" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="nukhbat al-fikr (hadith terminology) nuhbetul fikr (terminologjia e hadithit) ibn hajar al-asqalani (d. 852/1449) نخبة الفكر ibn hajars short classic defining the categories of hadith. vepra e shkurter klasike e ibn haxherit qe perkufizon kategorite e hadithit.">
+  <div class="book-row-main">
+    <p class="kicker">Shkencat e hadithit</p>
+    <h3><a class="book-title" href="/sq/libra/nukhbah/">Nuhbetul Fikr (terminologjia e hadithit)</a></h3>
+    <p class="alt-title" lang="en">Nukhbat al-Fikr (hadith terminology)</p>
+    <p class="byline">Ibn Hajar al-&#39;Asqalani (d. 852/1449)</p>
+    <p class="desc">Vepra e shkurtër klasike e Ibn Haxherit që përkufizon kategoritë e hadithit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/nukhbah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Nukhbat_al_Fikr.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">206 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/291282/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">نخبة الفكر</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="sciences" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="an introduction to the sciences of hadith hyrje ne shkencat e hadithit suhaib hasan abdul-ghaffar clear modern overview of isnad, grading and the main books. pasqyre e qarte bashkekohore e senedit, gradimit dhe librave kryesore.">
+  <div class="book-row-main">
+    <p class="kicker">Shkencat e hadithit</p>
+    <h3><a class="book-title" href="/sq/libra/hadith-sciences-intro/">Hyrje në shkencat e hadithit</a></h3>
+    <p class="alt-title" lang="en">An Introduction to the Sciences of Hadith</p>
+    <p class="byline">Suhaib Hasan &#39;Abdul-Ghaffar</p>
+    <p class="desc">Pasqyrë e qartë bashkëkohore e senedit, gradimit dhe librave kryesorë.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hadith-sciences-intro/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_A_Introduction_to_the_Science_of_Hadith.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">163 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/290813/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="hadith" data-sub="sciences" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="rules governing the criticism of hadith rregullat e kritikes se hadithit mahmud al-tahhan short text on how scholars judge narrators and chains. tekst i shkurter se si dijetaret i vleresojne transmetuesit dhe zinxhiret.">
+  <div class="book-row-main">
+    <p class="kicker">Shkencat e hadithit</p>
+    <h3><a class="book-title" href="/sq/libra/hadith-criticism/">Rregullat e kritikës së hadithit</a></h3>
+    <p class="alt-title" lang="en">Rules Governing the Criticism of Hadith</p>
+    <p class="byline">Mahmud al-Tahhan</p>
+    <p class="desc">Tekst i shkurtër se si dijetarët i vlerësojnë transmetuesit dhe zinxhirët.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hadith-criticism/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Rules_Hadeeth.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">86.4 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/291284/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article>
+</section>
+  <div class="empty" id="empty" hidden>
+  <p>Asnjë libër nuk përputhet me këta filtra.</p>
+  <button type="button" class="btn" id="reset">Hiq filtrat</button>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <h2 class="footer-heading">Biblioteka</h2>
+        <ul><li><a href="/sq/kurani/">Kurani</a></li><li><a href="/sq/hadithi/">Hadithi</a></li><li><a href="/sq/fikhu/">Fikhu</a></li><li><a href="/sq/libra/">Të gjithë librat</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Lexo</h2>
+        <ul><li><a href="/sq/lexo/kurani/">Lexo Kuranin</a></li><li><a href="/sq/lexo/hadithi/">Lexo hadithin</a></li><li><a href="/sq/kerko/">Kërko</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Për zhvilluesit</h2>
+        <ul><li><a href="/sq/api/">API</a></li><li><a href="/sq/te-dhena/">Të dhëna të hapura</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Projekti</h2>
+        <ul><li><a href="/sq/perkthimi/">Në shqip</a></li><li><a href="/sq/rreth/">Rreth projektit</a></li></ul>
+      </div>
+    </div>
+    <p>Lidhjet dhe rrugët u verifikuan për herë të fundit më 16 nëntor 2026.</p>
+    <p>Çdo libër mbetet nën kushtet e botuesit të vet. Skanimet në domen publik ripërdoren lirisht; për të tjerat, pyesni botuesin para se t&#39;i ripublikoni ose përktheni.</p>
+  </div>
+</footer>
+<script type="application/json" id="page-data">{"lang":"sq","strings":{"showing":"Po shfaqen {shown} nga {total} libra","run":"Ekzekuto","copy":"Kopjo","copied":"U kopjua","calling":"Duke thirrur…","blocked":"Rruga nuk u arrit. Mund të jetë jashtë funksionit, ose rrjeti juaj mund ta bllokojë. Provoni ta hapni lidhjen në një skedë të re.","truncated":"(përgjigjja është shkurtuar për shfaqje)","listNone":"Asnjë përputhje.","scanTitle":"Libër i skanuar në Internet Archive","viewer":{"toolbar":"Kontrollet e PDF-së","prev":"Faqja e mëparshme","next":"Faqja tjetër","page":"Faqja","of":"nga {total}","zoomIn":"Zmadho","zoomOut":"Zvogëlo","zoom":"Zmadhimi","fitWidth":"Sa gjerësia","fitPage":"Sa faqja","find":"Kërko në dokument","findNext":"Përputhja tjetër","findPrev":"Përputhja e mëparshme","noMatch":"Asnjë përputhje","matches":"{current} nga {total}","fullscreen":"Ekran i plotë","openOriginal":"Hap PDF-në","loading":"Duke ngarkuar… {percent}","error":"Kjo PDF nuk u shfaq dot këtu. Mund ta hapni drejtpërdrejt."},"quran":{"error":"Sureja nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.","retry":"Provo përsëri","sources":"Teksti arab dhe përkthimet: {sources}.","fallback":"QuranEnc nuk po përgjigjet tani, prandaj ky tekst vjen nga AlQuran Cloud.","copyAyah":"Kopjo lidhjen e {ref}","notes":"Shënime"},"hadith":{"error":"Kapitulli nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.","retry":"Provo përsëri","grade":"Gradimi","noEnglish":"Burimi s'ka tekst anglisht për këtë hadith.","copyHadith":"Kopjo lidhjen e hadithit {n}","hadithLabel":"Hadithi {n}","reference":"Libri {book}, hadithi {hadith}","empty":"Burimi s'ka hadithe në këtë kapitull."},"search":{"results":"{n} rezultate për “{q}”","none":"Asgjë nuk përputhet me “{q}”.","prompt":"Shkruani një titull, autor, sure ose kapitull.","error":"Kërkimi nuk po punon tani.","more":"Po shfaqen të parat {n}.","types":{"book":"Libra","surah":"Sure","collection":"Përmbledhje hadithesh","section":"Kapituj hadithesh","page":"Faqe"}}}}</script>
+</body>
+</html>

@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API dhe grupe të dhënash · Kutubhane</title>
+<meta name="description" content="Të gjitha këto punojnë drejtpërdrejt nga shfletuesi. Shtypni Ekzekuto për të provuar një rrugë këtu; ato që kërkojnë çelës tregojnë ku merret.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171b2b" media="(prefers-color-scheme: dark)">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kutubhane">
+<meta property="og:title" content="API dhe grupe të dhënash">
+<meta property="og:description" content="Të gjitha këto punojnë drejtpërdrejt nga shfletuesi. Shtypni Ekzekuto për të provuar një rrugë këtu; ato që kërkojnë çelës tregojnë ku merret.">
+<meta property="og:locale" content="sq_AL">
+
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/media/alegreya-sans-400-latin.RCYLOROF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/media/alegreya-700-latin.JGA33URF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.M5W3AIOQ.css">
+<script type="module" src="/assets/main.HLS2XWMR.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+<header class="site-header">
+  <div class="wrap header-top">
+    <a class="logo" href="/sq/" aria-label="Kutubhane, Ballina">
+      <span class="logo-name">Kutubhane</span>
+      <span class="logo-ar" lang="ar" dir="rtl" aria-hidden="true">كتبخانه</span>
+    </a>
+    <form class="header-search" action="/sq/kerko/" method="get" role="search">
+      <label class="sr-only" for="site-q">Kërko në faqe</label>
+      <input id="site-q" name="q" type="search" autocomplete="off" placeholder="Kërko libra, sure, kapituj…">
+    </form>
+    <nav class="lang-switch" aria-label="Gjuha">
+  <a href="/apis/" lang="en" hreflang="en" data-lang-link>EN</a><a href="/sq/api/" lang="sq" hreflang="sq" data-lang-link aria-current="page">SQ</a>
+</nav>
+  </div>
+  <nav class="site-nav" aria-label="Navigimi kryesor">
+    <div class="wrap">
+      <ul>
+        <li><a href="/sq/kurani/">Kurani</a></li><li><a href="/sq/hadithi/">Hadithi</a></li><li><a href="/sq/fikhu/">Fikhu</a></li><li><a href="/sq/libra/">Të gjithë librat</a></li><li class="nav-divider"><a href="/sq/lexo/kurani/">Lexo Kuranin</a></li><li><a href="/sq/lexo/hadithi/">Lexo hadithin</a></li><li class="nav-divider"><a href="/sq/api/" aria-current="page">API</a></li><li><a href="/sq/perkthimi/">Në shqip</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Vendndodhja">
+  <ol>
+    <li><a href="/sq/">Ballina</a></li><li aria-current="page">API dhe grupe të dhënash</li>
+  </ol>
+</nav></div>
+<div class="wrap">
+  <header class="page-head">
+  <p class="eyebrow">Për zhvilluesit</p>
+  <h1 id="page-title">API dhe grupe të dhënash</h1>
+  <p class="page-intro">Të gjitha këto punojnë drejtpërdrejt nga shfletuesi. Shtypni Ekzekuto për të provuar një rrugë këtu; ato që kërkojnë çelës tregojnë ku merret.</p>
+  
+</header>
+  <div class="filters filters-compact tabs" id="api-tabs" role="group" aria-label="Filtro API-të" hidden>
+    <button type="button" class="tab" data-api-cat="all" aria-pressed="true">Të gjitha <span class="tab-n">13</span></button><button type="button" class="tab" data-api-cat="quran" aria-pressed="false">Kurani <span class="tab-n">6</span></button><button type="button" class="tab" data-api-cat="hadith" aria-pressed="false">Hadithi <span class="tab-n">5</span></button><button type="button" class="tab" data-api-cat="library" aria-pressed="false">Biblioteka <span class="tab-n">2</span></button>
+  </div>
+  <div class="api-grid"><article class="api" id="api-alquran-cloud" data-api-cat="quran">
+  <div class="api-top">
+    <h2 class="api-name">AlQuran Cloud</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span>
+    </div>
+    <a class="api-docs" href="https://alquran.cloud/api" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://api.alquran.cloud/v1</p>
+  <p>Teksti i plotë i Kuranit me 17 përkthime anglisht dhe 3 shqip, kërkim dhe audio. I lehtë për t&#39;u përdorur kur doni arabishten, anglishten dhe shqipen krah për krah.</p>
+  <p class="api-sq">Shqip: <code>sq.ahmeti · sq.mehdiu · sq.nahi</code></p>
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Botimet shqip</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.alquran.cloud/v1/edition?language=sq" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.alquran.cloud/v1/edition?language=sq" hidden>Kopjo</button>
+      <a class="btn" href="https://api.alquran.cloud/v1/edition?language=sq" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.alquran.cloud/v1/edition?language=sq</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ajetul Kursijj në arabisht, anglisht dhe shqip</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.alquran.cloud/v1/ayah/2:255/editions/quran-uthmani,en.sahih,sq.ahmeti" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.alquran.cloud/v1/ayah/2:255/editions/quran-uthmani,en.sahih,sq.ahmeti" hidden>Kopjo</button>
+      <a class="btn" href="https://api.alquran.cloud/v1/ayah/2:255/editions/quran-uthmani,en.sahih,sq.ahmeti" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.alquran.cloud/v1/ayah/2:255/editions/quran-uthmani,en.sahih,sq.ahmeti</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Sureja El-Fatiha, përkthimi i Nahit</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.alquran.cloud/v1/surah/1/sq.nahi" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.alquran.cloud/v1/surah/1/sq.nahi" hidden>Kopjo</button>
+      <a class="btn" href="https://api.alquran.cloud/v1/surah/1/sq.nahi" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.alquran.cloud/v1/surah/1/sq.nahi</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Kërko në tekstin anglisht</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.alquran.cloud/v1/search/mercy/all/en.sahih" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.alquran.cloud/v1/search/mercy/all/en.sahih" hidden>Kopjo</button>
+      <a class="btn" href="https://api.alquran.cloud/v1/search/mercy/all/en.sahih" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.alquran.cloud/v1/search/mercy/all/en.sahih</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-quran-com" data-api-cat="quran">
+  <div class="api-top">
+    <h2 class="api-name">Quran.com API v4</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span>
+    </div>
+    <a class="api-docs" href="https://api-docs.quran.foundation/" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://api.quran.com/api/v4</p>
+  <p>API-ja pas Quran.com: 126 përkthime, tefsire (mes tyre Ibn Kethiri anglisht), të dhëna për fjalët dhe suret. API-të e reja të Quran Foundation kërkojnë kredenciale, por këto rrugë v4 janë ende të hapura.</p>
+  <p class="api-sq">Shqip: <code>ids 88 (Nahi) · 89 (Ahmeti) · 47</code></p>
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Të gjitha përkthimet me id</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.quran.com/api/v4/resources/translations" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.quran.com/api/v4/resources/translations" hidden>Kopjo</button>
+      <a class="btn" href="https://api.quran.com/api/v4/resources/translations" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.quran.com/api/v4/resources/translations</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ajeti 1:1 anglisht (20) dhe shqip (88, 89)</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.quran.com/api/v4/verses/by_key/1:1?translations=20,88,89" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.quran.com/api/v4/verses/by_key/1:1?translations=20,88,89" hidden>Kopjo</button>
+      <a class="btn" href="https://api.quran.com/api/v4/verses/by_key/1:1?translations=20,88,89" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.quran.com/api/v4/verses/by_key/1:1?translations=20,88,89</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Sureja 1, Sherif Ahmeti</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.quran.com/api/v4/quran/translations/89?chapter_number=1" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.quran.com/api/v4/quran/translations/89?chapter_number=1" hidden>Kopjo</button>
+      <a class="btn" href="https://api.quran.com/api/v4/quran/translations/89?chapter_number=1" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.quran.com/api/v4/quran/translations/89?chapter_number=1</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ibn Kethiri (anglisht) për 1:1</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://api.quran.com/api/v4/tafsirs/169/by_ayah/1:1" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://api.quran.com/api/v4/tafsirs/169/by_ayah/1:1" hidden>Kopjo</button>
+      <a class="btn" href="https://api.quran.com/api/v4/tafsirs/169/by_ayah/1:1" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.quran.com/api/v4/tafsirs/169/by_ayah/1:1</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-quranenc" data-api-cat="quran">
+  <div class="api-top">
+    <h2 class="api-name">QuranEnc</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span>
+    </div>
+    <a class="api-docs" href="https://quranenc.com/en/home/api/" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://quranenc.com/api/v1</p>
+  <p>Enciklopedia e Kuranit Fisnik: përkthime të rishikuara me shënime, çdo ajet kthehet bashkë me tekstin arab. Dy përkthime shqip dhe tre anglisht.</p>
+  <p class="api-sq">Shqip: <code>albanian_nahi · albanian_rwwad</code></p>
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Përkthimet shqip</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://quranenc.com/api/v1/translations/list/sq" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://quranenc.com/api/v1/translations/list/sq" hidden>Kopjo</button>
+      <a class="btn" href="https://quranenc.com/api/v1/translations/list/sq" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://quranenc.com/api/v1/translations/list/sq</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Sureja 1, Nahi (me shënime)</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://quranenc.com/api/v1/translation/sura/albanian_nahi/1" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://quranenc.com/api/v1/translation/sura/albanian_nahi/1" hidden>Kopjo</button>
+      <a class="btn" href="https://quranenc.com/api/v1/translation/sura/albanian_nahi/1" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://quranenc.com/api/v1/translation/sura/albanian_nahi/1</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ajeti 2:255, Saheeh International</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://quranenc.com/api/v1/translation/aya/english_saheeh/2/255" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://quranenc.com/api/v1/translation/aya/english_saheeh/2/255" hidden>Kopjo</button>
+      <a class="btn" href="https://quranenc.com/api/v1/translation/aya/english_saheeh/2/255" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://quranenc.com/api/v1/translation/aya/english_saheeh/2/255</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-fawaz-quran" data-api-cat="quran">
+  <div class="api-top">
+    <h2 class="api-name">Quran API (fawazahmed0)</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON (static, CDN)</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span>
+    </div>
+    <a class="api-docs" href="https://github.com/fawazahmed0/quran-api" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1</p>
+  <p>JSON statik në CDN: mbi 400 përkthime në më shumë se 90 gjuhë, pa kufizime kërkesash. Një përkthim i tërë vjen me një kërkesë. Licencë Unlicense.</p>
+  <p class="api-sq">Shqip: <code>sqi-sherifahmeti · sqi-fetimehdiu · sqi-hasanefendinahi (+ Latin variants)</code></p>
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Të gjitha botimet</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ajeti 1:1, Sherif Ahmeti</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-sherifahmeti/1/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-sherifahmeti/1/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-sherifahmeti/1/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-sherifahmeti/1/1.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Sureja 1, Hasan Nahi</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-hasanefendinahi/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-hasanefendinahi/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-hasanefendinahi/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/sqi-hasanefendinahi/1.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ajeti 2:255, Saheeh International</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-ummmuhammad/2/255.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-ummmuhammad/2/255.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-ummmuhammad/2/255.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-ummmuhammad/2/255.json</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-tafsir-api" data-api-cat="quran">
+  <div class="api-top">
+    <h2 class="api-name">Tafsir API (spa5k)</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON (static, CDN)</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span>
+    </div>
+    <a class="api-docs" href="https://github.com/spa5k/tafsir_api" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir</p>
+  <p>123 botime tefsiri si JSON statik, përfshirë Ibn Kethirin, Xhelalejnin dhe el-Muhtasarin në anglisht dhe Sa&#39;diun në shqip. Licencë MIT.</p>
+  <p class="api-sq">Shqip: <code>sq-saadi</code></p>
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Të gjitha botimet e tefsirit</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/editions.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/editions.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/editions.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/editions.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Sa&#39;diu shqip, 1:1</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/sq-saadi/1/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/sq-saadi/1/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/sq-saadi/1/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/sq-saadi/1/1.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ibn Kethiri anglisht, 1:1</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafisr-ibn-kathir/1/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafisr-ibn-kathir/1/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafisr-ibn-kathir/1/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/en-tafisr-ibn-kathir/1/1.json</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-quranapi-pages" data-api-cat="quran">
+  <div class="api-top">
+    <h2 class="api-name">Quran API (quranapi.pages.dev)</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span>
+    </div>
+    <a class="api-docs" href="https://quranapi.pages.dev/" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://quranapi.pages.dev/api</p>
+  <p>Rrugë të thjeshta për ajete dhe sure me arabisht, anglisht, bengalisht dhe urdu, plus lidhje audio të recitimit. Pa shqip.</p>
+  
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Lista e sureve</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://quranapi.pages.dev/api/surah.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://quranapi.pages.dev/api/surah.json" hidden>Kopjo</button>
+      <a class="btn" href="https://quranapi.pages.dev/api/surah.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://quranapi.pages.dev/api/surah.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Ajeti 2:255</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://quranapi.pages.dev/api/2/255.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://quranapi.pages.dev/api/2/255.json" hidden>Kopjo</button>
+      <a class="btn" href="https://quranapi.pages.dev/api/2/255.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://quranapi.pages.dev/api/2/255.json</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-fawaz-hadith" data-api-cat="hadith">
+  <div class="api-top">
+    <h2 class="api-name">Hadith API (fawazahmed0)</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON (static, CDN)</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span>
+    </div>
+    <a class="api-docs" href="https://github.com/fawazahmed0/hadith-api" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1</p>
+  <p>Nëntë përmbledhjet kryesore plus 40 hadithet e Neveviut, hadithet kudsijj dhe 40 hadithet e Dehleviut, me arabisht, anglisht dhe gradime. Tekst burimor i mirë nëse përktheni në shqip. Licencë Unlicense.</p>
+  
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Të gjitha botimet</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Buhariu, hadithi 1</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Sahihu i Muslimit, Libri i imanit</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/sections/1.json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Të gjitha 40 hadithet e Neveviut</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-nawawi.min.json</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-hadeethenc" data-api-cat="hadith">
+  <div class="api-top">
+    <h2 class="api-name">HadeethEnc API</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span>
+    </div>
+    <a class="api-docs" href="https://hadeethenc.com/en/home" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://hadeethenc.com/api/v1</p>
+  <p>Enciklopedia e haditheve profetike të përkthyera: çdo hadith me gradën, burimin, shpjegimin dhe dobitë, në mbi 60 gjuhë. Këtu duhet kërkuar për hadithet që janë tashmë në shqip. Kategoria 4 është fikhu.</p>
+  <p class="api-sq">Shqip: <code>language=sq</code></p>
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Gjuhët</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://hadeethenc.com/api/v1/languages" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://hadeethenc.com/api/v1/languages" hidden>Kopjo</button>
+      <a class="btn" href="https://hadeethenc.com/api/v1/languages" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadeethenc.com/api/v1/languages</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Kategoritë kryesore në shqip</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://hadeethenc.com/api/v1/categories/roots/?language=sq" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://hadeethenc.com/api/v1/categories/roots/?language=sq" hidden>Kopjo</button>
+      <a class="btn" href="https://hadeethenc.com/api/v1/categories/roots/?language=sq" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadeethenc.com/api/v1/categories/roots/?language=sq</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Hadithet e fikhut në shqip (faqja 1)</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://hadeethenc.com/api/v1/hadeeths/list/?language=sq&amp;category_id=4&amp;page=1&amp;per_page=10" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://hadeethenc.com/api/v1/hadeeths/list/?language=sq&amp;category_id=4&amp;page=1&amp;per_page=10" hidden>Kopjo</button>
+      <a class="btn" href="https://hadeethenc.com/api/v1/hadeeths/list/?language=sq&amp;category_id=4&amp;page=1&amp;per_page=10" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadeethenc.com/api/v1/hadeeths/list/?language=sq&amp;category_id=4&amp;page=1&amp;per_page=10</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Një hadith me shpjegim, shqip</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&amp;id=2962" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&amp;id=2962" hidden>Kopjo</button>
+      <a class="btn" href="https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&amp;id=2962" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadeethenc.com/api/v1/hadeeths/one/?language=sq&amp;id=2962</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">I njëjti hadith në anglisht</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://hadeethenc.com/api/v1/hadeeths/one/?language=en&amp;id=2962" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://hadeethenc.com/api/v1/hadeeths/one/?language=en&amp;id=2962" hidden>Kopjo</button>
+      <a class="btn" href="https://hadeethenc.com/api/v1/hadeeths/one/?language=en&amp;id=2962" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadeethenc.com/api/v1/hadeeths/one/?language=en&amp;id=2962</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-sunnah-com" data-api-cat="hadith">
+  <div class="api-top">
+    <h2 class="api-name">Sunnah.com API</h2>
+    <div class="tags">
+      <span class="tag tag-key">Kërkon çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span>
+    </div>
+    <a class="api-docs" href="https://sunnah.com/developers" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://api.sunnah.com/v1</p>
+  <p>Biblioteka më e madhe e haditheve në anglisht në internet (Rijadus Salihin, Bulugul Meram, Mishkat e të tjera), me strukturë kapitujsh dhe gradime.</p>
+  
+  <p class="api-key">Çelës falas me kërkesë: hapni një &#39;issue&#39; në github.com/sunnah-com/api, pastaj dërgojeni te koka X-API-Key.</p>
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Përmbledhjet</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://api.sunnah.com/v1/collections" hidden>Kopjo</button>
+      <a class="btn" href="https://api.sunnah.com/v1/collections" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.sunnah.com/v1/collections</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Librat e Buhariut</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://api.sunnah.com/v1/collections/bukhari/books" hidden>Kopjo</button>
+      <a class="btn" href="https://api.sunnah.com/v1/collections/bukhari/books" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.sunnah.com/v1/collections/bukhari/books</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Hadith i rastësishëm</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://api.sunnah.com/v1/hadiths/random" hidden>Kopjo</button>
+      <a class="btn" href="https://api.sunnah.com/v1/hadiths/random" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api.sunnah.com/v1/hadiths/random</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-hadithapi-com" data-api-cat="hadith">
+  <div class="api-top">
+    <h2 class="api-name">HadithAPI.com</h2>
+    <div class="tags">
+      <span class="tag tag-key">Kërkon çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span><span class="tag tag-lang">UR</span>
+    </div>
+    <a class="api-docs" href="https://hadithapi.com/docs/hadiths" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://hadithapi.com/api</p>
+  <p>Libra, kapituj dhe hadithe me kërkim dhe filtra, në arabisht, anglisht dhe urdu.</p>
+  
+  <p class="api-key">Çelës falas pas regjistrimit në hadithapi.com; jepeni si ?apiKey=…</p>
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Librat</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://hadithapi.com/api/books?apiKey={API_KEY}" hidden>Kopjo</button>
+      
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadithapi.com/api/books?apiKey={API_KEY}</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Kapitujt e Buhariut</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://hadithapi.com/api/sahih-bukhari/chapters?apiKey={API_KEY}" hidden>Kopjo</button>
+      
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadithapi.com/api/sahih-bukhari/chapters?apiKey={API_KEY}</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Hadithet</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://hadithapi.com/api/hadiths?apiKey={API_KEY}" hidden>Kopjo</button>
+      
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://hadithapi.com/api/hadiths?apiKey={API_KEY}</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-hadith-json" data-api-cat="hadith">
+  <div class="api-top">
+    <h2 class="api-name">hadith-json dataset</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON files</span>
+      <span class="tag tag-lang">AR</span><span class="tag tag-lang">EN</span>
+    </div>
+    <a class="api-docs" href="https://github.com/AhmedBaset/hadith-json" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db</p>
+  <p>50 884 hadithe nga 17 libra (nëntë librat, dyzetëshet e të tjerë) në arabisht dhe anglisht, të ndara sipas librit ose kapitullit. I mirë për punë përkthimi në shumicë.</p>
+  
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Buhariu, kapitulli 1</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/the_9_books/bukhari/1.json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/the_9_books/bukhari/1.json" hidden>Kopjo</button>
+      <a class="btn" href="https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/the_9_books/bukhari/1.json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/the_9_books/bukhari/1.json</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-islamhouse" data-api-cat="library">
+  <div class="api-top">
+    <h2 class="api-name">IslamHouse API v3</h2>
+    <div class="tags">
+      <span class="tag tag-key">Kërkon çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">EN</span><span class="tag tag-lang is-sq">SQ</span><span class="tag tag-lang">+100</span>
+    </div>
+    <a class="api-docs" href="https://islamhouse.com/en/" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://api3.islamhouse.com/v3/{key}</p>
+  <p>Katalog me 811 libra anglisht dhe 161 shqip (plus audio, video dhe artikuj) me lidhje të drejtpërdrejta PDF dhe DOC.</p>
+  <p class="api-sq">Shqip: <code>161 Albanian books</code></p>
+  <p class="api-key">Ju duhet një çelës nga IslamHouse, i cili vendoset në shteg. Për të lexuar PDF-të e IslamHouse që renditen këtu nuk ju duhet; ato janë lidhur drejtpërdrejt.</p>
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Librat shqip, faqja 1</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://api3.islamhouse.com/v3/{key}/main/books/sq/sq/1/25/json" hidden>Kopjo</button>
+      
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api3.islamhouse.com/v3/{key}/main/books/sq/sq/1/25/json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Një titull me skedarët e tij</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://api3.islamhouse.com/v3/{key}/main/get-item/231837/sq/json" hidden>Kopjo</button>
+      
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api3.islamhouse.com/v3/{key}/main/get-item/231837/sq/json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Seksionet e faqes shqip</span>
+    <span class="ep-actions">
+      
+      <button type="button" class="btn" data-copy="https://api3.islamhouse.com/v3/{key}/main/sitecontent/sq/sq/json" hidden>Kopjo</button>
+      
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://api3.islamhouse.com/v3/{key}/main/sitecontent/sq/sq/json</code>
+  </div>
+</li>
+  </ul>
+</article><article class="api" id="api-internet-archive" data-api-cat="library">
+  <div class="api-top">
+    <h2 class="api-name">Internet Archive</h2>
+    <div class="tags">
+      <span class="tag tag-ok">Pa çelës</span>
+      <span class="tag">CORS ✓</span>
+      <span class="tag">JSON</span>
+      <span class="tag tag-lang">EN</span><span class="tag tag-lang">AR</span><span class="tag tag-lang">+</span>
+    </div>
+    <a class="api-docs" href="https://archive.org/developers/" target="_blank" rel="noopener">Dokumentimi <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="api-base">https://archive.org</p>
+  <p>Kërkim dhe metadata për libra të skanuar, përfshirë përkthimet e fikhut në domen publik që janë këtu. E dobishme për të gjetur përkthime të tjera nga para vitit 1930.</p>
+  
+  
+  <ul class="eps">
+    <li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Kërko: Minhaxhut-Talibin</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://archive.org/advancedsearch.php?q=title%3A%28minhaj+talibin%29&amp;fl%5B%5D=identifier&amp;fl%5B%5D=title&amp;fl%5B%5D=date&amp;rows=5&amp;output=json" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://archive.org/advancedsearch.php?q=title%3A%28minhaj+talibin%29&amp;fl%5B%5D=identifier&amp;fl%5B%5D=title&amp;fl%5B%5D=date&amp;rows=5&amp;output=json" hidden>Kopjo</button>
+      <a class="btn" href="https://archive.org/advancedsearch.php?q=title%3A%28minhaj+talibin%29&amp;fl%5B%5D=identifier&amp;fl%5B%5D=title&amp;fl%5B%5D=date&amp;rows=5&amp;output=json" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://archive.org/advancedsearch.php?q=title%3A%28minhaj+talibin%29&amp;fl%5B%5D=identifier&amp;fl%5B%5D=title&amp;fl%5B%5D=date&amp;rows=5&amp;output=json</code>
+  </div>
+</li><li class="ep">
+  <div class="ep-row">
+    <span class="ep-label">Metadata dhe skedarët e një libri</span>
+    <span class="ep-actions">
+      <button type="button" class="btn btn-primary" data-run="https://archive.org/metadata/cu31924023205390" hidden>Ekzekuto</button>
+      <button type="button" class="btn" data-copy="https://archive.org/metadata/cu31924023205390" hidden>Kopjo</button>
+      <a class="btn" href="https://archive.org/metadata/cu31924023205390" target="_blank" rel="noopener">Hap <span aria-hidden="true">↗</span></a>
+    </span>
+    <code class="ep-url"><span class="ep-method">GET</span>https://archive.org/metadata/cu31924023205390</code>
+  </div>
+</li>
+  </ul>
+</article></div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <h2 class="footer-heading">Biblioteka</h2>
+        <ul><li><a href="/sq/kurani/">Kurani</a></li><li><a href="/sq/hadithi/">Hadithi</a></li><li><a href="/sq/fikhu/">Fikhu</a></li><li><a href="/sq/libra/">Të gjithë librat</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Lexo</h2>
+        <ul><li><a href="/sq/lexo/kurani/">Lexo Kuranin</a></li><li><a href="/sq/lexo/hadithi/">Lexo hadithin</a></li><li><a href="/sq/kerko/">Kërko</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Për zhvilluesit</h2>
+        <ul><li><a href="/sq/api/">API</a></li><li><a href="/sq/te-dhena/">Të dhëna të hapura</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Projekti</h2>
+        <ul><li><a href="/sq/perkthimi/">Në shqip</a></li><li><a href="/sq/rreth/">Rreth projektit</a></li></ul>
+      </div>
+    </div>
+    <p>Lidhjet dhe rrugët u verifikuan për herë të fundit më 16 nëntor 2026.</p>
+    <p>Çdo libër mbetet nën kushtet e botuesit të vet. Skanimet në domen publik ripërdoren lirisht; për të tjerat, pyesni botuesin para se t&#39;i ripublikoni ose përktheni.</p>
+  </div>
+</footer>
+<script type="application/json" id="page-data">{"lang":"sq","strings":{"showing":"Po shfaqen {shown} nga {total} libra","run":"Ekzekuto","copy":"Kopjo","copied":"U kopjua","calling":"Duke thirrur…","blocked":"Rruga nuk u arrit. Mund të jetë jashtë funksionit, ose rrjeti juaj mund ta bllokojë. Provoni ta hapni lidhjen në një skedë të re.","truncated":"(përgjigjja është shkurtuar për shfaqje)","listNone":"Asnjë përputhje.","scanTitle":"Libër i skanuar në Internet Archive","viewer":{"toolbar":"Kontrollet e PDF-së","prev":"Faqja e mëparshme","next":"Faqja tjetër","page":"Faqja","of":"nga {total}","zoomIn":"Zmadho","zoomOut":"Zvogëlo","zoom":"Zmadhimi","fitWidth":"Sa gjerësia","fitPage":"Sa faqja","find":"Kërko në dokument","findNext":"Përputhja tjetër","findPrev":"Përputhja e mëparshme","noMatch":"Asnjë përputhje","matches":"{current} nga {total}","fullscreen":"Ekran i plotë","openOriginal":"Hap PDF-në","loading":"Duke ngarkuar… {percent}","error":"Kjo PDF nuk u shfaq dot këtu. Mund ta hapni drejtpërdrejt."},"quran":{"error":"Sureja nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.","retry":"Provo përsëri","sources":"Teksti arab dhe përkthimet: {sources}.","fallback":"QuranEnc nuk po përgjigjet tani, prandaj ky tekst vjen nga AlQuran Cloud.","copyAyah":"Kopjo lidhjen e {ref}","notes":"Shënime"},"hadith":{"error":"Kapitulli nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.","retry":"Provo përsëri","grade":"Gradimi","noEnglish":"Burimi s'ka tekst anglisht për këtë hadith.","copyHadith":"Kopjo lidhjen e hadithit {n}","hadithLabel":"Hadithi {n}","reference":"Libri {book}, hadithi {hadith}","empty":"Burimi s'ka hadithe në këtë kapitull."},"search":{"results":"{n} rezultate për “{q}”","none":"Asgjë nuk përputhet me “{q}”.","prompt":"Shkruani një titull, autor, sure ose kapitull.","error":"Kërkimi nuk po punon tani.","more":"Po shfaqen të parat {n}.","types":{"book":"Libra","surah":"Sure","collection":"Përmbledhje hadithesh","section":"Kapituj hadithesh","page":"Faqe"}}}}</script>
+</body>
+</html>

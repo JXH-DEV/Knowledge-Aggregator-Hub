@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fikhu · Kutubhane</title>
+<meta name="description" content="Tekste klasike të medhhebeve hanefi, maliki, shafi&#39;i dhe hanbeli, usulul-fikh dhe rregulla juridike, si dhe doracakë për adhurimet.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171b2b" media="(prefers-color-scheme: dark)">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kutubhane">
+<meta property="og:title" content="Fikhu">
+<meta property="og:description" content="Tekste klasike të medhhebeve hanefi, maliki, shafi&#39;i dhe hanbeli, usulul-fikh dhe rregulla juridike, si dhe doracakë për adhurimet.">
+<meta property="og:locale" content="sq_AL">
+
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/media/alegreya-sans-400-latin.RCYLOROF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/media/alegreya-700-latin.JGA33URF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.M5W3AIOQ.css">
+<script type="module" src="/assets/main.HLS2XWMR.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+<header class="site-header">
+  <div class="wrap header-top">
+    <a class="logo" href="/sq/" aria-label="Kutubhane, Ballina">
+      <span class="logo-name">Kutubhane</span>
+      <span class="logo-ar" lang="ar" dir="rtl" aria-hidden="true">كتبخانه</span>
+    </a>
+    <form class="header-search" action="/sq/kerko/" method="get" role="search">
+      <label class="sr-only" for="site-q">Kërko në faqe</label>
+      <input id="site-q" name="q" type="search" autocomplete="off" placeholder="Kërko libra, sure, kapituj…">
+    </form>
+    <nav class="lang-switch" aria-label="Gjuha">
+  <a href="/fiqh/" lang="en" hreflang="en" data-lang-link>EN</a><a href="/sq/fikhu/" lang="sq" hreflang="sq" data-lang-link aria-current="page">SQ</a>
+</nav>
+  </div>
+  <nav class="site-nav" aria-label="Navigimi kryesor">
+    <div class="wrap">
+      <ul>
+        <li><a href="/sq/kurani/">Kurani</a></li><li><a href="/sq/hadithi/">Hadithi</a></li><li><a href="/sq/fikhu/" aria-current="page">Fikhu</a></li><li><a href="/sq/libra/">Të gjithë librat</a></li><li class="nav-divider"><a href="/sq/lexo/kurani/">Lexo Kuranin</a></li><li><a href="/sq/lexo/hadithi/">Lexo hadithin</a></li><li class="nav-divider"><a href="/sq/api/">API</a></li><li><a href="/sq/perkthimi/">Në shqip</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Vendndodhja">
+  <ol>
+    <li><a href="/sq/">Ballina</a></li><li aria-current="page">Fikhu</li>
+  </ol>
+</nav></div>
+<div class="wrap">
+  <header class="page-head">
+  <p class="eyebrow">Të gjithë librat</p>
+  <h1 id="page-title">Fikhu <span class="h1-ar" lang="ar" dir="rtl">الفقه</span></h1>
+  <p class="page-intro">Tekste klasike të medhhebeve hanefi, maliki, shafi&#39;i dhe hanbeli, usulul-fikh dhe rregulla juridike, si dhe doracakë për adhurimet.</p>
+  
+</header>
+  
+  <form class="filters" id="filters" role="search" aria-label="Filtro librat" data-tab-key="sub" hidden>
+  <div class="filter-row tabs" role="group" aria-label="Lloji">
+    <button type="button" class="tab" data-tab="all" aria-pressed="true">Të gjitha <span class="tab-n">45</span></button><button type="button" class="tab" data-tab="classical" aria-pressed="false">Tekst klasik <span class="tab-n">7</span></button><button type="button" class="tab" data-tab="usul" aria-pressed="false">Usulul-fikh <span class="tab-n">4</span></button><button type="button" class="tab" data-tab="compendium" aria-pressed="false">Përmbledhje <span class="tab-n">5</span></button><button type="button" class="tab" data-tab="maxims" aria-pressed="false">Rregulla juridike <span class="tab-n">4</span></button><button type="button" class="tab" data-tab="manual" aria-pressed="false">Doracak <span class="tab-n">25</span></button>
+  </div>
+  <div class="filter-row">
+    <div class="search">
+      <label class="sr-only" for="q">Kërko në këta libra</label>
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Titulli, autori ose titulli arab…">
+    </div>
+    <label class="sr-only" for="school">Medhhebi</label>
+    <select id="school" name="school">
+      <option value="">Të gjitha medhhebet</option>
+      <option value="hanafi">Hanefi</option><option value="maliki">Maliki</option><option value="shafii">Shafi&#39;i</option><option value="hanbali">Hanbeli</option>
+    </select>
+    <label class="sr-only" for="sq">Shqip</label>
+    <select id="sq" name="sq">
+      <option value="">Çdo gjuhë</option>
+      <option value="available">Ka botim shqip</option>
+      <option value="needed">Ka nevojë për përkthim shqip</option>
+    </select>
+  </div>
+  <div class="filter-row">
+    <label class="check"><input type="checkbox" id="pd" name="pd"> Vetëm domen publik</label>
+    <label class="check"><input type="checkbox" id="pdf" name="pdf"> Ka PDF</label>
+  </div>
+</form>
+<p class="result-line" id="result-line" aria-live="polite">Po shfaqen 45 nga 45 libra</p>
+  <section class="group" data-group="classical" aria-labelledby="group-classical">
+  <h2 class="group-title" id="group-classical">Tekst klasik<span class="group-n">7</span></h2>
+  <article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="shafii" data-sq="needed" data-license="pd" data-pdf="1" data-search="minhaj al-talibin: a manual of shafii law minhaxhut-talibin: doracak i fikhut shafii yahya ibn sharaf al-nawawi (d. 676/1277) e. c. howard (1914, from the french of l. w. c. van den berg) منهاج الطالبين the core text of the later shafii school: worship, trade, family law and much more. complete 1914 translation, in the public domain. teksti baze i medhhebit shafii te mevonshem: adhurimi, tregtia, e drejta familjare e shume te tjera. perkthimi i plote i vitit 1914, ne domen publik. shafii">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Shafi&#39;i</span> · 1914</p>
+    <h3><a class="book-title" href="/sq/libra/minhaj/">Minhaxhut-Talibin: doracak i fikhut shafi&#39;i</a></h3>
+    <p class="alt-title" lang="en">Minhaj al-Talibin: a manual of Shafi&#39;i law</p>
+    <p class="byline">Yahya ibn Sharaf al-Nawawi (d. 676/1277)<span class="byline-tr"> · përkth. E. C. Howard (1914, from the French of L. W. C. van den Berg)</span></p>
+    <p class="desc">Teksti bazë i medhhebit shafi&#39;i të mëvonshëm: adhurimi, tregtia, e drejta familjare e shumë të tjera. Përkthimi i plotë i vitit 1914, në domen publik.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/minhaj/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://archive.org/download/cu31924023205390/cu31924023205390.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">29.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://archive.org/details/cu31924023205390" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">منهاج الطالبين</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="hanafi" data-sq="needed" data-license="pd" data-pdf="1" data-search="al-hidayah (the hedaya): a commentary on hanafi law el-hidaje: koment i fikhut hanefi burhan al-din al-marghinani (d. 593/1197) charles hamilton (1791) الهداية في شرح بداية المبتدي the most influential hanafi legal text. hamilton worked from a persian version, so his translation is loose in places. teksti juridik hanefi me me ndikim. hamiltoni punoi nga nje version persisht, prandaj perkthimi i tij ne disa vende eshte i lire. hanefi">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Hanefi</span> · 1791</p>
+    <h3><a class="book-title" href="/sq/libra/hidaya/">El-Hidaje: koment i fikhut hanefi</a></h3>
+    <p class="alt-title" lang="en">Al-Hidayah (The Hedaya): a commentary on Hanafi law</p>
+    <p class="byline">Burhan al-Din al-Marghinani (d. 593/1197)<span class="byline-tr"> · përkth. Charles Hamilton (1791)</span></p>
+    <p class="desc">Teksti juridik hanefi më me ndikim. Hamiltoni punoi nga një version persisht, prandaj përkthimi i tij në disa vende është i lirë.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hidaya/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://archive.org/download/hedaysorguide00hamigoog/hedaysorguide00hamigoog.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">34.3 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://archive.org/details/hedaysorguide00hamigoog" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الهداية في شرح بداية المبتدي</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="maliki" data-sq="needed" data-license="pd" data-pdf="0" data-search="mukhtasar khalil (maliki law, ruxton 1916) muhtasari i halilit (e drejta malikite, ruxton 1916) khalil ibn ishaq al-jundi (d. 776/1374) f. h. ruxton (1916) مختصر خليل the standard maliki legal digest, in ruxtons 1916 english summary. the scan is large. permbledhja standarde juridike malikite, ne permbledhjen anglisht te ruxton-it me 1916. skanimi eshte i madh. maliki">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Maliki</span> · 1916</p>
+    <h3><a class="book-title" href="/sq/libra/khalil/">Muhtasari i Halilit (E drejta malikite, Ruxton 1916)</a></h3>
+    <p class="alt-title" lang="en">Mukhtasar Khalil (Maliki Law, Ruxton 1916)</p>
+    <p class="byline">Khalil ibn Ishaq al-Jundi (d. 776/1374)<span class="byline-tr"> · përkth. F. H. Ruxton (1916)</span></p>
+    <p class="desc">Përmbledhja standarde juridike malikite, në përmbledhjen anglisht të Ruxton-it më 1916. Skanimi është i madh.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/khalil/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://archive.org/details/ruxton1916maliki-law-khalil" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">مختصر خليل</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="maliki" data-sq="needed" data-license="pd" data-pdf="1" data-search="first steps in muslim jurisprudence (ibn abi zayds risala, 1906) hapat e pare ne fikhun islam (risaleja e ibn ebi zejdit, 1906) ibn abi zayd al-qayrawani (d. 386/996) a. d. russell, a. m. suhrawardy (1906) باكورة السعد excerpts from the risala with arabic text facing the english. public domain. pjese nga risaleja, me tekstin arab perballe anglishtes. ne domen publik. maliki">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Maliki</span> · 1906</p>
+    <h3><a class="book-title" href="/sq/libra/risala-1906/">Hapat e parë në fikhun islam (Risaleja e Ibn Ebi Zejdit, 1906)</a></h3>
+    <p class="alt-title" lang="en">First Steps in Muslim Jurisprudence (Ibn Abi Zayd&#39;s Risala, 1906)</p>
+    <p class="byline">Ibn Abi Zayd al-Qayrawani (d. 386/996)<span class="byline-tr"> · përkth. A. D. Russell, A. M. Suhrawardy (1906)</span></p>
+    <p class="desc">Pjesë nga Risaleja, me tekstin arab përballë anglishtes. Në domen publik.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/risala-1906/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://archive.org/download/firststepsinmusl00abdauoft/firststepsinmusl00abdauoft.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">8.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://archive.org/details/firststepsinmusl00abdauoft" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">باكورة السعد</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="maliki" data-sq="needed" data-license="free" data-pdf="0" data-search="the risala: a treatise on maliki fiqh risaleja: traktat i fikhut maliki ibn abi zayd al-qayrawani (d. 386/996) alhaj bello mohammad daura الرسالة complete translation of the risala with notes from the commentary ath-thamr ad-dani, free to read at iium. perkthim i plote i risales me shenime nga komenti eth-themr ed-dani, falas per lexim ne iium. maliki">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Maliki</span></p>
+    <h3><a class="book-title" href="/sq/libra/risala-daura/">Risaleja: traktat i fikhut maliki</a></h3>
+    <p class="alt-title" lang="en">The Risala: a treatise on Maliki fiqh</p>
+    <p class="byline">Ibn Abi Zayd al-Qayrawani (d. 386/996)<span class="byline-tr"> · përkth. Alhaj Bello Mohammad Daura</span></p>
+    <p class="desc">Përkthim i plotë i Risales me shënime nga komenti eth-Themr ed-Dani, falas për lexim në IIUM.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/risala-daura/">Detajet <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://www.iium.edu.my/deed/lawbase/risalah_maliki/index.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الرسالة</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="hanafi" data-sq="needed" data-license="pd" data-pdf="1" data-search="al-sirajiyyah: the law of inheritance es-sirajijje: e drejta e trashegimise siraj al-din al-sajawandi (d. c. 600/1203) sir william jones (1792), ed. almaric rumsey (1869) السراجية the classic hanafi manual of inheritance shares (faraid), with rumseys commentary. public domain. doracaku klasik hanefi i pjeseve te trashegimise (feraid), me komentin e rumsey-t. ne domen publik. hanefi">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Hanefi</span> · 1869</p>
+    <h3><a class="book-title" href="/sq/libra/sirajiyya/">Es-Sirajijje: e drejta e trashëgimisë</a></h3>
+    <p class="alt-title" lang="en">Al-Sirajiyyah: the law of inheritance</p>
+    <p class="byline">Siraj al-Din al-Sajawandi (d. c. 600/1203)<span class="byline-tr"> · përkth. Sir William Jones (1792), ed. Almaric Rumsey (1869)</span></p>
+    <p class="desc">Doracaku klasik hanefi i pjesëve të trashëgimisë (feraid), me komentin e Rumsey-t. Në domen publik.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sirajiyya/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://archive.org/download/alsirajiyyahorm00rumsgoog/alsirajiyyahorm00rumsgoog.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">2.5 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://archive.org/details/alsirajiyyahorm00rumsgoog" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">السراجية</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="classical" data-school="hanafi" data-sq="needed" data-license="pd" data-pdf="1" data-search="a digest of hanafi law from the fatawa alamgiri permbledhje e fikhut hanefi nga fetava alemgirije compiled under aurangzeb (1660s–70s) neil b. e. baillie (1875 ed.) الفتاوى الهندية baillies digest of family, property and contract law, drawn mainly from al-fatawa al-hindiyya. public domain. permbledhja e baillie-t per te drejten familjare, pronesine dhe kontratat, kryesisht nga el-fetava el-hindijje. ne domen publik. hanefi">
+  <div class="book-row-main">
+    <p class="kicker">Tekst klasik · <span class="kicker-school">Hanefi</span> · 1875</p>
+    <h3><a class="book-title" href="/sq/libra/alamgiri/">Përmbledhje e fikhut hanefi nga Fetava Alemgirije</a></h3>
+    <p class="alt-title" lang="en">A Digest of Hanafi Law from the Fatawa &#39;Alamgiri</p>
+    <p class="byline">Compiled under Aurangzeb (1660s–70s)<span class="byline-tr"> · përkth. Neil B. E. Baillie (1875 ed.)</span></p>
+    <p class="desc">Përmbledhja e Baillie-t për të drejtën familjare, pronësinë dhe kontratat, kryesisht nga el-Fetava el-Hindijje. Në domen publik.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/alamgiri/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://archive.org/download/digestmoohummud00bailgoog/digestmoohummud00bailgoog.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">26.8 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://archive.org/details/digestmoohummud00bailgoog" rel="noopener" target="_blank">Internet Archive <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الفتاوى الهندية</p>
+    <div class="chips"><span class="chip chip-pd">Domen publik</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="usul" aria-labelledby="group-usul">
+  <h2 class="group-title" id="group-usul">Usulul-fikh<span class="group-n">4</span></h2>
+  <article class="book-row" data-book data-cat="fiqh" data-sub="usul" data-school="shafii" data-sq="needed" data-license="free" data-pdf="1" data-search="al-shafiis risala: foundations of islamic jurisprudence risaleja e shafiut: themelet e fikhut muhammad ibn idris al-shafii (d. 204/820) majid khadduri الرسالة the first book of usul al-fiqh, on how rulings are derived from the quran and sunnah. libri i pare i usulul-fikhut, se si nxirren dispozitat nga kurani dhe suneti. shafii">
+  <div class="book-row-main">
+    <p class="kicker">Usulul-fikh · <span class="kicker-school">Shafi&#39;i</span></p>
+    <h3><a class="book-title" href="/sq/libra/shafii-risala/">Risaleja e Shafiut: themelet e fikhut</a></h3>
+    <p class="alt-title" lang="en">Al-Shafi&#39;i&#39;s Risala: foundations of Islamic jurisprudence</p>
+    <p class="byline">Muhammad ibn Idris al-Shafi&#39;i (d. 204/820)<span class="byline-tr"> · përkth. Majid Khadduri</span></p>
+    <p class="desc">Libri i parë i usulul-fikhut, se si nxirren dispozitat nga Kurani dhe Suneti.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/shafii-risala/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Shaafi_Risaala_fi_Usul_al_Fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">62.5 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/344944/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الرسالة</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="usul" data-school="maliki" data-sq="needed" data-license="free" data-pdf="0" data-search="the fundamental principles of imam maliks fiqh parimet themelore te fikhut te imam malikut muhammad abu zahrah (d. 1394/1974) aisha bewley how the maliki school uses quran, sunnah, the practice of madinah, analogy and public interest. si i perdor medhhebi maliki kuranin, sunetin, praktiken e medines, analogjine dhe interesin e pergjithshem. maliki">
+  <div class="book-row-main">
+    <p class="kicker">Usulul-fikh · <span class="kicker-school">Maliki</span></p>
+    <h3><a class="book-title" href="/sq/libra/malik-principles/">Parimet themelore të fikhut të imam Malikut</a></h3>
+    <p class="alt-title" lang="en">The Fundamental Principles of Imam Malik&#39;s Fiqh</p>
+    <p class="byline">Muhammad Abu Zahrah (d. 1394/1974)<span class="byline-tr"> · përkth. Aisha Bewley</span></p>
+    <p class="desc">Si i përdor medhhebi maliki Kuranin, Sunetin, praktikën e Medines, analogjinë dhe interesin e përgjithshëm.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/malik-principles/">Detajet <span aria-hidden="true">→</span></a>
+      <a class="lk lk-web" href="https://www.iium.edu.my/deed/lawbase/maliki_fiqh/index.html" rel="noopener" target="_blank">IIUM <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="usul" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="principles of islamic jurisprudence parimet e usulul-fikhut introductory course in usul al-fiqh: sources, rulings and interpretation. kurs hyres ne usulul-fikh: burimet, dispozitat dhe interpretimi.">
+  <div class="book-row-main">
+    <p class="kicker">Usulul-fikh</p>
+    <h3><a class="book-title" href="/sq/libra/usul-principles/">Parimet e usulul-fikhut</a></h3>
+    <p class="alt-title" lang="en">Principles of Islamic Jurisprudence</p>
+    
+    <p class="desc">Kurs hyrës në usulul-fikh: burimet, dispozitat dhe interpretimi.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/usul-principles/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en_Principles_of_Islamic_Jurisprudence.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/729621/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="usul" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the evolution of fiqh zhvillimi i fikhut bilal philips history of islamic law from the prophets time through the four schools. historia e se drejtes islame nga koha e profetit deri te kater medhhebet.">
+  <div class="book-row-main">
+    <p class="kicker">Usulul-fikh</p>
+    <h3><a class="book-title" href="/sq/libra/evolution-fiqh/">Zhvillimi i fikhut</a></h3>
+    <p class="alt-title" lang="en">The Evolution of Fiqh</p>
+    <p class="byline">Bilal Philips</p>
+    <p class="desc">Historia e së drejtës islame nga koha e Profetit deri te katër medhhebet.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/evolution-fiqh/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_evolution_of_fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">498.6 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/291542/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="compendium" aria-labelledby="group-compendium">
+  <h2 class="group-title" id="group-compendium">Përmbledhje<span class="group-n">5</span></h2>
+  <article class="book-row" data-book data-cat="fiqh" data-sub="compendium" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="fiqh us-sunnah fikhus-suneh sayyid sabiq (d. 1420/2000) فقه السنة popular fiqh across the schools, with the evidence: purification, prayer, zakat, fasting and hajj. the book of hajj is a separate pdf. fikh i njohur pertej medhhebeve, me argumentet: pastertia, namazi, zekati, agjerimi dhe haxhi. libri i haxhit eshte pdf me vete.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje</p>
+    <h3><a class="book-title" href="/sq/libra/fiqh-sunnah/">Fikhus-Suneh</a></h3>
+    <p class="alt-title" lang="en">Fiqh us-Sunnah</p>
+    <p class="byline">Sayyid Sabiq (d. 1420/2000)</p>
+    <p class="desc">Fikh i njohur përtej medhhebeve, me argumentet: pastërtia, namazi, zekati, agjërimi dhe haxhi. Libri i Haxhit është PDF më vete.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/fiqh-sunnah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Fiqh-us-Sunnah.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">4.4 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Fiqh_as-Sunnah_The_Book_of_Hajj.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> Book of Hajj <span class="lk-size">1011.1 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/51828/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/1395/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">فقه السنة</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="compendium" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="summarized islamic fiqh fikhu islam i permbledhur muhammad ibn ibrahim al-tuwaijri مختصر الفقه الإسلامي compact handbook of belief, worship, transactions, family law and manners, with evidence. doracak i ngjeshur per besimin, adhurimin, marredheniet, te drejten familjare dhe edukaten, me argumente.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje</p>
+    <h3><a class="book-title" href="/sq/libra/tuwaijri/">Fikhu islam i përmbledhur</a></h3>
+    <p class="alt-title" lang="en">Summarized Islamic Fiqh</p>
+    <p class="byline">Muhammad ibn Ibrahim al-Tuwaijri</p>
+    <p class="desc">Doracak i ngjeshur për besimin, adhurimin, marrëdhëniet, të drejtën familjare dhe edukatën, me argumente.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/tuwaijri/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en-summarized-islamic-fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">13.8 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en-the-summarized-islamic-fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">8.18 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/716520/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">مختصر الفقه الإسلامي</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="compendium" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="a summary of islamic jurisprudence (2 volumes) permbledhje e fikhut islam (2 vellime) salih al-fawzan الملخص الفقهي complete fiqh with proofs: worship, trade, partnership, renting, inheritance, marriage, crimes and judiciary. fikh i plote me argumente: adhurimi, tregtia, ortakeria, qiraja, trashegimia, martesa, krimet dhe gjyqesia.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje</p>
+    <h3><a class="book-title" href="/sq/libra/fawzan-mulakhkhas/">Përmbledhje e fikhut islam (2 vëllime)</a></h3>
+    <p class="alt-title" lang="en">A Summary of Islamic Jurisprudence (2 volumes)</p>
+    <p class="byline">Salih al-Fawzan</p>
+    <p class="desc">Fikh i plotë me argumente: adhurimi, tregtia, ortakëria, qiraja, trashëgimia, martesa, krimet dhe gjyqësia.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/fawzan-mulakhkhas/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/parts/A_Summary_of_Islamic_Jurisprudence/en_A_Summary_of_islamic_Jurisprudence_part_1.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> vol. 1 <span class="lk-size">28.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/parts/A_Summary_of_Islamic_Jurisprudence/en_A_Summary_of_islamic_Jurisprudence_part_2.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> vol. 2 <span class="lk-size">31.5 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/250010/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">الملخص الفقهي</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="compendium" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="simplified encyclopaedia of contemporary fiqh issues enciklopedi e thjeshtuar e ceshtjeve bashkekohore te fikhut center of research excellence in contemporary fiqh issues rulings on modern questions: finance, medicine, technology and minorities. dispozita per ceshtje moderne: financa, mjekesia, teknologjia dhe pakicat.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje</p>
+    <h3><a class="book-title" href="/sq/libra/contemporary-issues/">Enciklopedi e thjeshtuar e çështjeve bashkëkohore të fikhut</a></h3>
+    <p class="alt-title" lang="en">Simplified Encyclopaedia of Contemporary Fiqh Issues</p>
+    <p class="byline">Center of Research Excellence in Contemporary Fiqh Issues</p>
+    <p class="desc">Dispozita për çështje moderne: financa, mjekësia, teknologjia dhe pakicat.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/contemporary-issues/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single3/en-the-simplified-encyclopaedia-of-contemporary-issues-in-islamic-jurisprudence-fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">24.28 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2833637/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="compendium" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="islamic medical jurisprudence fikhu mjekesor islam rulings related to treatment, worship of the sick and medical ethics. dispozita per mjekimin, adhurimin e te semurit dhe etiken mjekesore.">
+  <div class="book-row-main">
+    <p class="kicker">Përmbledhje</p>
+    <h3><a class="book-title" href="/sq/libra/medical-fiqh/">Fikhu mjekësor islam</a></h3>
+    <p class="alt-title" lang="en">Islamic Medical Jurisprudence</p>
+    
+    <p class="desc">Dispozita për mjekimin, adhurimin e të sëmurit dhe etikën mjekësore.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/medical-fiqh/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en-islamic-medical-jurisprudence-final.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">6.29 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2836566/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="maxims" aria-labelledby="group-maxims">
+  <h2 class="group-title" id="group-maxims">Rregulla juridike<span class="group-n">4</span></h2>
+  <article class="book-row" data-book data-cat="fiqh" data-sub="maxims" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="maxims of fiqh (poem) rregullat e fikhut (poeme) abd al-rahman al-sadi (d. 1376/1956) منظومة القواعد الفقهية al-sadis short didactic poem of legal maxims, made for memorisation. poema e shkurter mesimore e sadiut per rregullat juridike, e bere per memorizim.">
+  <div class="book-row-main">
+    <p class="kicker">Rregulla juridike</p>
+    <h3><a class="book-title" href="/sq/libra/saadi-maxims/">Rregullat e fikhut (poemë)</a></h3>
+    <p class="alt-title" lang="en">Maxims of Fiqh (poem)</p>
+    <p class="byline">&#39;Abd al-Rahman al-Sa&#39;di (d. 1376/1956)</p>
+    <p class="desc">Poema e shkurtër mësimore e Sa&#39;diut për rregullat juridike, e bërë për memorizim.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/saadi-maxims/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en-workbook-manzumat-al-qawaid-al-fiqhiyyah.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">307.95 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2838265/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">منظومة القواعد الفقهية</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="maxims" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the basic rulings and principles of fiqh dispozitat dhe parimet baze te fikhut abd al-rahman al-sadi (d. 1376/1956) saleh as-saleh al-sadis classification of general principles that tie many rulings together. klasifikimi i sadiut per parimet e pergjithshme qe lidhin shume dispozita.">
+  <div class="book-row-main">
+    <p class="kicker">Rregulla juridike</p>
+    <h3><a class="book-title" href="/sq/libra/saadi-principles/">Dispozitat dhe parimet bazë të fikhut</a></h3>
+    <p class="alt-title" lang="en">The Basic Rulings and Principles of Fiqh</p>
+    <p class="byline">&#39;Abd al-Rahman al-Sa&#39;di (d. 1376/1956)<span class="byline-tr"> · përkth. Saleh As-Saleh</span></p>
+    <p class="desc">Klasifikimi i Sa&#39;diut për parimet e përgjithshme që lidhin shumë dispozita.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/saadi-principles/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Basic_Rulings_and_Foundations_of_Fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">999.8 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/353516/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="maxims" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="legal maxims of islamic jurisprudence rregullat juridike te fikhut islam the five major maxims and their sub-rules, with examples. pese rregullat e medha dhe nen-rregullat e tyre, me shembuj.">
+  <div class="book-row-main">
+    <p class="kicker">Rregulla juridike</p>
+    <h3><a class="book-title" href="/sq/libra/legal-maxims/">Rregullat juridike të fikhut islam</a></h3>
+    <p class="alt-title" lang="en">Legal Maxims of Islamic Jurisprudence</p>
+    
+    <p class="desc">Pesë rregullat e mëdha dhe nën-rregullat e tyre, me shembuj.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/legal-maxims/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en_Legal_Maxims_of_Islamic_Jurisprudence.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">2.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/729618/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="maxims" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="legal maxims for beginners (albanian) rregullat fikhore jusuf kastrati short summary of fiqh maxims for beginners, written in albanian. permbledhje e shkurter e rregullave te fikhut per fillestaret, e shkruar ne shqip.">
+  <div class="book-row-main">
+    <p class="kicker">Rregulla juridike</p>
+    <h3><a class="book-title" href="/sq/libra/sq-rregullat-fikhore/">Rregullat fikhore</a></h3>
+    <p class="alt-title" lang="en">Legal Maxims for Beginners (Albanian)</p>
+    <p class="byline">Jusuf Kastrati</p>
+    <p class="desc">Përmbledhje e shkurtër e rregullave të fikhut për fillestarët, e shkruar në shqip.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-rregullat-fikhore/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq_Rregullat_fikhore_publik.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">982.6 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2790400/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article>
+</section><section class="group" data-group="manual" aria-labelledby="group-manual">
+  <h2 class="group-title" id="group-manual">Doracak<span class="group-n">25</span></h2>
+  <article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="hanbali" data-sq="needed" data-license="free" data-pdf="1" data-search="commentary on umdat al-fiqh koment mbi umdetul fikh ibn qudamah al-maqdisi (d. 620/1223); comm. hatem elhagaly عمدة الفقه english commentary on ibn qudamahs beginner text of hanbali fiqh. koment anglisht mbi tekstin fillestar te fikhut hanbeli nga ibn kudame. hanbeli">
+  <div class="book-row-main">
+    <p class="kicker">Doracak · <span class="kicker-school">Hanbeli</span></p>
+    <h3><a class="book-title" href="/sq/libra/umdah/">Koment mbi &#39;Umdetul Fikh</a></h3>
+    <p class="alt-title" lang="en">Commentary on &#39;Umdat al-Fiqh</p>
+    <p class="byline">Ibn Qudamah al-Maqdisi (d. 620/1223); comm. Hatem Elhagaly</p>
+    <p class="desc">Koment anglisht mbi tekstin fillestar të fikhut hanbeli nga Ibn Kudame.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/umdah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_umdah_al_fiqh.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/321935/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">عمدة الفقه</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="hanbali" data-sq="needed" data-license="free" data-pdf="1" data-search="ahmad ibn hanbals treatise on prayer traktati i ahmed ibn hanbelit per namazin ahmad ibn hanbal (d. 241/855) رسالة الصلاة imam ahmads letter on the correct performance of the prayer. letra e imam ahmedit per kryerjen e sakte te namazit. hanbeli">
+  <div class="book-row-main">
+    <p class="kicker">Doracak · <span class="kicker-school">Hanbeli</span></p>
+    <h3><a class="book-title" href="/sq/libra/ahmad-salah/">Traktati i Ahmed ibn Hanbelit për namazin</a></h3>
+    <p class="alt-title" lang="en">Ahmad ibn Hanbal&#39;s Treatise on Prayer</p>
+    <p class="byline">Ahmad ibn Hanbal (d. 241/855)</p>
+    <p class="desc">Letra e imam Ahmedit për kryerjen e saktë të namazit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/ahmad-salah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Ahmad_ibn_Hanbals_Treatise_on_Prayer.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">212.8 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/321977/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">رسالة الصلاة</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the prophets prayer described pershkrimi i namazit te profetit ﷺ muhammad nasir al-din al-albani (d. 1420/1999) صفة صلاة النبي step-by-step description of the prayer from takbir to taslim, from the hadith. pershkrim hap pas hapi i namazit nga tekbiri deri te selami, sipas hadithit.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/prayer-albani/">Përshkrimi i namazit të Profetit ﷺ</a></h3>
+    <p class="alt-title" lang="en">The Prophet&#39;s Prayer Described</p>
+    <p class="byline">Muhammad Nasir al-Din al-Albani (d. 1420/1999)</p>
+    <p class="desc">Përshkrim hap pas hapi i namazit nga tekbiri deri te selami, sipas hadithit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/prayer-albani/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_The_Prophets_Prayer_Albaani.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">645.2 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/306370/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">صفة صلاة النبي</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="the prophets manner of prayer forma e namazit te profetit ﷺ abd al-aziz ibn baz (d. 1420/1999) كيفية صلاة النبي short guide to performing the prayer as the prophet ﷺ did, in english and albanian. udhezues i shkurter per ta falur namazin si profeti ﷺ, ne anglisht dhe shqip.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/prayer-ibnbaz/">Forma e namazit të Profetit ﷺ</a></h3>
+    <p class="alt-title" lang="en">The Prophet&#39;s Manner of Prayer</p>
+    <p class="byline">&#39;Abd al-&#39;Aziz ibn Baz (d. 1420/1999)</p>
+    <p class="desc">Udhëzues i shkurtër për ta falur namazin si Profeti ﷺ, në anglisht dhe shqip.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/prayer-ibnbaz/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/risala_en-kaifiyah_solat-2.1.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.22 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq_kaifiyah-solat-nabi.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.05 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2842319/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2843763/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">كيفية صلاة النبي</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="ablution, bathing, tayammum and prayer abdesti, gusli, tejemumi dhe namazi muhammad ibn salih al-uthaymin (d. 1421/2001) concise study of purification and prayer. studim i permbledhur i pastertise dhe namazit.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/purification-uthaymeen/">Abdesti, gusli, tejemumi dhe namazi</a></h3>
+    <p class="alt-title" lang="en">Ablution, Bathing, Tayammum and Prayer</p>
+    <p class="byline">Muhammad ibn Salih al-&#39;Uthaymin (d. 1421/2001)</p>
+    <p class="desc">Studim i përmbledhur i pastërtisë dhe namazit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/purification-uthaymeen/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Study_on_Ablution_Bathing_Dry_Ablution_Tayammum.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">175.4 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/305082/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the conditions, pillars and obligations of prayer kushtet, shtyllat dhe detyrat e namazit muhammad ibn abd al-wahhab (d. 1206/1792) شروط الصلاة وأركانها وواجباتها classic short text listing what makes the prayer valid. tekst klasik i shkurter qe rendit ato qe e bejne namazin te vlefshem.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/prayer-conditions/">Kushtet, shtyllat dhe detyrat e namazit</a></h3>
+    <p class="alt-title" lang="en">The Conditions, Pillars and Obligations of Prayer</p>
+    <p class="byline">Muhammad ibn &#39;Abd al-Wahhab (d. 1206/1792)</p>
+    <p class="desc">Tekst klasik i shkurtër që rendit ato që e bëjnë namazin të vlefshëm.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/prayer-conditions/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en-339163-prayer-conditions-46564.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">553.43 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/339163/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">شروط الصلاة وأركانها وواجباتها</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="a treatise on the times of prayer traktat per kohet e namazit muhammad ibn salih al-uthaymin (d. 1421/2001) رسالة في مواقيت الصلاة when each prayer begins and ends, with the evidence. kur fillon dhe mbaron secili namaz, me argumente.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/prayer-times/">Traktat për kohët e namazit</a></h3>
+    <p class="alt-title" lang="en">A Treatise on the Times of Prayer</p>
+    <p class="byline">Muhammad ibn Salih al-&#39;Uthaymin (d. 1421/2001)</p>
+    <p class="desc">Kur fillon dhe mbaron secili namaz, me argumente.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/prayer-times/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single3/en-treatise-on-the-times-of-prayer.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">168.26 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2831947/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">رسالة في مواقيت الصلاة</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="purity and purification pastertia dhe pastrimi water, impurities, wudu, ghusl and tayammum. uji, papastertite, abdesti, gusli dhe tejemumi.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/purity/">Pastërtia dhe pastrimi</a></h3>
+    <p class="alt-title" lang="en">Purity and Purification</p>
+    
+    <p class="desc">Uji, papastërtitë, abdesti, gusli dhe tejemumi.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/purity/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en-purity-and-purification.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.4 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2828009/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the book of zakat libri i zekatit muhammad iqbal kelani who pays zakat, on what wealth, how much, and who receives it. kush e jep zekatin, per cfare pasurie, sa dhe kush e merr.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/zakat/">Libri i zekatit</a></h3>
+    <p class="alt-title" lang="en">The Book of Zakat</p>
+    <p class="byline">Muhammad Iqbal Kelani</p>
+    <p class="desc">Kush e jep zekatin, për çfarë pasurie, sa dhe kush e merr.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/zakat/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en_the_Book_of_Zakaat.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">3.2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2779527/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the book of fasting libri i agjerimit muhammad ibn ibrahim al-tuwaijri mahmoud reda murad rulings of ramadan and voluntary fasts. dispozitat e ramazanit dhe te agjerimeve vullnetare.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/fasting-tuwaijri/">Libri i agjërimit</a></h3>
+    <p class="alt-title" lang="en">The Book of Fasting</p>
+    <p class="byline">Muhammad ibn Ibrahim al-Tuwaijri<span class="byline-tr"> · përkth. Mahmoud Reda Murad</span></p>
+    <p class="desc">Dispozitat e Ramazanit dhe të agjërimeve vullnetare.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/fasting-tuwaijri/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_The_Book_of_fasting.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">425.8 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/330818/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="rulings of fasting, tarawih and zakat al-fitr rregullat e agjerimit, teravive dhe zekatul-fitrit muhammad ibn salih al-uthaymin (d. 1421/2001) ibn uthaymins lessons on fasting, the night prayer of ramadan and the end-of-ramadan charity, in english and albanian. mesimet e ibn uthejminit per agjerimin, namazin e nates se ramazanit dhe sadakatul-fitrin, ne anglisht dhe shqip.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/fasting-uthaymeen/">Rregullat e agjërimit, teravive dhe zekatul-fitrit</a></h3>
+    <p class="alt-title" lang="en">Rulings of Fasting, Tarawih and Zakat al-Fitr</p>
+    <p class="byline">Muhammad ibn Salih al-&#39;Uthaymin (d. 1421/2001)</p>
+    <p class="desc">Mësimet e Ibn Uthejminit për agjërimin, namazin e natës së Ramazanit dhe sadakatul-fitrin, në anglisht dhe shqip.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/fasting-uthaymeen/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_fasting_traweh_zakat.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">364.3 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-lessons-on-fasting-taraweeh-zakat.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">351.95 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/53897/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/231844/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="preparing for fasting pajisja e agjeruesit fahd ibn yahya al-ammari practical rulings for the fasting person, in english and albanian. dispozita praktike per agjeruesin, ne anglisht dhe shqip.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/fasting-ammari/">Pajisja e agjëruesit</a></h3>
+    <p class="alt-title" lang="en">Preparing for Fasting</p>
+    <p class="byline">Fahd ibn Yahya al-&#39;Ammari</p>
+    <p class="desc">Dispozita praktike për agjëruesin, në anglisht dhe shqip.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/fasting-ammari/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en-preparing-for-fasting.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">6.02 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-pajisja-e-agjeruesit.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">5.13 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2829488/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2829650/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="summary of tarawih rulings permbledhje e rregullave te teravise fahd ibn yahya al-ammari the night prayer of ramadan: number of rakahs, recitation and etiquette. namazi i nates se ramazanit: numri i rekateve, leximi dhe edukata.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/tarawih/">Përmbledhje e rregullave të teravisë</a></h3>
+    <p class="alt-title" lang="en">Summary of Tarawih Rulings</p>
+    <p class="byline">Fahd ibn Yahya al-&#39;Ammari</p>
+    <p class="desc">Namazi i natës së Ramazanit: numri i rekateve, leximi dhe edukata.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/tarawih/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en-taraaweeh-rulings.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">819.25 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-taraaweeh-rulings.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.18 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2843564/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2843566/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="main rulings of udhiyah (sacrifice) rregullat e kurbanit fahd ibn yahya al-ammari which animals, when to slaughter, and how to divide the meat. cilat kafshe, kur therret dhe si ndahet mishi.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/udhiyah/">Rregullat e kurbanit</a></h3>
+    <p class="alt-title" lang="en">Main Rulings of Udhiyah (Sacrifice)</p>
+    <p class="byline">Fahd ibn Yahya al-&#39;Ammari</p>
+    <p class="desc">Cilat kafshë, kur therret dhe si ndahet mishi.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/udhiyah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single2/en-udhiyah.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">3.76 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-mukhtasar-ahkam-al-udhia.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">7.06 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2844699/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2844698/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="rites of hajj and umrah dispozitat e haxhit dhe te umres muhammad nasir al-din al-albani (d. 1420/1999) مناسك الحج والعمرة hajj and umrah as described in the quran, the sunnah and by the early generations, with the innovations to avoid. in english and albanian. haxhi dhe umreja sic pershkruhen ne kuran, ne sunet dhe nga te paret, me risite qe duhen shmangur. ne anglisht dhe shqip.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/hajj-albani/">Dispozitat e haxhit dhe të umres</a></h3>
+    <p class="alt-title" lang="en">Rites of Hajj and Umrah</p>
+    <p class="byline">Muhammad Nasir al-Din al-Albani (d. 1420/1999)</p>
+    <p class="desc">Haxhi dhe umreja siç përshkruhen në Kuran, në Sunet dhe nga të parët, me risitë që duhen shmangur. Në anglisht dhe shqip.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hajj-albani/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Rites_of_Hajj_and_Umrah.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">233.2 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq_Dispozitat_e_Haxhit.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">622.7 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/51774/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2785078/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">مناسك الحج والعمرة</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="how to perform hajj si kryhet haxhi muhammad ibn salih al-uthaymin (d. 1421/2001) illustrated step-by-step hajj guide. udhezues i ilustruar hap pas hapi per haxhin.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/hajj-uthaymeen/">Si kryhet haxhi</a></h3>
+    <p class="alt-title" lang="en">How to Perform Hajj</p>
+    <p class="byline">Muhammad ibn Salih al-&#39;Uthaymin (d. 1421/2001)</p>
+    <p class="desc">Udhëzues i ilustruar hap pas hapi për haxhin.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/hajj-uthaymeen/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/risala_en_sifat_alhajj.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">3.11 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/2842496/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="visiting the holy places: hajj and umrah (albanian) vizita ne vendet e shenjta: haxhi dhe umra abd al-aziz ibn baz (d. 1420/1999) ibn bazs guide to hajj, umrah and visiting madinah. udhezuesi i ibn bazit per haxhin, umren dhe viziten e medines.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-hajj-ibnbaz/">Vizita në vendet e shenjta: haxhi dhe umra</a></h3>
+    <p class="alt-title" lang="en">Visiting the Holy Places: Hajj and Umrah (Albanian)</p>
+    <p class="byline">&#39;Abd al-&#39;Aziz ibn Baz (d. 1420/1999)</p>
+    <p class="desc">Udhëzuesi i Ibn Bazit për haxhin, umren dhe vizitën e Medines.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-hajj-ibnbaz/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-haj-wa-3umrah.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">6.63 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2835389/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="mistakes some pilgrims make (albanian) gabime ne te cilat bien disa haxhilere muhammad ibn salih al-uthaymin (d. 1421/2001) common errors in the rites of hajj and how to do them correctly. gabimet e zakonshme ne ritet e haxhit dhe si kryhen sakte.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-hajj-mistakes/">Gabime në të cilat bien disa haxhilerë</a></h3>
+    <p class="alt-title" lang="en">Mistakes Some Pilgrims Make (Albanian)</p>
+    <p class="byline">Muhammad ibn Salih al-&#39;Uthaymin (d. 1421/2001)</p>
+    <p class="desc">Gabimet e zakonshme në ritet e haxhit dhe si kryhen saktë.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-hajj-mistakes/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq_Gabime_ne_te_cilat_bien_disa_haxhilere.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">702.2 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/327422/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="funeral rites in islam ritet e xhenazes ne islam bilal philips washing, shrouding, the funeral prayer and burial. larja, qefinosja, namazi i xhenazes dhe varrimi.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/funeral/">Ritet e xhenazes në Islam</a></h3>
+    <p class="alt-title" lang="en">Funeral Rites in Islam</p>
+    <p class="byline">Bilal Philips</p>
+    <p class="desc">Larja, qefinosja, namazi i xhenazes dhe varrimi.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/funeral/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_Funeral_Rites.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">2 MB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/250756/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="the funeral prayer (albanian) namazi i xhenazes abd allah ibn abd al-rahman al-jibrin practical guide to the funeral prayer, reviewed by ibn jibrin. udhezues praktik per namazin e xhenazes, i rishikuar nga ibn xhibrini.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-janazah/">Namazi i xhenazes</a></h3>
+    <p class="alt-title" lang="en">The Funeral Prayer (Albanian)</p>
+    <p class="byline">&#39;Abd Allah ibn &#39;Abd al-Rahman al-Jibrin</p>
+    <p class="desc">Udhëzues praktik për namazin e xhenazes, i rishikuar nga Ibn Xhibrini.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-janazah/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-namazi-i-xhenazes.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.36 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2845421/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="needed" data-license="free" data-pdf="1" data-search="the etiquette of marriage and wedding edukata e marteses dhe e dasmes muhammad nasir al-din al-albani (d. 1420/1999) آداب الزفاف sunnah practices and rulings of the wedding and married life. sunetet dhe dispozitat e dasmes dhe te jetes bashkeshortore.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/marriage/">Edukata e martesës dhe e dasmës</a></h3>
+    <p class="alt-title" lang="en">The Etiquette of Marriage and Wedding</p>
+    <p class="byline">Muhammad Nasir al-Din al-Albani (d. 1420/1999)</p>
+    <p class="desc">Sunetet dhe dispozitat e dasmës dhe të jetës bashkëshortore.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/marriage/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/en/ih_books/single/en_The_Etiquettes_of_Marriage_and_Wedding.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">305.3 KB</span><span class="lk-lang">EN</span></a><a class="lk lk-web" href="https://islamhouse.com/en/books/1275/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang">EN</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">آداب الزفاف</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-needed">Shqip: për t&#39;u përkthyer</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="rulings specific to believing women (albanian) udhezime rreth dispozitave te vecanta per besimtaret salih al-fawzan adornment, menstruation, prayer, fasting and hajj rulings specific to women. dispozitat e vecanta per grate: zbukurimi, menstruacionet, namazi, agjerimi dhe haxhi.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-women/">Udhëzime rreth dispozitave të veçanta për besimtaret</a></h3>
+    <p class="alt-title" lang="en">Rulings Specific to Believing Women (Albanian)</p>
+    <p class="byline">Salih al-Fawzan</p>
+    <p class="desc">Dispozitat e veçanta për gratë: zbukurimi, menstruacionet, namazi, agjërimi dhe haxhi.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-women/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-udhezime-rreth-dispozitave-te-vecanta-per-besimtaret.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">861.97 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2831924/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="natural blood of women (albanian) broshure mbi llojet e gjakut te natyrshem te femrave muhammad ibn salih al-uthaymin (d. 1421/2001) رسالة في الدماء الطبيعية للنساء rulings of menstruation, istihadah and postnatal bleeding. dispozitat e menstruacioneve, istihades dhe lehonise.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-natural-blood/">Broshurë mbi llojet e gjakut të natyrshëm të femrave</a></h3>
+    <p class="alt-title" lang="en">Natural Blood of Women (Albanian)</p>
+    <p class="byline">Muhammad ibn Salih al-&#39;Uthaymin (d. 1421/2001)</p>
+    <p class="desc">Dispozitat e menstruacioneve, istihadës dhe lehonisë.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-natural-blood/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/risala_sq_risalahfidimaa.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.63 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2846589/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    <p class="rubric-ar" lang="ar" dir="rtl">رسالة في الدماء الطبيعية للنساء</p>
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="rulings for the traveller (albanian) dispozitat e udhetarit fahd ibn yahya al-ammari shortening and joining prayers, fasting and wiping over socks while travelling. shkurtimi dhe bashkimi i namazeve, agjerimi dhe ferkimi mbi mestet gjate udhetimit.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-traveller/">Dispozitat e udhëtarit</a></h3>
+    <p class="alt-title" lang="en">Rulings for the Traveller (Albanian)</p>
+    <p class="byline">Fahd ibn Yahya al-&#39;Ammari</p>
+    <p class="desc">Shkurtimi dhe bashkimi i namazeve, agjërimi dhe fërkimi mbi mestet gjatë udhëtimit.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-traveller/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq-dispozitat-e-udheetarit.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">1.17 MB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/2831918/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article><article class="book-row" data-book data-cat="fiqh" data-sub="manual" data-school="" data-sq="available" data-license="free" data-pdf="1" data-search="fasting, night prayer and tarawih (albanian) agjerimi, namazi i nates dhe i teravive said ibn ali ibn wahf al-qahtani nexhat ceka meaning, virtues and rulings of fasting and the night prayer. kuptimi, vlerat dhe dispozitat e agjerimit dhe namazit te nates.">
+  <div class="book-row-main">
+    <p class="kicker">Doracak</p>
+    <h3><a class="book-title" href="/sq/libra/sq-qahtani-fasting/">Agjërimi, namazi i natës dhe i teravive</a></h3>
+    <p class="alt-title" lang="en">Fasting, Night Prayer and Tarawih (Albanian)</p>
+    <p class="byline">Sa&#39;id ibn &#39;Ali ibn Wahf al-Qahtani<span class="byline-tr"> · përkth. Nexhat Ceka</span></p>
+    <p class="desc">Kuptimi, vlerat dhe dispozitat e agjërimit dhe namazit të natës.</p>
+    <div class="links">
+      <a class="lk lk-open" href="/sq/libra/sq-qahtani-fasting/">Lexo <span aria-hidden="true">→</span></a>
+      <a class="lk lk-pdf" href="https://d1.islamhouse.com/data/sq/ih_books/single/sq_Agjerimi_namazi_i_nates_dhe_i_teravive.pdf" rel="noopener" target="_blank"><span class="lk-type">PDF</span> <span class="lk-size">526.2 KB</span><span class="lk-lang is-sq">SQ</span></a><a class="lk lk-web" href="https://islamhouse.com/sq/books/897006/" rel="noopener" target="_blank">IslamHouse <span aria-hidden="true">↗</span><span class="lk-lang is-sq">SQ</span></a>
+    </div>
+  </div>
+  <div class="rubric">
+    
+    <div class="chips"><span class="chip chip-free">Falas për lexim</span><span class="chip chip-sq-available">Ka botim shqip</span></div>
+  </div>
+</article>
+</section>
+  <div class="empty" id="empty" hidden>
+  <p>Asnjë libër nuk përputhet me këta filtra.</p>
+  <button type="button" class="btn" id="reset">Hiq filtrat</button>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <h2 class="footer-heading">Biblioteka</h2>
+        <ul><li><a href="/sq/kurani/">Kurani</a></li><li><a href="/sq/hadithi/">Hadithi</a></li><li><a href="/sq/fikhu/">Fikhu</a></li><li><a href="/sq/libra/">Të gjithë librat</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Lexo</h2>
+        <ul><li><a href="/sq/lexo/kurani/">Lexo Kuranin</a></li><li><a href="/sq/lexo/hadithi/">Lexo hadithin</a></li><li><a href="/sq/kerko/">Kërko</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Për zhvilluesit</h2>
+        <ul><li><a href="/sq/api/">API</a></li><li><a href="/sq/te-dhena/">Të dhëna të hapura</a></li></ul>
+      </div><div>
+        <h2 class="footer-heading">Projekti</h2>
+        <ul><li><a href="/sq/perkthimi/">Në shqip</a></li><li><a href="/sq/rreth/">Rreth projektit</a></li></ul>
+      </div>
+    </div>
+    <p>Lidhjet dhe rrugët u verifikuan për herë të fundit më 16 nëntor 2026.</p>
+    <p>Çdo libër mbetet nën kushtet e botuesit të vet. Skanimet në domen publik ripërdoren lirisht; për të tjerat, pyesni botuesin para se t&#39;i ripublikoni ose përktheni.</p>
+  </div>
+</footer>
+<script type="application/json" id="page-data">{"lang":"sq","strings":{"showing":"Po shfaqen {shown} nga {total} libra","run":"Ekzekuto","copy":"Kopjo","copied":"U kopjua","calling":"Duke thirrur…","blocked":"Rruga nuk u arrit. Mund të jetë jashtë funksionit, ose rrjeti juaj mund ta bllokojë. Provoni ta hapni lidhjen në një skedë të re.","truncated":"(përgjigjja është shkurtuar për shfaqje)","listNone":"Asnjë përputhje.","scanTitle":"Libër i skanuar në Internet Archive","viewer":{"toolbar":"Kontrollet e PDF-së","prev":"Faqja e mëparshme","next":"Faqja tjetër","page":"Faqja","of":"nga {total}","zoomIn":"Zmadho","zoomOut":"Zvogëlo","zoom":"Zmadhimi","fitWidth":"Sa gjerësia","fitPage":"Sa faqja","find":"Kërko në dokument","findNext":"Përputhja tjetër","findPrev":"Përputhja e mëparshme","noMatch":"Asnjë përputhje","matches":"{current} nga {total}","fullscreen":"Ekran i plotë","openOriginal":"Hap PDF-në","loading":"Duke ngarkuar… {percent}","error":"Kjo PDF nuk u shfaq dot këtu. Mund ta hapni drejtpërdrejt."},"quran":{"error":"Sureja nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.","retry":"Provo përsëri","sources":"Teksti arab dhe përkthimet: {sources}.","fallback":"QuranEnc nuk po përgjigjet tani, prandaj ky tekst vjen nga AlQuran Cloud.","copyAyah":"Kopjo lidhjen e {ref}","notes":"Shënime"},"hadith":{"error":"Kapitulli nuk u ngarkua. Kontrolloni lidhjen dhe provoni përsëri.","retry":"Provo përsëri","grade":"Gradimi","noEnglish":"Burimi s'ka tekst anglisht për këtë hadith.","copyHadith":"Kopjo lidhjen e hadithit {n}","hadithLabel":"Hadithi {n}","reference":"Libri {book}, hadithi {hadith}","empty":"Burimi s'ka hadithe në këtë kapitull."},"search":{"results":"{n} rezultate për “{q}”","none":"Asgjë nuk përputhet me “{q}”.","prompt":"Shkruani një titull, autor, sure ose kapitull.","error":"Kërkimi nuk po punon tani.","more":"Po shfaqen të parat {n}.","types":{"book":"Libra","surah":"Sure","collection":"Përmbledhje hadithesh","section":"Kapituj hadithesh","page":"Faqe"}}}}</script>
+</body>
+</html>
